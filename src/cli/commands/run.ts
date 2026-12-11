@@ -21,6 +21,20 @@ import { Orchestrator } from "../../orchestrator"
 
 const DEFAULT_JUDGE_MODEL = "gpt-4o"
 
+/** Question IDs from a JSON file: ["id", ...] or { questions: ["id" | { id }, ...] } */
+function readQuestionsFile(path: string): string[] {
+  const data = JSON.parse(readFileSync(path, "utf8"))
+  const list: unknown[] = Array.isArray(data) ? data : data?.questions
+  if (!Array.isArray(list) || list.length === 0) {
+    throw new Error(`--questions-file ${path}: expected a non-empty list of question IDs`)
+  }
+  return list.map((item) => {
+    const id = typeof item === "string" ? item : (item as { id?: unknown })?.id
+    if (typeof id !== "string") throw new Error(`--questions-file ${path}: bad entry ${JSON.stringify(item)}`)
+    return id
+  })
+}
+
 interface RunArgs {
   provider?: string
   benchmark?: string
@@ -44,6 +58,14 @@ interface RunArgs {
   runsDir?: string
   /** No -r was passed: `runId` is a generated one */
   runIdGenerated?: boolean
+  /** A JSON file listing the questions to run: ["id", ...] or { questions: [{ id }, ...] } */
+  questionsFile?: string
+  /** Reuse another run's ingested containers for the questions it has (see OrchestratorOptions) */
+  reuseIngestFrom?: string
+  /** Answering model's temperature and seed, and the judge's temperature */
+  temperature?: number
+  seed?: number
+  judgeTemperature?: number
 }
 
 interface SettingsRun {
@@ -177,6 +199,25 @@ export function parseRunArgs(args: string[]): RunArgs | null {
       concurrency.evaluate = parseInt(args[++i], 10)
     } else if (arg === "--force") {
       parsed.force = true
+    } else if (arg === "--questions-file") {
+      parsed.questionsFile = args[++i]
+    } else if (arg === "--reuse-ingest-from") {
+      parsed.reuseIngestFrom = args[++i]
+    } else if (arg === "--temperature" || arg === "--judge-temperature") {
+      const temperature = Number(args[++i])
+      if (!Number.isFinite(temperature) || temperature < 0) {
+        logger.error(`Invalid ${arg}: ${args[i]}`)
+        return null
+      }
+      if (arg === "--temperature") parsed.temperature = temperature
+      else parsed.judgeTemperature = temperature
+    } else if (arg === "--seed") {
+      const seed = Number(args[++i])
+      if (!Number.isInteger(seed)) {
+        logger.error(`Invalid seed: ${args[i]}`)
+        return null
+      }
+      parsed.seed = seed
     } else if (arg === "--preset") {
       parsed.preset = args[++i]
     } else if (arg === "-c" || arg === "--config") {
@@ -257,6 +298,11 @@ export async function runCommand(args: string[]): Promise<void> {
     console.log("  --concurrency-answer N    Concurrency for answer phase")
     console.log("  --concurrency-evaluate N  Concurrency for evaluate phase")
     console.log("  --force                Clear existing checkpoint and start fresh")
+    console.log("  --questions-file F     JSON list of question IDs to run (new runs only)")
+    console.log("  --temperature T        Answering model's temperature (kept for resumed runs)")
+    console.log("  --seed N               Answering model's sampling seed (kept for resumed runs)")
+    console.log("  --judge-temperature T  Judge's temperature (kept for resumed runs)")
+    console.log("  --reuse-ingest-from R  Reuse run R's ingested containers for the questions it has (new runs only)")
     console.log(
       "  --provider-config X    Provider settings as JSON or a JSON file path (stored with the run)"
     )
@@ -398,6 +444,11 @@ export async function runCommand(args: string[]): Promise<void> {
       runId: parsed.runId,
       answeringModel: parsed.answeringModel,
       sampling,
+      questionIds: parsed.questionsFile ? readQuestionsFile(parsed.questionsFile) : undefined,
+      reuseIngestFrom: parsed.reuseIngestFrom,
+      temperature: parsed.temperature,
+      seed: parsed.seed,
+      judgeTemperature: parsed.judgeTemperature,
       concurrency: parsed.concurrency,
       force: parsed.force,
       phases,

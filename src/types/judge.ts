@@ -3,6 +3,8 @@ import type { ProviderPrompts } from "./prompts"
 export interface JudgeConfig {
   apiKey: string
   model?: string
+  /** Overrides the model's default temperature (where the model takes one) */
+  temperature?: number
 }
 
 export interface JudgeInput {

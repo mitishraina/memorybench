@@ -17,6 +17,9 @@ export class AnthropicJudge implements Judge {
     })
     const modelAlias = config.model || DEFAULT_JUDGE_MODELS.anthropic
     this.modelConfig = getModelConfig(modelAlias)
+    if (config.temperature !== undefined && this.modelConfig.supportsTemperature) {
+      this.modelConfig = { ...this.modelConfig, defaultTemperature: config.temperature }
+    }
     logger.info(
       `Initialized Anthropic judge with model: ${this.modelConfig.displayName} (${this.modelConfig.id})`
     )

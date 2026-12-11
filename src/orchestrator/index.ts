@@ -32,6 +32,15 @@ export interface OrchestratorOptions {
   concurrency?: ConcurrencyConfig
   force?: boolean
   questionIds?: string[]
+  /**
+   * A new run takes the containers and the ingest/indexing state of these questions from another run,
+   * so data already in the provider is not ingested (and paid for) again. Other questions ingest as usual.
+   */
+  reuseIngestFrom?: string
+  /** Answering model's temperature and seed, and the judge's temperature (default: each model's own) */
+  temperature?: number
+  seed?: number
+  judgeTemperature?: number
   phases?: ("ingest" | "indexing" | "search" | "answer" | "evaluate" | "report")[]
   providerConfig?: Record<string, unknown>
   /**
@@ -86,6 +95,32 @@ export class Orchestrator {
     this.checkpointManager = new CheckpointManager(runsDir)
   }
 
+  /** Point questions at another run's containers when that run has ingested and indexed them. */
+  private reuseIngest(checkpoint: RunCheckpoint, sourceRunId: string): void {
+    const source = this.checkpointManager.load(sourceRunId)
+    if (!source) throw new Error(`--reuse-ingest-from: run not found: ${sourceRunId}`)
+    if (source.provider !== checkpoint.provider || source.benchmark !== checkpoint.benchmark) {
+      throw new Error(
+        `--reuse-ingest-from: ${sourceRunId} is ${source.provider}/${source.benchmark}, this run is ${checkpoint.provider}/${checkpoint.benchmark}`
+      )
+    }
+    const reused: string[] = []
+    for (const [questionId, q] of Object.entries(checkpoint.questions)) {
+      const from = source.questions[questionId]
+      if (from?.phases.ingest.status !== "completed" || from.phases.indexing.status !== "completed") {
+        continue
+      }
+      q.containerTag = from.containerTag
+      q.phases.ingest = JSON.parse(JSON.stringify(from.phases.ingest))
+      q.phases.indexing = JSON.parse(JSON.stringify(from.phases.indexing))
+      reused.push(questionId)
+    }
+    this.checkpointManager.save(checkpoint)
+    logger.info(
+      `Reusing ingested containers from ${sourceRunId} for ${reused.length}/${Object.keys(checkpoint.questions).length} questions`
+    )
+  }
+
   async run(options: OrchestratorOptions): Promise<void> {
     const {
       provider: providerName,
@@ -98,6 +133,7 @@ export class Orchestrator {
       concurrency,
       force = false,
       questionIds,
+      reuseIngestFrom,
       phases = ["ingest", "indexing", "search", "answer", "evaluate", "report"],
     } = options
 
@@ -320,7 +356,26 @@ export class Orchestrator {
 
       if (protocol) this.adoptRecorded(checkpoint, protocol)
 
+      if (reuseIngestFrom && !protocol) {
+        this.reuseIngest(checkpoint, reuseIngestFrom)
+      }
+
       this.checkpointManager.updateStatus(checkpoint, "running")
+    }
+
+    // Sampling settings given on the command line are kept with the run, so a continued run uses them too
+    let samplingChanged = false
+    for (const key of ["temperature", "seed", "judgeTemperature"] as const) {
+      if (options[key] !== undefined && checkpoint[key] !== options[key]) {
+        checkpoint[key] = options[key]
+        samplingChanged = true
+      }
+    }
+    if (samplingChanged) this.checkpointManager.save(checkpoint)
+    if (checkpoint.temperature !== undefined || checkpoint.seed !== undefined || checkpoint.judgeTemperature !== undefined) {
+      logger.info(
+        `Answer temperature: ${checkpoint.temperature ?? "model default"}, seed: ${checkpoint.seed ?? "none"}, judge temperature: ${checkpoint.judgeTemperature ?? "model default"}`
+      )
     }
 
     if (checkpoint.providerConfig) {
@@ -387,6 +442,7 @@ export class Orchestrator {
         judge = createJudge(judgeName)
         const judgeConfig = getJudgeConfig(judgeName)
         judgeConfig.model = judgeModel
+        judgeConfig.temperature = checkpoint.judgeTemperature
         await judge.initialize(judgeConfig)
       }
       await runEvaluatePhase(

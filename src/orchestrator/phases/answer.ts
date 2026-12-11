@@ -179,7 +179,10 @@ export async function runAnswerPhase(
         }
 
         if (modelConfig.supportsTemperature) {
-          params.temperature = modelConfig.defaultTemperature
+          params.temperature = checkpoint.temperature ?? modelConfig.defaultTemperature
+        }
+        if (checkpoint.seed !== undefined) {
+          params.seed = checkpoint.seed
         }
 
         const { text } = await generateText(params as Parameters<typeof generateText>[0])

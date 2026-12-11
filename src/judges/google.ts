@@ -17,6 +17,9 @@ export class GoogleJudge implements Judge {
     })
     const modelAlias = config.model || DEFAULT_JUDGE_MODELS.google
     this.modelConfig = getModelConfig(modelAlias)
+    if (config.temperature !== undefined && this.modelConfig.supportsTemperature) {
+      this.modelConfig = { ...this.modelConfig, defaultTemperature: config.temperature }
+    }
     logger.info(
       `Initialized Google judge with model: ${this.modelConfig.displayName} (${this.modelConfig.id})`
     )

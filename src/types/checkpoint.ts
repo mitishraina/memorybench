@@ -117,6 +117,12 @@ export interface SamplingConfig {
 
 export interface RunCheckpoint {
   runId: string
+  /** --temperature: the answering model's temperature, kept for resumed runs */
+  temperature?: number
+  /** --seed: the answering model's sampling seed, kept for resumed runs */
+  seed?: number
+  /** --judge-temperature: the judge's temperature, kept for resumed runs */
+  judgeTemperature?: number
   dataSourceRunId: string
   status: RunStatus
   provider: string

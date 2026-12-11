@@ -35,7 +35,7 @@ export function getProviderConfig(provider: string): { apiKey: string; baseUrl?:
   }
 }
 
-export function getJudgeConfig(judge: string): { apiKey: string; model?: string } {
+export function getJudgeConfig(judge: string): { apiKey: string; model?: string; temperature?: number } {
   switch (judge) {
     case "openai":
       return { apiKey: config.openaiApiKey }
