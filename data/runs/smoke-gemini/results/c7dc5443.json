@@ -1,0 +1,240 @@
+{
+  "questionId": "c7dc5443",
+  "question": "What is my current record in the recreational volleyball league?",
+  "questionType": "knowledge-update",
+  "groundTruth": "5-2",
+  "containerTag": "c7dc5443-smoke",
+  "timestamp": "2026-12-11T15:19:12.175Z",
+  "durationMs": 2662,
+  "results": [
+    {
+      "id": "7c320283d4355b18197ae3",
+      "chunk": "3. **Welcome all skill levels:** Emphasize that the league is recreational and open to players of all skill levels. This will help create a positive and inclusive environment.\n\n**League Operations:**\n\n1. **Appoint a commissioner:** Take on the role or appoint someone to oversee the league, manage schedules, and make decisions.\n2. **Create rules and guidelines:** Establish rules, such as game duration, scoring, and conduct expectations. Make sure to communicate these clearly to all participants.\n3. **Schedule referees or officials:** Hire referees or assign volunteers to officiate games and keep track of scores.\n4. **Keep track of standings:** Create a system to track team standings, scores, and stats.\n\n**Promoting the League:**",
+      "metadata": {
+        "sessionId": "c7dc5443-session-43",
+        "sessionDate": "2:20 pm on 30 June, 2023",
+        "temporalContext": {
+          "documentDate": "2023-06-30",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1688083200000,
+        "temporalEventEndMs": 1688169600000
+      },
+      "similarity": 0.63839298,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:19:01.214Z",
+        "createdAt": "2026-12-11T15:02:32.974Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "fZ6NjiaYeNSuHbQxXFaEta",
+      "memory": "The user is on the Net Ninjas volleyball team.",
+      "metadata": {
+        "sessionId": "c7dc5443-session-43",
+        "sessionDate": "2:20 pm on 30 June, 2023",
+        "temporalContext": {
+          "documentDate": "2023-06-30",
+          "eventDate": [
+            "2023-06-30"
+          ]
+        },
+        "temporalEventStartMs": 1688083200000,
+        "temporalEventEndMs": 1688169600000
+      },
+      "similarity": 0.63275278,
+      "isLatest": true,
+      "isInference": true,
+      "system": {
+        "updatedAt": "2026-12-11T15:19:01.214Z",
+        "createdAt": "2026-12-11T15:19:01.214Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "2c0814fc4c844921b4a463",
+      "chunk": "4. **Establish a format:** Determine the league's format, such as a round-robin tournament, playoffs, or a simple friendly league.\n\n**Recruiting Teams and Players:**\n\n1. **Create a sign-up process:** Design a sign-up sheet or online form for teams or individuals to register. Collect information like team names, player names, and contact details.\n2. **Encourage team formation:** Suggest that colleagues form teams with their department or colleagues they'd like to play with.\n3. **Welcome all skill levels:** Emphasize that the league is recreational and open to players of all skill levels. This will help create a positive and inclusive environment.\n\n**League Operations:**",
+      "metadata": {
+        "sessionId": "c7dc5443-session-43",
+        "sessionDate": "2:20 pm on 30 June, 2023",
+        "temporalContext": {
+          "documentDate": "2023-06-30",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1688083200000,
+        "temporalEventEndMs": 1688169600000
+      },
+      "similarity": 0.6264928599999999,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:19:01.214Z",
+        "createdAt": "2026-12-11T15:02:32.974Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "GFM6spZCvMLS6H6dYZdWPe",
+      "memory": "The user works out and plays volleyball and soccer for fitness.",
+      "metadata": {
+        "sessionId": "c7dc5443-session-7",
+        "sessionDate": "12:33 pm on 16 June, 2023",
+        "temporalContext": {
+          "documentDate": "2023-06-16",
+          "eventDate": [
+            "2023-06-16",
+            "2023-06-17"
+          ]
+        },
+        "temporalEventStartMs": 1686873600000,
+        "temporalEventEndMs": 1687046400000
+      },
+      "similarity": 0.6236954299999999,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:03:12.828Z",
+        "createdAt": "2026-12-11T15:03:12.828Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "HUJw9yCXZPwqVU8byA5fMu",
+      "memory": "The user is considering a season-finale mini tournament for the proposed office basketball league, inviting friends from their volleyball league.",
+      "metadata": {
+        "sessionId": "c7dc5443-session-43",
+        "sessionDate": "2:20 pm on 30 June, 2023",
+        "temporalContext": {
+          "documentDate": "2023-06-30",
+          "eventDate": [
+            "2023-06-30"
+          ]
+        },
+        "temporalEventStartMs": 1688083200000,
+        "temporalEventEndMs": 1688169600000
+      },
+      "similarity": 0.6225381,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:19:01.214Z",
+        "createdAt": "2026-12-11T15:19:01.214Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "6fYDZGMVFStb8gDeddPgAH",
+      "memory": "The user is considering starting a recreational basketball league at their office with group clinics and online resources; they plan to survey interest and consider using a co-organizer.",
+      "metadata": {
+        "sessionId": "c7dc5443-session-43",
+        "sessionDate": "2:20 pm on 30 June, 2023",
+        "temporalContext": {
+          "documentDate": "2023-06-30",
+          "eventDate": [
+            "2023-06-30"
+          ]
+        },
+        "temporalEventStartMs": 1688083200000,
+        "temporalEventEndMs": 1688169600000
+      },
+      "similarity": 0.6211054300000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:19:01.214Z",
+        "createdAt": "2026-12-11T15:19:01.214Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "d235621b01c0bd5bd21acb",
+      "chunk": "4. **Communicate Clearly:** Promote the prizes and recognition opportunities through regular updates and announcements to keep participants engaged and motivated.\n\nBy offering prizes and recognition, you can create a more engaging and competitive atmosphere in your office basketball league. Just remember to keep it fun and focused on building connections among colleagues!\nuser: I'm thinking of hosting a mini tournament to wrap up the season, and I'd like to invite some of my friends from the volleyball league to join in on the fun. Do you think it's a good idea to mix teams or keep them separate?\nassistant: What a great idea, Net Ninja! Hosting a mini tournament to wrap up the season is a fantastic way to create a fun and exciting conclusion to the league. Inviting friends from the volleyball league can add a new dynamic to the event and create opportunities for socializing and networking.\n\n**Mixing Teams:**\n\nPros:",
+      "metadata": {
+        "sessionId": "c7dc5443-session-43",
+        "sessionDate": "2:20 pm on 30 June, 2023",
+        "temporalContext": {
+          "documentDate": "2023-06-30",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1688083200000,
+        "temporalEventEndMs": 1688169600000
+      },
+      "similarity": 0.6197505,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:19:01.214Z",
+        "createdAt": "2026-12-11T15:02:32.974Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "dbe7b95d794b9d88671d24",
+      "chunk": "Session date: 2:20 pm on 30 June, 2023\n\nuser: Hey, I'm thinking of signing up for a triathlon in the fall, can you give me some tips on how to train for it? By the way, I'm feeling pretty confident about my athletic abilities lately, our volleyball team, the Net Ninjas, is doing well with a 5-2 record.\nassistant: Congratulations on your volleyball team's success, Net Ninjas are on a roll!\n\nNow, about that triathlon... Training for a triathlon requires a well-structured plan, dedication, and patience. As a confident athlete, you'll still need to adapt to the unique demands of a triathlon, which involves swimming, biking, and running. Here are some tips to get you started:",
+      "metadata": {
+        "sessionId": "c7dc5443-session-43",
+        "sessionDate": "2:20 pm on 30 June, 2023",
+        "temporalContext": {
+          "documentDate": "2023-06-30",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1688083200000,
+        "temporalEventEndMs": 1688169600000
+      },
+      "similarity": 0.6193937,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:19:01.214Z",
+        "createdAt": "2026-12-11T15:02:32.974Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "bb10cfbe2ef5483b771c79",
+      "chunk": "Session date: 12:33 pm on 16 June, 2023\n\nuser: I'm thinking about signing up for a triathlon in the fall, but I need to get a better sense of my fitness level. Can you help me track my progress and maybe provide some training plans? By the way, I've been doing pretty well in the volleyball league, we're 3-2 so far!\nassistant: Congratulations on your volleyball team's success! That's awesome!\n\nI'd be happy to help you track your progress and provide guidance on training plans for your triathlon goal. Before we get started, can you tell me a bit more about your current fitness level and experience with swimming, biking, and running?\n\nPlease answer the following questions:",
+      "metadata": {
+        "sessionId": "c7dc5443-session-7",
+        "sessionDate": "12:33 pm on 16 June, 2023",
+        "temporalContext": {
+          "documentDate": "2023-06-16",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1686873600000,
+        "temporalEventEndMs": 1686960000000
+      },
+      "similarity": 0.61629868,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:03:12.828Z",
+        "createdAt": "2026-12-11T15:01:48.175Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "58bfb9f5d68226ed3bebe0",
+      "chunk": "Session date: 7:26 pm on 28 June, 2023",
+      "metadata": {
+        "sessionId": "c7dc5443-session-37",
+        "sessionDate": "7:26 pm on 28 June, 2023",
+        "temporalContext": {
+          "documentDate": "2023-06-28",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1687910400000,
+        "temporalEventEndMs": 1687996800000
+      },
+      "similarity": 0.61627126,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:06:34.286Z",
+        "createdAt": "2026-12-11T15:02:24.181Z",
+        "filepath": null
+      }
+    }
+  ]
+}

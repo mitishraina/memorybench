@@ -1,0 +1,237 @@
+{
+  "questionId": "15745da0",
+  "question": "How long have I been collecting vintage cameras?",
+  "questionType": "single-session-user",
+  "groundTruth": "three months",
+  "containerTag": "15745da0-smoke",
+  "timestamp": "2026-12-11T15:19:11.074Z",
+  "durationMs": 1561,
+  "results": [
+    {
+      "id": "3KkxPhfyc8WntDjMeRKYrm",
+      "memory": "The user collects vintage cameras.",
+      "metadata": {
+        "sessionId": "15745da0-session-6",
+        "sessionDate": "10:01 pm on 21 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-21",
+          "eventDate": [
+            "2023-05-21"
+          ]
+        },
+        "temporalEventStartMs": 1684627200000,
+        "temporalEventEndMs": 1684713600000
+      },
+      "similarity": 0.79018062,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:30.493Z",
+        "createdAt": "2026-12-11T15:02:30.493Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "eecc0df2557667aa2f8c9e",
+      "chunk": "4. **Join a camera collector community:** Connect with other collectors and enthusiasts to learn from their experiences, share knowledge, and gain access to resources and expertise.\n\nBy following these tips, you'll be able to preserve your vintage cameras and ensure they remain in excellent condition for years to come. Happy collecting!\nuser: I'm also curious about the best way to display my cameras. I recently organized my collection and have 17 cameras now, including the new Brownie Hawkeye I got last week. I've got them on a shelf, but I'm not sure if that's the best way to show them off.\nassistant: Congratulations on your growing collection! Displaying your cameras in a way that showcases their beauty and significance can be a great way to enjoy them and share them with others. Here are some ideas for displaying your vintage cameras:\n\n**Shelves:**",
+      "metadata": {
+        "sessionId": "15745da0-session-6",
+        "sessionDate": "10:01 pm on 21 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-21",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684627200000,
+        "temporalEventEndMs": 1684713600000
+      },
+      "similarity": 0.7130559000000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:30.493Z",
+        "createdAt": "2026-12-11T15:01:46.726Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "c1ab8b55cd22c8b21c590c",
+      "chunk": "Consider using locks or security devices to protect your collection from theft or damage.\n* **Rotation:** Periodically rotate your display to showcase different cameras and prevent fatigue.\n\nRemember, the key to a great display is to have fun and be creative! Experiment with different arrangements and ideas until you find a setup that showcases your cameras in a way that makes you happy.\nuser: I've been collecting vintage cameras for three months now, and I've already amassed a pretty impressive collection. Do you have any advice on how to keep my cameras organized and easily accessible for maintenance and cleaning?\nassistant: Congratulations on building your vintage camera collection! Organizing and maintaining your cameras is crucial to preserve their condition and ensure they remain functional. Here are some tips to help you keep your cameras organized and easily accessible:\n\n**Organizing Your Collection:**",
+      "metadata": {
+        "sessionId": "15745da0-session-6",
+        "sessionDate": "10:01 pm on 21 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-21",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684627200000,
+        "temporalEventEndMs": 1684713600000
+      },
+      "similarity": 0.69018543,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:30.493Z",
+        "createdAt": "2026-12-11T15:01:46.726Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "4a526f7910453afea1374d",
+      "chunk": "Session date: 10:01 pm on 21 May, 2023\n\nuser: I'm looking for some advice on how to properly store and maintain my growing collection of vintage cameras. Do you have any tips on how to keep them in good condition and prevent damage?\nassistant: A wonderful hobby! Congratulations on building a collection of vintage cameras. Proper storage and maintenance are crucial to preserve their condition and ensure they remain functional for years to come. Here are some valuable tips to help you store and maintain your vintage cameras:\n\n**Storage:**",
+      "metadata": {
+        "sessionId": "15745da0-session-6",
+        "sessionDate": "10:01 pm on 21 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-21",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684627200000,
+        "temporalEventEndMs": 1684713600000
+      },
+      "similarity": 0.6900366499999999,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:30.493Z",
+        "createdAt": "2026-12-11T15:01:46.726Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "dafebcdcda833a2f5154d9",
+      "chunk": "your cameras in a way that showcases their beauty and significance can be a great way to enjoy them and share them with others. Here are some ideas for displaying your vintage cameras:\n\n**Shelves:**\n\n* **Tiered shelves:** Consider using tiered shelves or a multi-level display case to create a visually appealing arrangement. This allows you to showcase multiple cameras at different heights, adding depth and interest to the display.\n* **Customized shelves:** Design or find shelves with individual compartments or dividers to separate each camera, preventing them from touching and creating a clean, organized look.\n* **Rotating shelves:** Use rotating shelves or turntables to easily access and display cameras from different angles.\n\n**Display Cases:**",
+      "metadata": {
+        "sessionId": "15745da0-session-6",
+        "sessionDate": "10:01 pm on 21 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-21",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684627200000,
+        "temporalEventEndMs": 1684713600000
+      },
+      "similarity": 0.6762622,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:30.493Z",
+        "createdAt": "2026-12-11T15:01:46.726Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "f22726733a229063e714fc",
+      "chunk": "cameras is crucial to preserve their condition and ensure they remain functional. Here are some tips to help you keep your cameras organized and easily accessible:\n\n**Organizing Your Collection:**\n\n1. **Categorize and group:** Organize your cameras by type (e.g., rangefinders, SLRs, folding cameras), era, or brand. This makes it easier to find specific cameras and identify patterns or trends in your collection.\n2. **Label and inventory:** Label each camera with its make, model, and serial number. Create an inventory list or spreadsheet to track your collection, including details like condition, purchase date, and any repairs or maintenance performed.\n3. **Store cameras by priority:** Store your most valuable or frequently used cameras in an easily accessible location, while less frequently used cameras can be stored in a separate area.\n\n**Storage and Accessibility:**",
+      "metadata": {
+        "sessionId": "15745da0-session-6",
+        "sessionDate": "10:01 pm on 21 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-21",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684627200000,
+        "temporalEventEndMs": 1684713600000
+      },
+      "similarity": 0.6727773,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:30.493Z",
+        "createdAt": "2026-12-11T15:01:46.726Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "ed88ac1e50c64e1a78d4ee",
+      "chunk": "maintenance station:** Invest in a camera maintenance station or a portable cleaning kit that includes essential tools and supplies, making it easy to clean and maintain your cameras on the go.\n\nBy implementing these organizational strategies, you'll be able to easily access and maintain your vintage cameras, ensuring they remain in excellent condition and continue to capture amazing photos.\nuser: I'm also curious about the best way to store and display my Funko POP! figures. I've got a large collection of them, including the entire set of Marvel Cinematic Universe figures, and I want to make sure they're displayed in a way that showcases them nicely.\nassistant: A Funko POP! collection! Displaying your beloved figures in a way that showcases them nicely is a great way to enjoy your collection and share it with others. Here are some tips to help you store and display your Funko POP! figures:\n\n**Display Options:**",
+      "metadata": {
+        "sessionId": "15745da0-session-6",
+        "sessionDate": "10:01 pm on 21 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-21",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684627200000,
+        "temporalEventEndMs": 1684713600000
+      },
+      "similarity": 0.67169696,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:30.493Z",
+        "createdAt": "2026-12-11T15:01:46.726Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "557edda2403bd17d383f41",
+      "chunk": "and replace seals:** Inspect camera seals and replace them if they show signs of deterioration. This will help prevent light leaks and maintain the camera's functionality.\n\n**Additional Tips:**\n\n1. **Document your collection:** Keep a record of each camera, including its history, condition, and any maintenance or repairs performed.\n2. **Store accessories separately:** Keep camera accessories, such as lenses, flashes, and straps, in separate, labeled containers to prevent loss or damage.\n3. **Consider climate-controlled storage:** If you live in an area with extreme climate conditions, consider investing in a climate-controlled storage unit or a professional storage facility.\n4. **Join a camera collector community:** Connect with other collectors and enthusiasts to learn from their experiences, share knowledge, and gain access to resources and expertise.",
+      "metadata": {
+        "sessionId": "15745da0-session-6",
+        "sessionDate": "10:01 pm on 21 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-21",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684627200000,
+        "temporalEventEndMs": 1684713600000
+      },
+      "similarity": 0.6700843599999999,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:30.493Z",
+        "createdAt": "2026-12-11T15:01:46.726Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "NyAtFUQgc2WaA5zNr8UGVC",
+      "memory": "The user has a recently acquired 1960s Rolleiflex TLR and wants to find a vintage-camera specialist for servicing.",
+      "metadata": {
+        "sessionId": "15745da0-session-38",
+        "sessionDate": "3:56 pm on 29 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-29",
+          "eventDate": [
+            "2023-05-29"
+          ]
+        },
+        "temporalEventStartMs": 1685318400000,
+        "temporalEventEndMs": 1685404800000
+      },
+      "similarity": 0.65294635,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:07:10.045Z",
+        "createdAt": "2026-12-11T15:07:10.045Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "Wy7dtYMMJDf4Eiqh3HCuCL",
+      "memory": "The user is revisiting creative nonfiction writing and wants more coding practice, especially front-end development; they are interested in making a photography website and photography tools or plugins.",
+      "metadata": {
+        "sessionId": "15745da0-session-44",
+        "sessionDate": "9:35 am on 30 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-30",
+          "eventDate": [
+            "2023-05-30"
+          ]
+        },
+        "temporalEventStartMs": 1685404800000,
+        "temporalEventEndMs": 1685491200000
+      },
+      "similarity": 0.61043578,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:07:31.543Z",
+        "createdAt": "2026-12-11T15:07:31.543Z",
+        "filepath": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "questionId": "7405e8b1",
+  "question": "Did I receive a higher percentage discount on my first order from HelloFresh, compared to my first UberEats order?",
+  "questionType": "multi-session",
+  "groundTruth": "Yes.",
+  "containerTag": "7405e8b1-fail-lite",
+  "timestamp": "2026-12-11T17:16:13.873Z",
+  "durationMs": 824,
+  "results": [
+    {
+      "id": "6fc5b2fa27bd7a6597973e",
+      "chunk": "4. **Uber Rewards**: If you're an Uber ride-user, you can earn points and redeem them for UberEats credits and other rewards through the Uber Rewards program.\n\n**Other Food Delivery Services:**\n\n1. **DoorDash**: New users can get $5 off their first order with code **DOORDASH5**. They also offer a referral program and daily deals.\n2. **Postmates**: First-time users can get $10 off their first order with code **POSTMATES10**. They also offer a referral program and limited-time promotions.\n3. **Caviar**: New users can get 20% off their first order with code **CAVIAR20**. They also offer a referral program and exclusive deals.\n\n**Tips:**\n\n1. **Stack discounts**: Combine promo codes with other offers, like referral credits or daily deals, to maximize your savings.\n2. **Check for local deals**: Some restaurants or franchises may offer exclusive deals or discounts through these food delivery services.\n3. **Follow social media**: Keep an eye on the social media accounts of your favorite food delivery services to catch limited-time promotions and offers.",
+      "metadata": {
+        "sessionId": "7405e8b1-session-10",
+        "sessionDate": "7:40 am on 23 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-23",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684800000000,
+        "temporalEventEndMs": 1684886400000
+      },
+      "similarity": 0.69782013,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.967Z",
+        "createdAt": "2026-12-11T16:59:16.450Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "2d4a8aa0eea0f3d98f8ad5",
+      "chunk": "6. **Use cashback apps**: Apps like Rakuten (formerly known as Ebates), TopCashback, or Ibotta offer cashback on UberEats purchases, which can be a great way to save money.\n7. **Check your email for personalized offers**: If you've ordered from UberEats before, you might receive personalized offers or promo codes via email.",
+      "metadata": {
+        "sessionId": "7405e8b1-session-30",
+        "sessionDate": "6:20 am on 28 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-28",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685232000000,
+        "temporalEventEndMs": 1685318400000
+      },
+      "similarity": 0.69602644,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:04:04.510Z",
+        "createdAt": "2026-12-11T16:59:38.782Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "QQSEyyfm3qQMNpugrbL2xg",
+      "memory": "The user is trying to reduce restaurant spending by using coupons on Grubhub and UberEats; UberEats gets the most use.",
+      "metadata": {
+        "sessionId": "7405e8b1-session-10",
+        "sessionDate": "7:40 am on 23 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-23",
+          "eventDate": [
+            "2023-05-23"
+          ]
+        },
+        "temporalEventStartMs": 1684800000000,
+        "temporalEventEndMs": 1684886400000
+      },
+      "similarity": 0.68955988,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.967Z",
+        "createdAt": "2026-12-11T17:01:07.967Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "52ed65490f24643cd0d5c4",
+      "chunk": "1. **Check the UberEats website or app**: Look for a \"Deals\" or \"Promotions\" section on the website or app, where you can find limited-time offers, discounts, or bundle deals.\n2. **Sign up for UberEats email newsletters**: By signing up, you'll receive exclusive promotions, offers, and updates on new restaurants and deals.\n3. **Follow UberEats on social media**: Keep an eye on UberEats' social media accounts (Facebook, Twitter, Instagram) for promo codes, flash sales, or special offers.\n4. **Look for referral codes**: If you have friends or family members who use UberEats, ask them if they have a referral code to share. You can earn credits or discounts by using their code.\n5. **Check online coupon websites**: Websites like RetailMeNot, Coupons.com, or Groupon often feature UberEats promo codes or discounts.\n6. **Use cashback apps**: Apps like Rakuten (formerly known as Ebates), TopCashback, or Ibotta offer cashback on UberEats purchases, which can be a great way to save money.",
+      "metadata": {
+        "sessionId": "7405e8b1-session-30",
+        "sessionDate": "6:20 am on 28 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-28",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685232000000,
+        "temporalEventEndMs": 1685318400000
+      },
+      "similarity": 0.6869122400000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:04:04.510Z",
+        "createdAt": "2026-12-11T16:59:38.782Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "84d6c74aa1db8b6a0b843b",
+      "chunk": "Session date: 6:20 am on 28 May, 2023\n\nuser: I'm planning to order food from UberEats again this week and I was wondering if you could help me find some good deals or promo codes? By the way, last week I got 20% off my UberEats order, which was awesome!\nassistant: I'd be happy to help you find some good deals or promo codes for your next UberEats order.\n\nFirst, let me just clarify that I'm a large language model, I don't have have access to your personal account or order history, so I didn't know about your 20% off discount last week. But I'm glad to hear you got a great deal!\n\nTo find current deals and promo codes, here are some tips:",
+      "metadata": {
+        "sessionId": "7405e8b1-session-30",
+        "sessionDate": "6:20 am on 28 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-28",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685232000000,
+        "temporalEventEndMs": 1685318400000
+      },
+      "similarity": 0.6844677299999999,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:04:04.510Z",
+        "createdAt": "2026-12-11T16:59:38.782Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "2e9cca8f71fd21eb2b1b08",
+      "chunk": "4. **Perks**: Grubhub offers a loyalty program called Perks, which provides exclusive discounts, free delivery, and other benefits.\n\n**UberEats:**\n\n1. **New User Discount**: First-time users can get $5 off their first order with code **EATS5**.\n2. **Referral Program**: Refer friends to UberEats and earn $5 in UberEats credits for each successful referral.\n3. **Promo Codes**: Keep an eye on the UberEats website, social media, or email newsletters for promo codes and limited-time offers.\n4. **Uber Rewards**: If you're an Uber ride-user, you can earn points and redeem them for UberEats credits and other rewards through the Uber Rewards program.\n\n**Other Food Delivery Services:**",
+      "metadata": {
+        "sessionId": "7405e8b1-session-10",
+        "sessionDate": "7:40 am on 23 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-23",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684800000000,
+        "temporalEventEndMs": 1684886400000
+      },
+      "similarity": 0.6806675200000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.967Z",
+        "createdAt": "2026-12-11T16:59:16.450Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "cc678154d1a019da353db8",
+      "chunk": "might be a code that gives you 20% off the veggie lasagna. These codes are usually limited to specific restaurants or menu items, so be sure to read the terms and conditions before applying them.\n\nIf you're looking for a discount on the veggie lasagna specifically, I'd recommend checking the restaurant's page on UberEats, their social media, or website for any promotions or discounts. You can also try contacting the restaurant directly to ask if they have any special offers on that dish.\n\nRemember to always read the terms and conditions of any promo code or discount to ensure it's valid for your order and location.\nuser: Do you think it's possible to get a discount on the delivery fee itself, or is it usually the food items that get discounted?\nassistant: Discounts on delivery fees are less common than discounts on food items, but they do exist.",
+      "metadata": {
+        "sessionId": "7405e8b1-session-30",
+        "sessionDate": "6:20 am on 28 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-28",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685232000000,
+        "temporalEventEndMs": 1685318400000
+      },
+      "similarity": 0.68025464,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:04:04.510Z",
+        "createdAt": "2026-12-11T16:59:38.782Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "17e554b56095f36e111915",
+      "chunk": "social media**: Sometimes, restaurants will post photos or descriptions of their dishes on social media. You might be able to find some visual inspiration or get a better sense of what to expect.\n\nBy doing your research, you'll be able to make a more informed decision about trying the veggie lasagna. Buon appetito, and I hope you enjoy your meal!\nuser: I'll definitely check out the reviews and menu description. Do you think it's possible to get a discount on that specific dish or is it usually the entire order that gets discounted?\nassistant: Discounts can vary, but I can give you some general insights.\n\nTypically, discounts on food delivery platforms like UberEats are applied to the entire order, rather than a specific dish. This means that if you have a promo code or discount, it will be deducted from the total cost of your order, including the veggie lasagna, any other items you've added, and any applicable fees.",
+      "metadata": {
+        "sessionId": "7405e8b1-session-30",
+        "sessionDate": "6:20 am on 28 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-28",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685232000000,
+        "temporalEventEndMs": 1685318400000
+      },
+      "similarity": 0.67816144,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:04:04.510Z",
+        "createdAt": "2026-12-11T16:59:38.782Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "yEp2qC2YzPvkDVVsbmRPkU",
+      "memory": "The user is considering Sun Basket and Home Chef for meals with specific dietary needs, prioritizing Sun Basket for low-carb options and checking customer service and flexibility.",
+      "metadata": {
+        "sessionId": "7405e8b1-session-10",
+        "sessionDate": "7:40 am on 23 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-23",
+          "eventDate": [
+            "2023-05-23"
+          ]
+        },
+        "temporalEventStartMs": 1684800000000,
+        "temporalEventEndMs": 1684886400000
+      },
+      "similarity": 0.5661934,
+      "isLatest": true,
+      "isInference": true,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.967Z",
+        "createdAt": "2026-12-11T17:01:07.967Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "nDgFS4ULr8mZ745RzXM2tm",
+      "memory": "The user prefers vegan meals.",
+      "metadata": {
+        "sessionId": "7405e8b1-session-42",
+        "sessionDate": "4:26 am on 30 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-30",
+          "eventDate": [
+            "2023-05-30"
+          ]
+        },
+        "temporalEventStartMs": 1685404800000,
+        "temporalEventEndMs": 1685491200000
+      },
+      "similarity": 0.53547132,
+      "isLatest": true,
+      "isInference": true,
+      "system": {
+        "updatedAt": "2026-12-11T17:05:26.118Z",
+        "createdAt": "2026-12-11T17:05:26.118Z",
+        "filepath": null
+      }
+    }
+  ]
+}

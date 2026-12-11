@@ -1,0 +1,1628 @@
+{
+  "provider": "supermemory",
+  "benchmark": "longmemeval",
+  "runId": "smoke-gemini",
+  "dataSourceRunId": "smoke",
+  "judge": "gemini-3.5-flash-lite",
+  "answeringModel": "gemini-3.5-flash-lite",
+  "timestamp": "2026-12-11T15:59:11.383Z",
+  "summary": {
+    "totalQuestions": 5,
+    "correctCount": 5,
+    "accuracy": 1
+  },
+  "latency": {
+    "ingest": {
+      "min": 52723,
+      "max": 64235,
+      "mean": 57419,
+      "median": 56477,
+      "p95": 64235,
+      "p99": 64235,
+      "stdDev": 3772,
+      "count": 5
+    },
+    "indexing": {
+      "min": 977120,
+      "max": 986432,
+      "mean": 982360,
+      "median": 982530,
+      "p95": 986432,
+      "p99": 986432,
+      "stdDev": 3140,
+      "count": 5
+    },
+    "search": {
+      "min": 636,
+      "max": 2662,
+      "mean": 1344,
+      "median": 1018,
+      "p95": 2662,
+      "p99": 2662,
+      "stdDev": 727,
+      "count": 5
+    },
+    "answer": {
+      "min": 3925,
+      "max": 9849,
+      "mean": 6642,
+      "median": 6481,
+      "p95": 9849,
+      "p99": 9849,
+      "stdDev": 2347,
+      "count": 5
+    },
+    "evaluate": {
+      "min": 5002,
+      "max": 26136,
+      "mean": 12131,
+      "median": 9688,
+      "p95": 26136,
+      "p99": 26136,
+      "stdDev": 7322,
+      "count": 5
+    },
+    "total": {
+      "min": 1051900,
+      "max": 1067232,
+      "mean": 1059895,
+      "median": 1062406,
+      "p95": 1067232,
+      "p99": 1067232,
+      "stdDev": 5626,
+      "count": 5
+    }
+  },
+  "tokens": {
+    "totalTokens": 11667,
+    "basePromptTokens": 3805,
+    "contextTokens": 7862,
+    "avgTokensPerQuestion": 2333,
+    "avgBasePromptTokens": 761,
+    "avgContextTokens": 1572
+  },
+  "memscore": "100% / 1344ms / 1572tok",
+  "memscoreComponents": {
+    "quality": 100,
+    "latencyMs": 1344,
+    "contextTokens": 1572
+  },
+  "retrieval": {
+    "hitAtK": 0,
+    "precisionAtK": 0,
+    "recallAtK": 0,
+    "f1AtK": 0,
+    "mrr": 0,
+    "ndcg": 0,
+    "k": 10
+  },
+  "byQuestionType": {
+    "single-session-preference": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 1,
+      "latency": {
+        "search": {
+          "min": 843,
+          "max": 843,
+          "mean": 843,
+          "median": 843,
+          "p95": 843,
+          "p99": 843,
+          "stdDev": 0,
+          "count": 1
+        },
+        "answer": {
+          "min": 4264,
+          "max": 4264,
+          "mean": 4264,
+          "median": 4264,
+          "p95": 4264,
+          "p99": 4264,
+          "stdDev": 0,
+          "count": 1
+        },
+        "total": {
+          "min": 1051900,
+          "max": 1051900,
+          "mean": 1051900,
+          "median": 1051900,
+          "p95": 1051900,
+          "p99": 1051900,
+          "stdDev": 0,
+          "count": 1
+        }
+      },
+      "retrieval": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10
+      }
+    },
+    "single-session-user": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 1,
+      "latency": {
+        "search": {
+          "min": 1561,
+          "max": 1561,
+          "mean": 1561,
+          "median": 1561,
+          "p95": 1561,
+          "p99": 1561,
+          "stdDev": 0,
+          "count": 1
+        },
+        "answer": {
+          "min": 3925,
+          "max": 3925,
+          "mean": 3925,
+          "median": 3925,
+          "p95": 3925,
+          "p99": 3925,
+          "stdDev": 0,
+          "count": 1
+        },
+        "total": {
+          "min": 1062406,
+          "max": 1062406,
+          "mean": 1062406,
+          "median": 1062406,
+          "p95": 1062406,
+          "p99": 1062406,
+          "stdDev": 0,
+          "count": 1
+        }
+      },
+      "retrieval": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10
+      }
+    },
+    "multi-session": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 1,
+      "latency": {
+        "search": {
+          "min": 636,
+          "max": 636,
+          "mean": 636,
+          "median": 636,
+          "p95": 636,
+          "p99": 636,
+          "stdDev": 0,
+          "count": 1
+        },
+        "answer": {
+          "min": 8690,
+          "max": 8690,
+          "mean": 8690,
+          "median": 8690,
+          "p95": 8690,
+          "p99": 8690,
+          "stdDev": 0,
+          "count": 1
+        },
+        "total": {
+          "min": 1062999,
+          "max": 1062999,
+          "mean": 1062999,
+          "median": 1062999,
+          "p95": 1062999,
+          "p99": 1062999,
+          "stdDev": 0,
+          "count": 1
+        }
+      },
+      "retrieval": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10
+      }
+    },
+    "temporal-reasoning": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 1,
+      "latency": {
+        "search": {
+          "min": 1018,
+          "max": 1018,
+          "mean": 1018,
+          "median": 1018,
+          "p95": 1018,
+          "p99": 1018,
+          "stdDev": 0,
+          "count": 1
+        },
+        "answer": {
+          "min": 6481,
+          "max": 6481,
+          "mean": 6481,
+          "median": 6481,
+          "p95": 6481,
+          "p99": 6481,
+          "stdDev": 0,
+          "count": 1
+        },
+        "total": {
+          "min": 1067232,
+          "max": 1067232,
+          "mean": 1067232,
+          "median": 1067232,
+          "p95": 1067232,
+          "p99": 1067232,
+          "stdDev": 0,
+          "count": 1
+        }
+      },
+      "retrieval": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10
+      }
+    },
+    "knowledge-update": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 1,
+      "latency": {
+        "search": {
+          "min": 2662,
+          "max": 2662,
+          "mean": 2662,
+          "median": 2662,
+          "p95": 2662,
+          "p99": 2662,
+          "stdDev": 0,
+          "count": 1
+        },
+        "answer": {
+          "min": 9849,
+          "max": 9849,
+          "mean": 9849,
+          "median": 9849,
+          "p95": 9849,
+          "p99": 9849,
+          "stdDev": 0,
+          "count": 1
+        },
+        "total": {
+          "min": 1054939,
+          "max": 1054939,
+          "mean": 1054939,
+          "median": 1054939,
+          "p95": 1054939,
+          "p99": 1054939,
+          "stdDev": 0,
+          "count": 1
+        }
+      },
+      "retrieval": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10
+      }
+    }
+  },
+  "questionTypeRegistry": {
+    "single-session-user": {
+      "id": "single-session-user",
+      "alias": "ss-user",
+      "description": "Single-session user facts"
+    },
+    "single-session-assistant": {
+      "id": "single-session-assistant",
+      "alias": "ss-asst",
+      "description": "Single-session assistant facts"
+    },
+    "single-session-preference": {
+      "id": "single-session-preference",
+      "alias": "ss-pref",
+      "description": "Single-session preferences"
+    },
+    "multi-session": {
+      "id": "multi-session",
+      "alias": "multi",
+      "description": "Multi-session reasoning"
+    },
+    "temporal-reasoning": {
+      "id": "temporal-reasoning",
+      "alias": "temporal",
+      "description": "Temporal reasoning"
+    },
+    "knowledge-update": {
+      "id": "knowledge-update",
+      "alias": "update",
+      "description": "Knowledge update tracking"
+    }
+  },
+  "evaluations": [
+    {
+      "questionId": "d24813b1",
+      "questionType": "single-session-preference",
+      "question": "I'm thinking of inviting my colleagues over for a small gathering. Any tips on what to bake?",
+      "score": 1,
+      "label": "correct",
+      "explanation": "The response successfully recalls and utilizes the user's personal information regarding their previous success with the lemon poppyseed cake for a colleague's gathering, and suggests it along with another manageable option that fits the rubric.",
+      "hypothesis": "Reasoning:\n1. **Analyze the Request**: The user is asking for tips on what to bake for a small gathering with colleagues.\n2. **Scan the Context**: \n   - Look for mentions of baking, colleagues, gatherings, or parties in the retrieved chunks.\n   - Result 4 mentions: \"Lisa Winters made lemon poppyseed cake for a colleague's going-away party and found it a hit.\"\n   - Other chunks mention baking chocolate chip cookies, slow cooker desserts (like chocolate lava cake and apple cider donuts), and lemon-flavored cakes, but the specific context of baking for a colleague/party directly ties into the lemon poppyseed cake mentioned in Result 4 and the user's previous baking experience.\n3. **Formulate the Answer**: Based on the context, a lemon poppyseed cake was successfully made for a colleague's going-away party and was a hit. Additionally, classic choices like chewy chocolate chip cookies are great options to bring to a party.\n4. **Draft the Response**: Recommend baking a lemon poppyseed cake (which was previously a hit for a colleague's party) or classic chewy chocolate chip cookies.\n\nAnswer:\nBased on your previous successes and the context, here are a few great options to bake for your colleagues:\n\n* **Lemon Poppyseed Cake**: This is a proven hit, as it was previously made for a colleague's going-away party and was well-received. \n* **Chewy Chocolate Chip Cookies**: A classic, crowd-pleasing favorite that you can easily bake a batch of for a gathering.",
+      "groundTruth": "The user would prefer baking suggestions that take into account their previous success with the lemon poppyseed cake, such as variations of that recipe or other desserts that share similar qualities. They might prefer suggestions that balance impressiveness with manageability, considering their previous experience. The user may not prefer overly complex or unfamiliar recipes, or suggestions that do not build upon their existing baking experience.",
+      "searchResults": [
+        {
+          "id": "8b62054174301372649a95",
+          "chunk": "I'm sure it will be a hit with your guests. The combination of lemon and lavender is unique and refreshing, and the pound cake texture will provide a nice contrast to the bright, citrusy flavors.\n\nRemember to have fun and enjoy the celebration with your friends and family. Birthdays are a special time to come together and make memories, and your delicious cake will be a great addition to the party.\n\nIf you have any more questions or need further assistance, feel free to ask. Otherwise, I wish you a wonderful time at the party, and I hope your guests love the cake!\nuser: I'm thinking of making a batch of chocolate chip cookies to bring to the party too. Do you have any tips on how to make the perfect chewy cookie?\nassistant: Chocolate chip cookies are a classic favorite! I'd be happy to help you with tips on making the perfect chewy cookie.\n\nHere are some secrets to achieving chewy cookies:",
+          "metadata": {
+            "sessionId": "d24813b1-session-37",
+            "sessionDate": "12:35 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6801883,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:06:31.885Z",
+            "createdAt": "2026-12-11T15:02:25.014Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "aa0776c27d3f3de1908fca",
+          "chunk": "2. **Roasted Vegetables**: Add your favorite vegetables (such as carrots, potatoes, and onions) to the slow cooker with some olive oil and seasonings. Cook on low for 4-6 hours.\n\n**Desserts**\n\n1. **Chocolate Lava Cake**: Yes, you can make lava cake in a slow cooker! Mix together cake mix, eggs, and chocolate chips, then cook on low for 2-3 hours.\n2. **Apple Cider Donuts**: Mix together biscuit dough, apple cider, and cinnamon in the slow cooker. Cook on low for 2-3 hours, then dust with sugar.\n\nThese are just a few ideas to get you started. You can also explore different cuisines, such as Korean BBQ, Mexican, or Indian, for more inspiration. Make sure to check the cooking times and adjust according to your party schedule.",
+          "metadata": {
+            "sessionId": "d24813b1-session-36",
+            "sessionDate": "2:58 pm on 28 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-28",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685232000000,
+            "temporalEventEndMs": 1685318400000
+          },
+          "similarity": 0.66710943,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:08.528Z",
+            "createdAt": "2026-12-11T15:02:23.902Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "fc497a6b226503bef24d07",
+          "chunk": "Here's a simple recipe you can try:\n\n**Chewy Chocolate Chip Cookies Recipe:**\n\nIngredients:\n\n* 2 1/4 cups all-purpose flour\n* 1 tsp baking soda\n* 1 tsp salt\n* 1 cup unsalted butter, at room temperature\n* 3/4 cup white granulated sugar\n* 3/4 cup brown sugar\n* 2 large eggs\n* 2 cups semi-sweet chocolate chips\n* 1 tsp vanilla extract\n* Optional: 1-2 tbsp honey, corn syrup, or Greek yogurt\n\nInstructions:",
+          "metadata": {
+            "sessionId": "d24813b1-session-37",
+            "sessionDate": "12:35 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.66490453,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:06:31.885Z",
+            "createdAt": "2026-12-11T15:02:25.014Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "VpEWRWbdypCD7xTXq98qMc",
+          "memory": "Lisa Winters made lemon poppyseed cake for a colleague's going-away party and found it a hit.",
+          "metadata": {
+            "sessionId": "d24813b1-session-37",
+            "sessionDate": "12:35 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": [
+                "2023-05-29"
+              ]
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6641991,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:06:31.885Z",
+            "createdAt": "2026-12-11T15:06:31.885Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "7044cf4acd27471ebefa32",
+          "chunk": "Session date: 2:58 pm on 28 May, 2023\n\nuser: I'm looking for some recipe ideas for a party I'm hosting this weekend. I just got a new slow cooker from Bed Bath & Beyond, and I want to try out some new dishes. Do you have any suggestions?\nassistant: Congratulations on your new slow cooker! I'd be happy to help you with some delicious and easy recipe ideas that are perfect for a party. Here are a few suggestions:\n\n**Appetizers**\n\n1. **Spinach and Artichoke Dip**: A classic party favorite that's easy to make and always a hit. Simply add cream cheese, spinach, artichoke hearts, and Parmesan cheese to your slow cooker.\n2. **Sliders**: Place ground beef, onions, and seasonings in the slow cooker and cook on low for 6-8 hours. Serve on buns with your favorite toppings.\n3. **Chili Con Queso**: A flavorful and cheesy dip made with ground beef, tomatoes, and cheese. Serve with tortilla chips or crackers.\n\n**Main Course**",
+          "metadata": {
+            "sessionId": "d24813b1-session-36",
+            "sessionDate": "2:58 pm on 28 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-28",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685232000000,
+            "temporalEventEndMs": 1685318400000
+          },
+          "similarity": 0.66209286,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:08.528Z",
+            "createdAt": "2026-12-11T15:02:23.902Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "740b947a6f6d4b2c9fdd2a",
+          "chunk": "8. Bake for 10-12 minutes or until lightly golden brown.\n9. Remove from the oven and let cool on the baking sheet for 5 minutes before transferring to a wire rack to cool completely.\n\nRemember, the key to achieving chewy cookies is to not overbake them. Take them out of the oven when they're lightly golden brown and still slightly soft to the touch.\n\nI hope these tips and the recipe help you create the perfect chewy chocolate chip cookies for the party!",
+          "metadata": {
+            "sessionId": "d24813b1-session-37",
+            "sessionDate": "12:35 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6611355,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:06:31.885Z",
+            "createdAt": "2026-12-11T15:02:25.014Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "1ec48829c91f1e1fc8fe83",
+          "chunk": "you started. You can also explore different cuisines, such as Korean BBQ, Mexican, or Indian, for more inspiration. Make sure to check the cooking times and adjust according to your party schedule.\n\nHave fun experimenting with your new slow cooker, and I hope your party is a success!\nuser: I love the idea of the Spinach and Artichoke Dip. Can you tell me what kind of cheese I should use?\nassistant: Spinach and Artichoke Dip is a party favorite, and the type of cheese you use can make a big difference in the flavor and texture. Here are a few options you can consider:",
+          "metadata": {
+            "sessionId": "d24813b1-session-36",
+            "sessionDate": "2:58 pm on 28 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-28",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685232000000,
+            "temporalEventEndMs": 1685318400000
+          },
+          "similarity": 0.65647626,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:08.528Z",
+            "createdAt": "2026-12-11T15:02:23.902Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "8a9a0b349f47cc5ed1a68a",
+          "chunk": "* If the ganache is too thick, you can reheat it in the microwave in 10-second increments, stirring between each interval, until it reaches the desired consistency.\n\nEnjoy your delicious chocolate cake with caramel ganache frosting!\nuser: I'm thinking of making a cake for my friend's birthday. Do you have any suggestions for a lemon flavored cake, like my lemon poppyseed cake that I made for a colleague's going-away party?\nassistant: Lemon poppyseed cake is a great choice! I'd be happy to help you with some suggestions for a delicious lemon-flavored cake for your friend's birthday.\n\nSince you mentioned your lemon poppyseed cake was a hit, I'll provide some ideas to build upon that success:",
+          "metadata": {
+            "sessionId": "d24813b1-session-37",
+            "sessionDate": "12:35 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.65412885,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:06:31.885Z",
+            "createdAt": "2026-12-11T15:02:25.014Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "MGUAzyHbGiFLEDPwxdp7Tg",
+          "memory": "The user sought healthier, easy homemade snacks and cookie ideas, including healthier sweets for cravings and oatmeal raisin cookies with nuts.",
+          "metadata": {
+            "sessionId": "d24813b1-session-21",
+            "sessionDate": "12:16 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": [
+                "2023-05-25"
+              ]
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.63595504,
+          "isLatest": true,
+          "isInference": true,
+          "system": {
+            "updatedAt": "2026-12-11T15:04:33.592Z",
+            "createdAt": "2026-12-11T15:04:33.592Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "5C2roXHkCfhrCowmraj8Xc",
+          "memory": "The user bakes cookies on weekends.",
+          "metadata": {
+            "sessionId": "d24813b1-session-21",
+            "sessionDate": "12:16 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": [
+                "2023-05-25"
+              ]
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.62917084,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:04:33.592Z",
+            "createdAt": "2026-12-11T15:04:33.592Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 843,
+      "answerDurationMs": 4264,
+      "totalDurationMs": 1051900,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    },
+    {
+      "questionId": "15745da0",
+      "questionType": "single-session-user",
+      "question": "How long have I been collecting vintage cameras?",
+      "score": 1,
+      "label": "correct",
+      "explanation": "The model's response correctly states that the user has been collecting vintage cameras for three months, which matches the ground truth answer.",
+      "hypothesis": "Reasoning:\n1. Analyze the question: The user is asking \"How long have I been collecting vintage cameras?\" on the question date 2023/05/30.\n2. Scan the retrieved context/chunks to find information about when the user started collecting vintage cameras.\n3. Review chunk content: In one of the conversation chunks, the user states: \"I've been collecting vintage cameras for three months now, and I've already amassed a pretty impressive collection.\"\n4. Check the temporal context for that specific user message to know when it was stated. The session date/context shows it was May 21, 2023 (Session date: 10:01 pm on 21 May, 2023). \n5. The question asks how long they have been collecting as of the current question date (2023/05/30), or based on the statement itself. The user explicitly stated in the context they have been collecting for three months.\n\nAnswer:\nYou have been collecting vintage cameras for three months.",
+      "groundTruth": "three months",
+      "searchResults": [
+        {
+          "id": "3KkxPhfyc8WntDjMeRKYrm",
+          "memory": "The user collects vintage cameras.",
+          "metadata": {
+            "sessionId": "15745da0-session-6",
+            "sessionDate": "10:01 pm on 21 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-21",
+              "eventDate": [
+                "2023-05-21"
+              ]
+            },
+            "temporalEventStartMs": 1684627200000,
+            "temporalEventEndMs": 1684713600000
+          },
+          "similarity": 0.79018062,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:30.493Z",
+            "createdAt": "2026-12-11T15:02:30.493Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "eecc0df2557667aa2f8c9e",
+          "chunk": "4. **Join a camera collector community:** Connect with other collectors and enthusiasts to learn from their experiences, share knowledge, and gain access to resources and expertise.\n\nBy following these tips, you'll be able to preserve your vintage cameras and ensure they remain in excellent condition for years to come. Happy collecting!\nuser: I'm also curious about the best way to display my cameras. I recently organized my collection and have 17 cameras now, including the new Brownie Hawkeye I got last week. I've got them on a shelf, but I'm not sure if that's the best way to show them off.\nassistant: Congratulations on your growing collection! Displaying your cameras in a way that showcases their beauty and significance can be a great way to enjoy them and share them with others. Here are some ideas for displaying your vintage cameras:\n\n**Shelves:**",
+          "metadata": {
+            "sessionId": "15745da0-session-6",
+            "sessionDate": "10:01 pm on 21 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-21",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684627200000,
+            "temporalEventEndMs": 1684713600000
+          },
+          "similarity": 0.7130559000000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:30.493Z",
+            "createdAt": "2026-12-11T15:01:46.726Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "c1ab8b55cd22c8b21c590c",
+          "chunk": "Consider using locks or security devices to protect your collection from theft or damage.\n* **Rotation:** Periodically rotate your display to showcase different cameras and prevent fatigue.\n\nRemember, the key to a great display is to have fun and be creative! Experiment with different arrangements and ideas until you find a setup that showcases your cameras in a way that makes you happy.\nuser: I've been collecting vintage cameras for three months now, and I've already amassed a pretty impressive collection. Do you have any advice on how to keep my cameras organized and easily accessible for maintenance and cleaning?\nassistant: Congratulations on building your vintage camera collection! Organizing and maintaining your cameras is crucial to preserve their condition and ensure they remain functional. Here are some tips to help you keep your cameras organized and easily accessible:\n\n**Organizing Your Collection:**",
+          "metadata": {
+            "sessionId": "15745da0-session-6",
+            "sessionDate": "10:01 pm on 21 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-21",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684627200000,
+            "temporalEventEndMs": 1684713600000
+          },
+          "similarity": 0.69018543,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:30.493Z",
+            "createdAt": "2026-12-11T15:01:46.726Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "4a526f7910453afea1374d",
+          "chunk": "Session date: 10:01 pm on 21 May, 2023\n\nuser: I'm looking for some advice on how to properly store and maintain my growing collection of vintage cameras. Do you have any tips on how to keep them in good condition and prevent damage?\nassistant: A wonderful hobby! Congratulations on building a collection of vintage cameras. Proper storage and maintenance are crucial to preserve their condition and ensure they remain functional for years to come. Here are some valuable tips to help you store and maintain your vintage cameras:\n\n**Storage:**",
+          "metadata": {
+            "sessionId": "15745da0-session-6",
+            "sessionDate": "10:01 pm on 21 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-21",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684627200000,
+            "temporalEventEndMs": 1684713600000
+          },
+          "similarity": 0.6900366499999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:30.493Z",
+            "createdAt": "2026-12-11T15:01:46.726Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "dafebcdcda833a2f5154d9",
+          "chunk": "your cameras in a way that showcases their beauty and significance can be a great way to enjoy them and share them with others. Here are some ideas for displaying your vintage cameras:\n\n**Shelves:**\n\n* **Tiered shelves:** Consider using tiered shelves or a multi-level display case to create a visually appealing arrangement. This allows you to showcase multiple cameras at different heights, adding depth and interest to the display.\n* **Customized shelves:** Design or find shelves with individual compartments or dividers to separate each camera, preventing them from touching and creating a clean, organized look.\n* **Rotating shelves:** Use rotating shelves or turntables to easily access and display cameras from different angles.\n\n**Display Cases:**",
+          "metadata": {
+            "sessionId": "15745da0-session-6",
+            "sessionDate": "10:01 pm on 21 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-21",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684627200000,
+            "temporalEventEndMs": 1684713600000
+          },
+          "similarity": 0.6762622,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:30.493Z",
+            "createdAt": "2026-12-11T15:01:46.726Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "f22726733a229063e714fc",
+          "chunk": "cameras is crucial to preserve their condition and ensure they remain functional. Here are some tips to help you keep your cameras organized and easily accessible:\n\n**Organizing Your Collection:**\n\n1. **Categorize and group:** Organize your cameras by type (e.g., rangefinders, SLRs, folding cameras), era, or brand. This makes it easier to find specific cameras and identify patterns or trends in your collection.\n2. **Label and inventory:** Label each camera with its make, model, and serial number. Create an inventory list or spreadsheet to track your collection, including details like condition, purchase date, and any repairs or maintenance performed.\n3. **Store cameras by priority:** Store your most valuable or frequently used cameras in an easily accessible location, while less frequently used cameras can be stored in a separate area.\n\n**Storage and Accessibility:**",
+          "metadata": {
+            "sessionId": "15745da0-session-6",
+            "sessionDate": "10:01 pm on 21 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-21",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684627200000,
+            "temporalEventEndMs": 1684713600000
+          },
+          "similarity": 0.6727773,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:30.493Z",
+            "createdAt": "2026-12-11T15:01:46.726Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "ed88ac1e50c64e1a78d4ee",
+          "chunk": "maintenance station:** Invest in a camera maintenance station or a portable cleaning kit that includes essential tools and supplies, making it easy to clean and maintain your cameras on the go.\n\nBy implementing these organizational strategies, you'll be able to easily access and maintain your vintage cameras, ensuring they remain in excellent condition and continue to capture amazing photos.\nuser: I'm also curious about the best way to store and display my Funko POP! figures. I've got a large collection of them, including the entire set of Marvel Cinematic Universe figures, and I want to make sure they're displayed in a way that showcases them nicely.\nassistant: A Funko POP! collection! Displaying your beloved figures in a way that showcases them nicely is a great way to enjoy your collection and share it with others. Here are some tips to help you store and display your Funko POP! figures:\n\n**Display Options:**",
+          "metadata": {
+            "sessionId": "15745da0-session-6",
+            "sessionDate": "10:01 pm on 21 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-21",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684627200000,
+            "temporalEventEndMs": 1684713600000
+          },
+          "similarity": 0.67169696,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:30.493Z",
+            "createdAt": "2026-12-11T15:01:46.726Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "557edda2403bd17d383f41",
+          "chunk": "and replace seals:** Inspect camera seals and replace them if they show signs of deterioration. This will help prevent light leaks and maintain the camera's functionality.\n\n**Additional Tips:**\n\n1. **Document your collection:** Keep a record of each camera, including its history, condition, and any maintenance or repairs performed.\n2. **Store accessories separately:** Keep camera accessories, such as lenses, flashes, and straps, in separate, labeled containers to prevent loss or damage.\n3. **Consider climate-controlled storage:** If you live in an area with extreme climate conditions, consider investing in a climate-controlled storage unit or a professional storage facility.\n4. **Join a camera collector community:** Connect with other collectors and enthusiasts to learn from their experiences, share knowledge, and gain access to resources and expertise.",
+          "metadata": {
+            "sessionId": "15745da0-session-6",
+            "sessionDate": "10:01 pm on 21 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-21",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684627200000,
+            "temporalEventEndMs": 1684713600000
+          },
+          "similarity": 0.6700843599999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:30.493Z",
+            "createdAt": "2026-12-11T15:01:46.726Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "NyAtFUQgc2WaA5zNr8UGVC",
+          "memory": "The user has a recently acquired 1960s Rolleiflex TLR and wants to find a vintage-camera specialist for servicing.",
+          "metadata": {
+            "sessionId": "15745da0-session-38",
+            "sessionDate": "3:56 pm on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": [
+                "2023-05-29"
+              ]
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.65294635,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:10.045Z",
+            "createdAt": "2026-12-11T15:07:10.045Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "Wy7dtYMMJDf4Eiqh3HCuCL",
+          "memory": "The user is revisiting creative nonfiction writing and wants more coding practice, especially front-end development; they are interested in making a photography website and photography tools or plugins.",
+          "metadata": {
+            "sessionId": "15745da0-session-44",
+            "sessionDate": "9:35 am on 30 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-30",
+              "eventDate": [
+                "2023-05-30"
+              ]
+            },
+            "temporalEventStartMs": 1685404800000,
+            "temporalEventEndMs": 1685491200000
+          },
+          "similarity": 0.61043578,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:31.543Z",
+            "createdAt": "2026-12-11T15:07:31.543Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 1561,
+      "answerDurationMs": 3925,
+      "totalDurationMs": 1062406,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    },
+    {
+      "questionId": "gpt4_2f8be40d",
+      "questionType": "multi-session",
+      "question": "How many weddings have I attended in this year?",
+      "score": 1,
+      "label": "correct",
+      "explanation": "The model's response correctly states that 3 weddings were attended and lists them, which is equivalent to the ground truth answer providing the count and the details of the weddings.",
+      "hypothesis": "Reasoning:\n1. **Analyze the Request:**\n   - Question: \"How many weddings have I attended in this year?\"\n   - Question Date: 2023/10/15\n   - Task: Count the number of weddings the user has attended in the current year (2023) based on the provided conversation chunks.\n\n2. **Analyze the Context/Chunks:**\n   - *Chunk 1:* Mentions \"...one of them was my cousin's wedding at a vineyard in August...\" (This is the user talking about attending their cousin's wedding).\n   - *Chunk 2:* Mentions \"...I just got back from my college roommate's wedding in the city, and it was beautiful - they had a rooftop garden ceremony... My friend Emily finally got to tie the knot with her partner Sarah...\" (This is the user attending their college roommate/friend Emily's wedding).\n   - *Chunk 3:* Mentions \"...I just got back from a friend's wedding last weekend, and it was amazing - the bride, Jen, looked stunning... at a rustic barn in the countryside...\" (This is the user attending their friend Jen's wedding).\n\n3. **Count the Weddings:**\n   - Wedding 1: Cousin's wedding at a vineyard (in August 2023).\n   - Wedding 2: College roommate/friend Emily's rooftop garden wedding.\n   - Wedding 3: Friend Jen's rustic barn wedding (attended last weekend relative to October 15, 2023).\n   - Total = 3 weddings.\n\n4. **Formulate the Answer:**\n   - State the number clearly (3 weddings) and briefly mention them based on the context to be helpful.\n\nAnswer:\nBased on the provided context, you have attended 3 weddings this year:\n1. Your cousin's wedding at a vineyard in August.\n2. Your college roommate/friend Emily's rooftop garden wedding.\n3. Your friend Jen's rustic barn wedding.",
+      "groundTruth": "I attended three weddings. The couples were Rachel and Mike, Emily and Sarah, and Jen and Tom.",
+      "searchResults": [
+        {
+          "id": "0a152bca6262638ddb1c79",
+          "chunk": "Session date: 5:48 am on 15 October, 2023\n\nuser: I'm getting married soon and I'm looking for some wedding venue ideas. I've been to a few weddings recently and one of them was my cousin's wedding at a vineyard in August, which was just stunning. Do you have any recommendations for outdoor wedding venues that could accommodate a similar atmosphere?\nassistant: Congratulations on your upcoming wedding!\n\nI'm thrilled to hear that your cousin's vineyard wedding inspired you. Vineyards are indeed a popular choice for outdoor weddings, and for good reason - the scenic beauty, rustic charm, and romantic ambiance they offer are hard to beat. Here are some outdoor wedding venue ideas that could provide a similar atmosphere to a vineyard wedding:",
+          "metadata": {
+            "sessionId": "gpt4_2f8be40d-session-9",
+            "sessionDate": "5:48 am on 15 October, 2023",
+            "temporalContext": {
+              "documentDate": "2023-10-15",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.6577562,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:03:13.488Z",
+            "createdAt": "2026-12-11T15:01:50.317Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "a2ae8f75094e428d057bb6",
+          "chunk": "menu, and other details together. Those memories will surely last a lifetime. Did you have a particular role or responsibility during the wedding, like being a maid of honor or giving a speech?\n\nAlso, I'm curious, how did you meet Alex, your sister's husband's best friend, at the bachelor party? Was it a fun and wild night, or more of a relaxed gathering?\nuser: Yeah, I was the maid of honor, and it was a lot of responsibility, but I'm glad I could be there for my sister. And, yeah, the bachelor party was a blast! It was actually where I met Alex, my sister's husband's best friend. We really hit it off, and we've been keeping in touch since then. We've even gone on a few casual dates, and I'm excited to see where things go. But anyway, back to Ryan, I think I'll suggest that brunch spot to him and see what he thinks.\nassistant: That's great that you were able to be there for your sister as the maid of honor! I'm sure she appreciated having you by her side on her special day.",
+          "metadata": {
+            "sessionId": "gpt4_2f8be40d-session-24",
+            "sessionDate": "10:57 am on 15 October, 2023",
+            "temporalContext": {
+              "documentDate": "2023-10-15",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.65744698,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:05:15.526Z",
+            "createdAt": "2026-12-11T15:02:09.784Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "4cc20cea242519d474e1b8",
+          "chunk": "Session date: 4:44 am on 15 October, 2023\n\nuser: I'm planning my own wedding and I need some help with finding a venue. I've always dreamed of having a small, outdoor ceremony, maybe at a beach or in a park. Do you have any recommendations or resources for finding the perfect spot? By the way, I just got back from my college roommate's wedding in the city, and it was beautiful - they had a rooftop garden ceremony overlooking the skyline, and it was so romantic. My friend Emily finally got to tie the knot with her partner Sarah, and it was amazing to see them so happy after waiting for marriage equality.\nassistant: Congratulations on your upcoming wedding! I'd be happy to help you find the perfect outdoor venue for your special day.\n\nIt sounds like you have a clear vision for a small, intimate ceremony in a beautiful natural setting. Here are some tips and resources to help you find the perfect spot:",
+          "metadata": {
+            "sessionId": "gpt4_2f8be40d-session-6",
+            "sessionDate": "4:44 am on 15 October, 2023",
+            "temporalContext": {
+              "documentDate": "2023-10-15",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.6533936300000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:36.988Z",
+            "createdAt": "2026-12-11T15:01:47.353Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "6b4b87bf5b0a907a17bf7f",
+          "chunk": "Session date: 7:23 pm on 15 October, 2023\n\nuser: I'm planning my own wedding and I was wondering if you could give me some tips on how to choose the perfect venue. By the way, I just got back from a friend's wedding last weekend, and it was amazing - the bride, Jen, looked stunning in her bohemian-inspired dress, and her husband, Tom, was clearly smitten with her. It was at a rustic barn in the countryside, and it was so cozy and relaxed.\nassistant: Congratulations on your upcoming wedding! I'm thrilled to help you with choosing the perfect venue. It sounds like you've just experienced a wonderful wedding yourself, and I'm sure it's given you some inspiration for your own big day.\n\nChoosing a venue is one of the most important decisions you'll make in the wedding planning process, as it sets the tone for the entire event. Here are some tips to consider when selecting the perfect venue:",
+          "metadata": {
+            "sessionId": "gpt4_2f8be40d-session-41",
+            "sessionDate": "7:23 pm on 15 October, 2023",
+            "temporalContext": {
+              "documentDate": "2023-10-15",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.64673364,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:28.129Z",
+            "createdAt": "2026-12-11T15:02:31.844Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "5757a0727b30a0ec4800fe",
+          "chunk": "assistant: That's great that you were able to be there for your sister as the maid of honor! I'm sure she appreciated having you by her side on her special day.\n\nIt's interesting that you met Alex at the bachelor party and have been keeping in touch since then. It sounds like there might be some potential there! But, of course, you're also considering Ryan, and it's good that you're taking things slow and getting to know both of them.\n\nBrunch sounds like a great idea for a date with Ryan. It's a casual, low-key setting that allows for good conversation and getting to know each other better. Just remember to be yourself, relax, and have fun! If it's meant to be, things will fall into place naturally.",
+          "metadata": {
+            "sessionId": "gpt4_2f8be40d-session-24",
+            "sessionDate": "10:57 am on 15 October, 2023",
+            "temporalContext": {
+              "documentDate": "2023-10-15",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.63579035,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:05:15.526Z",
+            "createdAt": "2026-12-11T15:02:09.784Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "4fcc3a5770c4587fa7c0d4",
+          "chunk": "the knot in a beautiful rooftop garden ceremony. Marriage equality is a wonderful thing, and it's amazing to see couples from all walks of life celebrating their love and commitment to each other.\n\nGood luck with your venue search, and I hope you find the perfect spot for your special day!\nuser: That's really helpful, thanks! I'll definitely check out those resources and start scouting locations. I'm also thinking about the guest list and trying to keep it intimate, like my college roommate's wedding, which only had about 50 guests. Do you have any tips on how to narrow down the guest list without hurting anyone's feelings?\nassistant: The guest list conundrum! It can be a challenging task, but I'm happy to offer some tips to help you navigate it:",
+          "metadata": {
+            "sessionId": "gpt4_2f8be40d-session-6",
+            "sessionDate": "4:44 am on 15 October, 2023",
+            "temporalContext": {
+              "documentDate": "2023-10-15",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.634736,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:36.988Z",
+            "createdAt": "2026-12-11T15:01:47.353Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "84886a17f60f26009672eb",
+          "chunk": "How do you think you'll approach your guest list? Do you have any specific concerns or challenges you're facing?\nuser: I think I'll start by categorizing my relationships like you suggested, and then prioritize the people I really want to be there. It might be tough, but I think it'll help me make some tough decisions. I'm also considering having a smaller, more casual celebration with friends who aren't invited to the wedding, like a post-wedding brunch or something. That way, I can still celebrate with them and catch up without feeling guilty about not inviting them to the wedding. What do you think about that idea?\nassistant: I think that's a fantastic idea! Having a smaller, casual celebration with friends who aren't invited to the wedding is a wonderful way to still share your special day with them and show your appreciation for their friendship. It's a thoughtful and considerate approach that acknowledges the importance of those relationships in your life.\n\nA post-wedding brunch or gathering can be a great way to:",
+          "metadata": {
+            "sessionId": "gpt4_2f8be40d-session-6",
+            "sessionDate": "4:44 am on 15 October, 2023",
+            "temporalContext": {
+              "documentDate": "2023-10-15",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.63121384,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:02:36.988Z",
+            "createdAt": "2026-12-11T15:01:47.353Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "z8DN9ZLcEfUw7wPqHQMhN2",
+          "memory": "Eve Lee is planning a small outdoor wedding for about 50: an orchard or dinner-party reception, possibly with a wine and cheese pairing station. She likes Rachel's vineyard and Emily's rooftop-restaurant atmosphere, seeking a venue still, and considering a casual meal for other friends. The plan includes acoustic and instrumental music; she is also seeking a musician.",
+          "metadata": {
+            "sessionId": "gpt4_2f8be40d-session-9",
+            "sessionDate": "5:48 am on 15 October, 2023",
+            "temporalContext": {
+              "documentDate": "2023-10-15",
+              "eventDate": [
+                "2023-10-15"
+              ]
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.6165933,
+          "isLatest": true,
+          "isInference": true,
+          "system": {
+            "updatedAt": "2026-12-11T15:03:13.488Z",
+            "createdAt": "2026-12-11T15:03:13.488Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "fzCfYiiaSgpJXTq44vfUZ2",
+          "memory": "Eve Lee favors an intimate outdoor wedding with natural elements and soft lighting, inspired by the cozy countryside-barn wedding of her book-club friend Jen.",
+          "metadata": {
+            "sessionId": "gpt4_2f8be40d-session-41",
+            "sessionDate": "7:23 pm on 15 October, 2023",
+            "temporalContext": {
+              "documentDate": "2023-10-15",
+              "eventDate": [
+                "2023-10-15"
+              ]
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.5919515,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:28.129Z",
+            "createdAt": "2026-12-11T15:07:28.129Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "mLAk7zzDYqoqqDtoZocohD",
+          "memory": "Eve Lee's wedding cousins are Rachel, with whom she worked as a bridesmaid, and Emily; Eve's friends are Emily and Sarah.",
+          "metadata": {
+            "sessionId": "gpt4_2f8be40d-session-9",
+            "sessionDate": "5:48 am on 15 October, 2023",
+            "temporalContext": {
+              "documentDate": "2023-10-15",
+              "eventDate": [
+                "2023-10-15"
+              ]
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.5913399500000001,
+          "isLatest": true,
+          "isInference": true,
+          "system": {
+            "updatedAt": "2026-12-11T15:03:13.488Z",
+            "createdAt": "2026-12-11T15:03:13.488Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 636,
+      "answerDurationMs": 8690,
+      "totalDurationMs": 1062999,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    },
+    {
+      "questionId": "gpt4_483dd43c",
+      "questionType": "temporal-reasoning",
+      "question": "Which show did I start watching first, 'The Crown' or 'Game of Thrones'?",
+      "score": 1,
+      "label": "correct",
+      "explanation": "The model correctly identifies that 'Game of Thrones' was watched first based on the reasoning and context.",
+      "hypothesis": "Reasoning:\n1. **Analyze the Request:** The user is asking which show they started watching first, 'The Crown' or 'Game of Thrones'.\n2. **Examine the Retrieved Context (Chunks):**\n   - For *Game of Thrones*: The user states, \"I've been meaning to check out 'Game of Thrones' for a while, and I finally started it about a month ago. I've finished the first four seasons so far...\" (Session date: 4:31 am on 29 May, 2023).\n   - For *The Crown*: The user states, \"I just finished binge-watching the third season of 'The Crown' on Netflix... I started it on a Sunday afternoon and finished the entire season in just 14 days...\" (Session date: 9:49 am on 29 May, 2023).\n3. **Determine Temporal Relationship/Sequence:**\n   - Both conversations took place on the same day (May 29, 2023).\n   - For *Game of Thrones*, the user started watching it \"about a month ago\".\n   - For *The Crown*, the user started it recently, finished season 3 in 14 days, and just finished it.\n   - Therefore, the user started watching 'Game of Thrones' about a month ago, which is earlier than when they started 'The Crown'.\n4. **Formulate the Answer:** State that 'Game of Thrones' was started first (about a month prior to May 29, 2023).\n\nAnswer:\nYou started watching 'Game of Thrones' first. You mentioned starting it about a month before May 29, 2023, whereas you started 'The Crown' more recently.",
+      "groundTruth": "'Game of Thrones'",
+      "searchResults": [
+        {
+          "id": "M3eVxSxqUy682oS7LhVUXP",
+          "memory": "The user recently finished The Crown season 3 on Netflix and has been rewatching Friends on HBO Max.",
+          "metadata": {
+            "sessionId": "gpt4_483dd43c-session-19",
+            "sessionDate": "9:49 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": [
+                "2023-05-29"
+              ]
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6559430399999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:04:14.823Z",
+            "createdAt": "2026-12-11T15:04:14.823Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "f1s4DcmniHfZHVjSPu8b7V",
+          "memory": "The user enjoys TV shows with engaging storylines and well-developed characters, including epic fantasy series such as Game of Thrones.",
+          "metadata": {
+            "sessionId": "gpt4_483dd43c-session-39",
+            "sessionDate": "4:31 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": [
+                "2023-05-29"
+              ]
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6514985600000001,
+          "isLatest": true,
+          "isInference": true,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:11.432Z",
+            "createdAt": "2026-12-11T15:07:11.432Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "c07312090c46cd4609cfe1",
+          "chunk": "These shows offer a mix of historical drama, romance, politics, and intrigue that might satisfy your craving for more \"Crown\"-like programming. Happy binge-watching!\nuser: I've seen some of these shows before, but I haven't watched all of them. I'll definitely check them out. By the way, I've also been re-watching some of my favorite episodes from \"Friends\" on HBO Max, which I've been subscribed to for about six months now. Do you think you can recommend some similar sitcoms or comedies that I might enjoy?\nassistant: A \"Friends\" fan, eh? I'm happy to recommend some sitcoms and comedies that you might enjoy. Since you've been re-watching \"Friends\" on HBO Max, I'll suggest some shows that share a similar tone, wit, and style:",
+          "metadata": {
+            "sessionId": "gpt4_483dd43c-session-19",
+            "sessionDate": "9:49 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6458035,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:04:14.823Z",
+            "createdAt": "2026-12-11T15:02:02.576Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "945f71c2ee53f92ab77028",
+          "chunk": "1. **Westworld**: Another HBO epic, set in a futuristic theme park where guests can interact with lifelike robots. It's a complex, thought-provoking series with a similar blend of action, drama, and politics.\n2. **Vikings**: A historical drama that follows the adventures of Ragnar Lothbrok, a legendary Viking warrior. Like \"Game of Thrones,\" it's known for its gritty battles, complex characters, and epic scope.\n3. **Rome**: Another historical drama, this one set in ancient Rome. It's a sweeping narrative with complex characters, politics, and battles, similar to \"Game of Thrones.\"\n4. **Outlander**: Based on the novels by Diana Gabaldon, this show follows a World War II nurse who travels back in time to 18th-century Scotland. It's a romantic, time-traveling epic with a strong female lead and plenty of action.\n5. **The Last Kingdom**: Set in 9th-century England, this show follows a Saxon man who must navigate the treacherous world of Viking invasions and royal politics. It's a historical drama with plenty of action and intrigue.",
+          "metadata": {
+            "sessionId": "gpt4_483dd43c-session-39",
+            "sessionDate": "4:31 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.64575052,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:11.432Z",
+            "createdAt": "2026-12-11T15:02:23.342Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "8935eb9e2cb0b59ac0375d",
+          "chunk": "All of these shows offer a mix of action, drama, and fantasy elements that fans of \"Game of Thrones\" tend to enjoy. I hope you find your next favorite show among these recommendations!\n\n(And, of course, don't forget to finish the remaining seasons of \"Game of Thrones\" – the final seasons are just as epic as the first four!)\nuser: That's a great list! I'll definitely check some of them out. I've also been watching some documentaries on Hulu, particularly the ones on true crime and science. Do you have any recommendations for documentaries on HBO Max?\nassistant: HBO Max has an impressive collection of documentaries, and I've got some fantastic recommendations for you:\n\n**True Crime:**",
+          "metadata": {
+            "sessionId": "gpt4_483dd43c-session-39",
+            "sessionDate": "4:31 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.63261235,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:11.432Z",
+            "createdAt": "2026-12-11T15:02:23.342Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "f29694b3528f24727d83ab",
+          "chunk": "Session date: 9:49 am on 29 May, 2023\n\nuser: I just finished binge-watching the third season of \"The Crown\" on Netflix, and I'm looking for some new shows to watch. I started it on a Sunday afternoon and finished the entire season in just 14 days, watching at least 2-3 episodes every day. Do you have any recommendations for shows similar to \"The Crown\"?\nassistant: A \"Crown\" binge-watcher, eh? Congratulations on devouring the entire season in just 14 days! I'm happy to help you find your next TV obsession. Here are some shows similar to \"The Crown\" that you might enjoy:",
+          "metadata": {
+            "sessionId": "gpt4_483dd43c-session-19",
+            "sessionDate": "9:49 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6288476599999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:04:14.823Z",
+            "createdAt": "2026-12-11T15:02:02.576Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "rKSzumxE7LrYtE8wB76Z38",
+          "memory": "The user has finished the first four seasons of Game of Thrones on HBO Max.",
+          "metadata": {
+            "sessionId": "gpt4_483dd43c-session-39",
+            "sessionDate": "4:31 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": [
+                "2023-05-29"
+              ]
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6285940400000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:11.432Z",
+            "createdAt": "2026-12-11T15:07:11.432Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "8f7df77db072c92f510887",
+          "chunk": "Session date: 4:31 am on 29 May, 2023\n\nuser: I'm looking for some new shows to watch on HBO Max. I've been meaning to check out \"Game of Thrones\" for a while, and I finally started it about a month ago. I've finished the first four seasons so far, and I'm really enjoying it. Do you have any other recommendations similar to \"Game of Thrones\"?\nassistant: \"Game of Thrones\" is an epic show! You're halfway through, and I'm sure you're hooked. If you're looking for similar shows on HBO Max, I've got some fantastic recommendations for you:",
+          "metadata": {
+            "sessionId": "gpt4_483dd43c-session-39",
+            "sessionDate": "4:31 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6277037999999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:07:11.432Z",
+            "createdAt": "2026-12-11T15:02:23.342Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "be41b5873ca82d06af7875",
+          "chunk": "These shows offer a mix of epic storytelling, complex characters, and fantastical world-building that might appeal to fans of \"Game of Thrones.\" Enjoy your fantasy binge-watching adventures!\n\nRemember, some of these shows might have a slower burn than \"Game of Thrones,\" but they're all worth investing time in. Let me know if you need more recommendations or have any specific preferences (e.g., light-hearted vs. dark, medieval vs. modern setting, etc.)!\nuser: I've been watching a lot of TV shows lately, and I'm also interested in checking out some documentaries on Hulu, particularly the ones on true crime and science. The last one I watched was on the life of Ted Bundy, which was really disturbing but also fascinating. Do you have any recommendations for similar documentaries or true crime series?\nassistant: True crime and science documentaries can be both fascinating and thought-provoking. I've got some recommendations for you:\n\n**True Crime Documentaries/Series:**",
+          "metadata": {
+            "sessionId": "gpt4_483dd43c-session-19",
+            "sessionDate": "9:49 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6197267799999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:04:14.823Z",
+            "createdAt": "2026-12-11T15:02:02.576Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "3df8abf0e27d68c9a61ed9",
+          "chunk": "1. **Victoria**: Another royal drama, this one follows the reign of Queen Victoria in the 19th century. It's also a Netflix original series, so you can expect similar production quality and historical accuracy.\n2. **Downton Abbey**: Although not strictly about royalty, this popular British period drama explores the lives of the aristocracy and their servants in the early 20th century.\n3. **The White Princess**: A Starz series based on Philippa Gregory's novel, it tells the story of Elizabeth of York, daughter of King Edward IV, and her marriage to Henry Tudor (later King Henry VII).\n4. **Outlander**: While not exclusively about royalty, this time-traveling romance series features a strong historical fiction element and explores the Jacobite risings in 18th-century Scotland.\n5. **The Tudors**: Another historical drama about the Tudor dynasty, this Showtime series focuses on the reign of King Henry VIII and his six wives.",
+          "metadata": {
+            "sessionId": "gpt4_483dd43c-session-19",
+            "sessionDate": "9:49 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.60626554,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:04:14.823Z",
+            "createdAt": "2026-12-11T15:02:02.576Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 1018,
+      "answerDurationMs": 6481,
+      "totalDurationMs": 1067232,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    },
+    {
+      "questionId": "c7dc5443",
+      "questionType": "knowledge-update",
+      "question": "What is my current record in the recreational volleyball league?",
+      "score": 1,
+      "label": "correct",
+      "explanation": "The response correctly identifies the current record as 5-2, matching the ground truth answer.",
+      "hypothesis": "Reasoning:\n1. **Analyze the Request:**\n   - Question: What is my current record in the recreational volleyball league?\n   - Question Date: 2023/07/21 (Fri) 20:30\n   - Constraint: Base the answer *only* on the provided context and prioritize information from the chunks.\n\n2. **Scan the Context/Chunks for Keywords:**\n   - Keywords: \"volleyball\", \"record\", \"Net Ninjas\", \"league\", wins/losses (e.g., \"5-2\", \"3-2\").\n   - Found Chunk 1 (from session date June 16, 2023): The user states, \"we're 3-2 so far!\" in the volleyball league.\n   - Found Chunk 2 (from session date June 28/30, 2023): The user states, \"our volleyball team, the Net Ninjas, is doing well with a 5-2 record.\"\n\n3. **Evaluate Temporal Relationships:**\n   - The earlier mention (June 16, 2023) says the record is 3-2.\n   - The later mention (June 28, 2023) says the record is 5-2.\n   - Since the later mention is closer to the current question date (July 21, 2023) and represents an update over time, the most current record provided in the context is 5-2.\n\n4. **Formulate the Answer:**\n   - The user's volleyball team (the Net Ninjas) has a 5-2 record according to the most recent context from June 2023.\n\nAnswer:\nBased on the most recent information in the provided context (dated June 28, 2023), your volleyball team (the Net Ninjas) has a record of 5-2.",
+      "groundTruth": "5-2",
+      "searchResults": [
+        {
+          "id": "7c320283d4355b18197ae3",
+          "chunk": "3. **Welcome all skill levels:** Emphasize that the league is recreational and open to players of all skill levels. This will help create a positive and inclusive environment.\n\n**League Operations:**\n\n1. **Appoint a commissioner:** Take on the role or appoint someone to oversee the league, manage schedules, and make decisions.\n2. **Create rules and guidelines:** Establish rules, such as game duration, scoring, and conduct expectations. Make sure to communicate these clearly to all participants.\n3. **Schedule referees or officials:** Hire referees or assign volunteers to officiate games and keep track of scores.\n4. **Keep track of standings:** Create a system to track team standings, scores, and stats.\n\n**Promoting the League:**",
+          "metadata": {
+            "sessionId": "c7dc5443-session-43",
+            "sessionDate": "2:20 pm on 30 June, 2023",
+            "temporalContext": {
+              "documentDate": "2023-06-30",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1688083200000,
+            "temporalEventEndMs": 1688169600000
+          },
+          "similarity": 0.63839298,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:19:01.214Z",
+            "createdAt": "2026-12-11T15:02:32.974Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "fZ6NjiaYeNSuHbQxXFaEta",
+          "memory": "The user is on the Net Ninjas volleyball team.",
+          "metadata": {
+            "sessionId": "c7dc5443-session-43",
+            "sessionDate": "2:20 pm on 30 June, 2023",
+            "temporalContext": {
+              "documentDate": "2023-06-30",
+              "eventDate": [
+                "2023-06-30"
+              ]
+            },
+            "temporalEventStartMs": 1688083200000,
+            "temporalEventEndMs": 1688169600000
+          },
+          "similarity": 0.63275278,
+          "isLatest": true,
+          "isInference": true,
+          "system": {
+            "updatedAt": "2026-12-11T15:19:01.214Z",
+            "createdAt": "2026-12-11T15:19:01.214Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "2c0814fc4c844921b4a463",
+          "chunk": "4. **Establish a format:** Determine the league's format, such as a round-robin tournament, playoffs, or a simple friendly league.\n\n**Recruiting Teams and Players:**\n\n1. **Create a sign-up process:** Design a sign-up sheet or online form for teams or individuals to register. Collect information like team names, player names, and contact details.\n2. **Encourage team formation:** Suggest that colleagues form teams with their department or colleagues they'd like to play with.\n3. **Welcome all skill levels:** Emphasize that the league is recreational and open to players of all skill levels. This will help create a positive and inclusive environment.\n\n**League Operations:**",
+          "metadata": {
+            "sessionId": "c7dc5443-session-43",
+            "sessionDate": "2:20 pm on 30 June, 2023",
+            "temporalContext": {
+              "documentDate": "2023-06-30",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1688083200000,
+            "temporalEventEndMs": 1688169600000
+          },
+          "similarity": 0.6264928599999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:19:01.214Z",
+            "createdAt": "2026-12-11T15:02:32.974Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "GFM6spZCvMLS6H6dYZdWPe",
+          "memory": "The user works out and plays volleyball and soccer for fitness.",
+          "metadata": {
+            "sessionId": "c7dc5443-session-7",
+            "sessionDate": "12:33 pm on 16 June, 2023",
+            "temporalContext": {
+              "documentDate": "2023-06-16",
+              "eventDate": [
+                "2023-06-16",
+                "2023-06-17"
+              ]
+            },
+            "temporalEventStartMs": 1686873600000,
+            "temporalEventEndMs": 1687046400000
+          },
+          "similarity": 0.6236954299999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:03:12.828Z",
+            "createdAt": "2026-12-11T15:03:12.828Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "HUJw9yCXZPwqVU8byA5fMu",
+          "memory": "The user is considering a season-finale mini tournament for the proposed office basketball league, inviting friends from their volleyball league.",
+          "metadata": {
+            "sessionId": "c7dc5443-session-43",
+            "sessionDate": "2:20 pm on 30 June, 2023",
+            "temporalContext": {
+              "documentDate": "2023-06-30",
+              "eventDate": [
+                "2023-06-30"
+              ]
+            },
+            "temporalEventStartMs": 1688083200000,
+            "temporalEventEndMs": 1688169600000
+          },
+          "similarity": 0.6225381,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:19:01.214Z",
+            "createdAt": "2026-12-11T15:19:01.214Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "6fYDZGMVFStb8gDeddPgAH",
+          "memory": "The user is considering starting a recreational basketball league at their office with group clinics and online resources; they plan to survey interest and consider using a co-organizer.",
+          "metadata": {
+            "sessionId": "c7dc5443-session-43",
+            "sessionDate": "2:20 pm on 30 June, 2023",
+            "temporalContext": {
+              "documentDate": "2023-06-30",
+              "eventDate": [
+                "2023-06-30"
+              ]
+            },
+            "temporalEventStartMs": 1688083200000,
+            "temporalEventEndMs": 1688169600000
+          },
+          "similarity": 0.6211054300000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:19:01.214Z",
+            "createdAt": "2026-12-11T15:19:01.214Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "d235621b01c0bd5bd21acb",
+          "chunk": "4. **Communicate Clearly:** Promote the prizes and recognition opportunities through regular updates and announcements to keep participants engaged and motivated.\n\nBy offering prizes and recognition, you can create a more engaging and competitive atmosphere in your office basketball league. Just remember to keep it fun and focused on building connections among colleagues!\nuser: I'm thinking of hosting a mini tournament to wrap up the season, and I'd like to invite some of my friends from the volleyball league to join in on the fun. Do you think it's a good idea to mix teams or keep them separate?\nassistant: What a great idea, Net Ninja! Hosting a mini tournament to wrap up the season is a fantastic way to create a fun and exciting conclusion to the league. Inviting friends from the volleyball league can add a new dynamic to the event and create opportunities for socializing and networking.\n\n**Mixing Teams:**\n\nPros:",
+          "metadata": {
+            "sessionId": "c7dc5443-session-43",
+            "sessionDate": "2:20 pm on 30 June, 2023",
+            "temporalContext": {
+              "documentDate": "2023-06-30",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1688083200000,
+            "temporalEventEndMs": 1688169600000
+          },
+          "similarity": 0.6197505,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:19:01.214Z",
+            "createdAt": "2026-12-11T15:02:32.974Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "dbe7b95d794b9d88671d24",
+          "chunk": "Session date: 2:20 pm on 30 June, 2023\n\nuser: Hey, I'm thinking of signing up for a triathlon in the fall, can you give me some tips on how to train for it? By the way, I'm feeling pretty confident about my athletic abilities lately, our volleyball team, the Net Ninjas, is doing well with a 5-2 record.\nassistant: Congratulations on your volleyball team's success, Net Ninjas are on a roll!\n\nNow, about that triathlon... Training for a triathlon requires a well-structured plan, dedication, and patience. As a confident athlete, you'll still need to adapt to the unique demands of a triathlon, which involves swimming, biking, and running. Here are some tips to get you started:",
+          "metadata": {
+            "sessionId": "c7dc5443-session-43",
+            "sessionDate": "2:20 pm on 30 June, 2023",
+            "temporalContext": {
+              "documentDate": "2023-06-30",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1688083200000,
+            "temporalEventEndMs": 1688169600000
+          },
+          "similarity": 0.6193937,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:19:01.214Z",
+            "createdAt": "2026-12-11T15:02:32.974Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "bb10cfbe2ef5483b771c79",
+          "chunk": "Session date: 12:33 pm on 16 June, 2023\n\nuser: I'm thinking about signing up for a triathlon in the fall, but I need to get a better sense of my fitness level. Can you help me track my progress and maybe provide some training plans? By the way, I've been doing pretty well in the volleyball league, we're 3-2 so far!\nassistant: Congratulations on your volleyball team's success! That's awesome!\n\nI'd be happy to help you track your progress and provide guidance on training plans for your triathlon goal. Before we get started, can you tell me a bit more about your current fitness level and experience with swimming, biking, and running?\n\nPlease answer the following questions:",
+          "metadata": {
+            "sessionId": "c7dc5443-session-7",
+            "sessionDate": "12:33 pm on 16 June, 2023",
+            "temporalContext": {
+              "documentDate": "2023-06-16",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1686873600000,
+            "temporalEventEndMs": 1686960000000
+          },
+          "similarity": 0.61629868,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:03:12.828Z",
+            "createdAt": "2026-12-11T15:01:48.175Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "58bfb9f5d68226ed3bebe0",
+          "chunk": "Session date: 7:26 pm on 28 June, 2023",
+          "metadata": {
+            "sessionId": "c7dc5443-session-37",
+            "sessionDate": "7:26 pm on 28 June, 2023",
+            "temporalContext": {
+              "documentDate": "2023-06-28",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1687910400000,
+            "temporalEventEndMs": 1687996800000
+          },
+          "similarity": 0.61627126,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T15:06:34.286Z",
+            "createdAt": "2026-12-11T15:02:24.181Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 2662,
+      "answerDurationMs": 9849,
+      "totalDurationMs": 1054939,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    }
+  ]
+}

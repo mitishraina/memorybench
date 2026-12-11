@@ -1,0 +1,237 @@
+{
+  "questionId": "d24813b1",
+  "question": "I'm thinking of inviting my colleagues over for a small gathering. Any tips on what to bake?",
+  "questionType": "single-session-preference",
+  "groundTruth": "The user would prefer baking suggestions that take into account their previous success with the lemon poppyseed cake, such as variations of that recipe or other desserts that share similar qualities. They might prefer suggestions that balance impressiveness with manageability, considering their previous experience. The user may not prefer overly complex or unfamiliar recipes, or suggestions that do not build upon their existing baking experience.",
+  "containerTag": "d24813b1-smoke",
+  "timestamp": "2026-12-11T16:06:48.006Z",
+  "durationMs": 959,
+  "results": [
+    {
+      "id": "8b62054174301372649a95",
+      "chunk": "I'm sure it will be a hit with your guests. The combination of lemon and lavender is unique and refreshing, and the pound cake texture will provide a nice contrast to the bright, citrusy flavors.\n\nRemember to have fun and enjoy the celebration with your friends and family. Birthdays are a special time to come together and make memories, and your delicious cake will be a great addition to the party.\n\nIf you have any more questions or need further assistance, feel free to ask. Otherwise, I wish you a wonderful time at the party, and I hope your guests love the cake!\nuser: I'm thinking of making a batch of chocolate chip cookies to bring to the party too. Do you have any tips on how to make the perfect chewy cookie?\nassistant: Chocolate chip cookies are a classic favorite! I'd be happy to help you with tips on making the perfect chewy cookie.\n\nHere are some secrets to achieving chewy cookies:",
+      "metadata": {
+        "sessionId": "d24813b1-session-37",
+        "sessionDate": "12:35 am on 29 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685318400000,
+        "temporalEventEndMs": 1685404800000
+      },
+      "similarity": 0.6801883,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:06:31.885Z",
+        "createdAt": "2026-12-11T15:02:25.014Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "aa0776c27d3f3de1908fca",
+      "chunk": "2. **Roasted Vegetables**: Add your favorite vegetables (such as carrots, potatoes, and onions) to the slow cooker with some olive oil and seasonings. Cook on low for 4-6 hours.\n\n**Desserts**\n\n1. **Chocolate Lava Cake**: Yes, you can make lava cake in a slow cooker! Mix together cake mix, eggs, and chocolate chips, then cook on low for 2-3 hours.\n2. **Apple Cider Donuts**: Mix together biscuit dough, apple cider, and cinnamon in the slow cooker. Cook on low for 2-3 hours, then dust with sugar.\n\nThese are just a few ideas to get you started. You can also explore different cuisines, such as Korean BBQ, Mexican, or Indian, for more inspiration. Make sure to check the cooking times and adjust according to your party schedule.",
+      "metadata": {
+        "sessionId": "d24813b1-session-36",
+        "sessionDate": "2:58 pm on 28 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-28",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685232000000,
+        "temporalEventEndMs": 1685318400000
+      },
+      "similarity": 0.66710943,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:07:08.528Z",
+        "createdAt": "2026-12-11T15:02:23.902Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "fc497a6b226503bef24d07",
+      "chunk": "Here's a simple recipe you can try:\n\n**Chewy Chocolate Chip Cookies Recipe:**\n\nIngredients:\n\n* 2 1/4 cups all-purpose flour\n* 1 tsp baking soda\n* 1 tsp salt\n* 1 cup unsalted butter, at room temperature\n* 3/4 cup white granulated sugar\n* 3/4 cup brown sugar\n* 2 large eggs\n* 2 cups semi-sweet chocolate chips\n* 1 tsp vanilla extract\n* Optional: 1-2 tbsp honey, corn syrup, or Greek yogurt\n\nInstructions:",
+      "metadata": {
+        "sessionId": "d24813b1-session-37",
+        "sessionDate": "12:35 am on 29 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685318400000,
+        "temporalEventEndMs": 1685404800000
+      },
+      "similarity": 0.66490453,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:06:31.885Z",
+        "createdAt": "2026-12-11T15:02:25.014Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "VpEWRWbdypCD7xTXq98qMc",
+      "memory": "Lisa Winters made lemon poppyseed cake for a colleague's going-away party and found it a hit.",
+      "metadata": {
+        "sessionId": "d24813b1-session-37",
+        "sessionDate": "12:35 am on 29 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-29",
+          "eventDate": [
+            "2023-05-29"
+          ]
+        },
+        "temporalEventStartMs": 1685318400000,
+        "temporalEventEndMs": 1685404800000
+      },
+      "similarity": 0.6641991,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:06:31.885Z",
+        "createdAt": "2026-12-11T15:06:31.885Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "7044cf4acd27471ebefa32",
+      "chunk": "Session date: 2:58 pm on 28 May, 2023\n\nuser: I'm looking for some recipe ideas for a party I'm hosting this weekend. I just got a new slow cooker from Bed Bath & Beyond, and I want to try out some new dishes. Do you have any suggestions?\nassistant: Congratulations on your new slow cooker! I'd be happy to help you with some delicious and easy recipe ideas that are perfect for a party. Here are a few suggestions:\n\n**Appetizers**\n\n1. **Spinach and Artichoke Dip**: A classic party favorite that's easy to make and always a hit. Simply add cream cheese, spinach, artichoke hearts, and Parmesan cheese to your slow cooker.\n2. **Sliders**: Place ground beef, onions, and seasonings in the slow cooker and cook on low for 6-8 hours. Serve on buns with your favorite toppings.\n3. **Chili Con Queso**: A flavorful and cheesy dip made with ground beef, tomatoes, and cheese. Serve with tortilla chips or crackers.\n\n**Main Course**",
+      "metadata": {
+        "sessionId": "d24813b1-session-36",
+        "sessionDate": "2:58 pm on 28 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-28",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685232000000,
+        "temporalEventEndMs": 1685318400000
+      },
+      "similarity": 0.66209286,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:07:08.528Z",
+        "createdAt": "2026-12-11T15:02:23.902Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "740b947a6f6d4b2c9fdd2a",
+      "chunk": "8. Bake for 10-12 minutes or until lightly golden brown.\n9. Remove from the oven and let cool on the baking sheet for 5 minutes before transferring to a wire rack to cool completely.\n\nRemember, the key to achieving chewy cookies is to not overbake them. Take them out of the oven when they're lightly golden brown and still slightly soft to the touch.\n\nI hope these tips and the recipe help you create the perfect chewy chocolate chip cookies for the party!",
+      "metadata": {
+        "sessionId": "d24813b1-session-37",
+        "sessionDate": "12:35 am on 29 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685318400000,
+        "temporalEventEndMs": 1685404800000
+      },
+      "similarity": 0.6611355,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:06:31.885Z",
+        "createdAt": "2026-12-11T15:02:25.014Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "1ec48829c91f1e1fc8fe83",
+      "chunk": "you started. You can also explore different cuisines, such as Korean BBQ, Mexican, or Indian, for more inspiration. Make sure to check the cooking times and adjust according to your party schedule.\n\nHave fun experimenting with your new slow cooker, and I hope your party is a success!\nuser: I love the idea of the Spinach and Artichoke Dip. Can you tell me what kind of cheese I should use?\nassistant: Spinach and Artichoke Dip is a party favorite, and the type of cheese you use can make a big difference in the flavor and texture. Here are a few options you can consider:",
+      "metadata": {
+        "sessionId": "d24813b1-session-36",
+        "sessionDate": "2:58 pm on 28 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-28",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685232000000,
+        "temporalEventEndMs": 1685318400000
+      },
+      "similarity": 0.65647626,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:07:08.528Z",
+        "createdAt": "2026-12-11T15:02:23.902Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "8a9a0b349f47cc5ed1a68a",
+      "chunk": "* If the ganache is too thick, you can reheat it in the microwave in 10-second increments, stirring between each interval, until it reaches the desired consistency.\n\nEnjoy your delicious chocolate cake with caramel ganache frosting!\nuser: I'm thinking of making a cake for my friend's birthday. Do you have any suggestions for a lemon flavored cake, like my lemon poppyseed cake that I made for a colleague's going-away party?\nassistant: Lemon poppyseed cake is a great choice! I'd be happy to help you with some suggestions for a delicious lemon-flavored cake for your friend's birthday.\n\nSince you mentioned your lemon poppyseed cake was a hit, I'll provide some ideas to build upon that success:",
+      "metadata": {
+        "sessionId": "d24813b1-session-37",
+        "sessionDate": "12:35 am on 29 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1685318400000,
+        "temporalEventEndMs": 1685404800000
+      },
+      "similarity": 0.65412885,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:06:31.885Z",
+        "createdAt": "2026-12-11T15:02:25.014Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "MGUAzyHbGiFLEDPwxdp7Tg",
+      "memory": "The user sought healthier, easy homemade snacks and cookie ideas, including healthier sweets for cravings and oatmeal raisin cookies with nuts.",
+      "metadata": {
+        "sessionId": "d24813b1-session-21",
+        "sessionDate": "12:16 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": [
+            "2023-05-25"
+          ]
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.63595504,
+      "isLatest": true,
+      "isInference": true,
+      "system": {
+        "updatedAt": "2026-12-11T15:04:33.592Z",
+        "createdAt": "2026-12-11T15:04:33.592Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "5C2roXHkCfhrCowmraj8Xc",
+      "memory": "The user bakes cookies on weekends.",
+      "metadata": {
+        "sessionId": "d24813b1-session-21",
+        "sessionDate": "12:16 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": [
+            "2023-05-25"
+          ]
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.62917084,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:04:33.592Z",
+        "createdAt": "2026-12-11T15:04:33.592Z",
+        "filepath": null
+      }
+    }
+  ]
+}

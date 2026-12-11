@@ -1,0 +1,237 @@
+{
+  "questionId": "a3838d2b",
+  "question": "How many charity events did I participate in before the 'Run for the Cure' event?",
+  "questionType": "temporal-reasoning",
+  "groundTruth": "4",
+  "containerTag": "a3838d2b-fail-lite",
+  "timestamp": "2026-12-11T17:16:13.853Z",
+  "durationMs": 804,
+  "results": [
+    {
+      "id": "61bdb2317832a1c329f4cf",
+      "chunk": "If you don't mind me asking, what was it about the \"Run for the Cure\" event that resonated with you? Was there a particular moment or experience that stood out to you during the event?\n\nAlso, are there any other charity events or causes that you're interested in participating in or supporting in the future?\nuser: The \"Run for the Cure\" event was truly inspiring, and I think what resonated with me the most was seeing so many people come together for a common cause. There were over 5,000 participants, and the energy was electric! Crossing the finish line and knowing that I'd raised $250 for breast cancer research was an incredible feeling.\n\nAs for future charity events, I'm actually interested in exploring more cycling events, as I mentioned earlier. I've also been considering participating in a charity swim event to support a local children's hospital. I've never done a swim event before, but I'm excited to challenge myself and learn something new.",
+      "metadata": {
+        "sessionId": "a3838d2b-session-12",
+        "sessionDate": "3:49 am on 29 November, 2023",
+        "temporalContext": {
+          "documentDate": "2023-11-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1701216000000,
+        "temporalEventEndMs": 1701302400000
+      },
+      "similarity": 0.75676787,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.884Z",
+        "createdAt": "2026-12-11T16:59:12.905Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "663722abfcfa1660a3dd0c",
+      "chunk": "forward to participating in more charity events. Running 5 kilometers is no easy feat, and you should be proud of yourself for pushing through and making a difference for breast cancer research.\n\nIt's wonderful that you're enthusiastic about getting back into cycling and exploring more charity events. Remember to pace yourself, stay safe, and have fun along the way. Charity events are an excellent way to challenge yourself, give back to the community, and connect with like-minded individuals.\n\nIf you don't mind me asking, what was it about the \"Run for the Cure\" event that resonated with you? Was there a particular moment or experience that stood out to you during the event?",
+      "metadata": {
+        "sessionId": "a3838d2b-session-12",
+        "sessionDate": "3:49 am on 29 November, 2023",
+        "temporalContext": {
+          "documentDate": "2023-11-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1701216000000,
+        "temporalEventEndMs": 1701302400000
+      },
+      "similarity": 0.7462284,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.884Z",
+        "createdAt": "2026-12-11T16:59:12.905Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "e4PCc7WLjj9pjsfTQSjNuy",
+      "memory": "The user completed a 5 km Run for the Cure, raising $250 for breast cancer research; the shared purpose and spirit of the event were most meaningful to them.",
+      "metadata": {
+        "sessionId": "a3838d2b-session-12",
+        "sessionDate": "3:49 am on 29 November, 2023",
+        "temporalContext": {
+          "documentDate": "2023-11-29",
+          "eventDate": [
+            "2023-10-15"
+          ]
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.7338664500000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.884Z",
+        "createdAt": "2026-12-11T17:01:07.884Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "187e7211d6f261b2cd7518",
+      "chunk": "also been considering participating in a charity swim event to support a local children's hospital. I've never done a swim event before, but I'm excited to challenge myself and learn something new.\n\nWhat about you? Do you have any recommendations for charity events or causes that I might be interested in?\nassistant: I'm so glad to hear that the \"Run for the Cure\" event was such a powerful experience for you! It's amazing to see people come together for a common cause, and the energy of the event can be truly electrifying.\n\nIt's great that you're considering exploring more cycling events, and taking on a charity swim event is a fantastic way to challenge yourself and support a wonderful cause. You'll likely find that the sense of accomplishment and fulfillment you get from participating in charity events is addictive, and it's wonderful that you're looking to continue making a difference.",
+      "metadata": {
+        "sessionId": "a3838d2b-session-12",
+        "sessionDate": "3:49 am on 29 November, 2023",
+        "temporalContext": {
+          "documentDate": "2023-11-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1701216000000,
+        "temporalEventEndMs": 1701302400000
+      },
+      "similarity": 0.729169,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.884Z",
+        "createdAt": "2026-12-11T16:59:12.905Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "53ca6fe0342f666957cbd6",
+      "chunk": "Session date: 3:49 am on 29 November, 2023\n\nuser: I'm looking for some tips on how to stay motivated to continue participating in charity events. I just ran 5 kilometers in the \"Run for the Cure\" event on October 15th and raised $250 for breast cancer research, which was an amazing experience.\nassistant: Congratulations on your achievement! It's fantastic that you participated in the \"Run for the Cure\" event and raised $250 for breast cancer research. Staying motivated to continue participating in charity events can be challenging, but here are some tips to help you maintain your enthusiasm:",
+      "metadata": {
+        "sessionId": "a3838d2b-session-12",
+        "sessionDate": "3:49 am on 29 November, 2023",
+        "temporalContext": {
+          "documentDate": "2023-11-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1701216000000,
+        "temporalEventEndMs": 1701302400000
+      },
+      "similarity": 0.687279,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.884Z",
+        "createdAt": "2026-12-11T16:59:12.905Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "50017176ed6067eeb84ff0",
+      "chunk": "Remember, the key to preparing for a cycling event is consistency and gradual progression. Start with small, achievable goals, and build up your fitness and confidence over time. Good luck with your event, and most importantly, have fun!\nuser: That's really helpful, thanks! I've been meaning to get back into cycling for a while now, and this gives me a good starting point. By the way, I just got back from the \"Run for the Cure\" event on October 15th, where I ran 5 kilometers to raise money for breast cancer research. It was an incredible experience, and I'm looking forward to doing more charity events in the future.\nassistant: Congratulations on completing the \"Run for the Cure\" event! That's amazing! It's great to hear that you had an incredible experience and are already looking forward to participating in more charity events. Running 5 kilometers is no easy feat, and you should be proud of yourself for pushing through and making a difference for breast cancer research.",
+      "metadata": {
+        "sessionId": "a3838d2b-session-12",
+        "sessionDate": "3:49 am on 29 November, 2023",
+        "temporalContext": {
+          "documentDate": "2023-11-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1701216000000,
+        "temporalEventEndMs": 1701302400000
+      },
+      "similarity": 0.67598152,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.884Z",
+        "createdAt": "2026-12-11T16:59:12.905Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "6d12b482d2213e4d9205aa",
+      "chunk": "You'll likely find that the sense of accomplishment and fulfillment you get from participating in charity events is addictive, and it's wonderful that you're looking to continue making a difference.\n\nAs a digital AI assistant, I don't have personal recommendations or preferences, but I can certainly help you explore different charity events and causes that might align with your interests! If you're interested in cycling events, you might consider looking into events that support organizations like the National Multiple Sclerosis Society, the American Heart Association, or the American Diabetes Association.\n\nFor swimming events, you might consider supporting organizations like the Boys & Girls Clubs of America, the YMCA, or the Special Olympics. There are countless charity events and causes out there, so it's essential to find ones that resonate with you and your values.",
+      "metadata": {
+        "sessionId": "a3838d2b-session-12",
+        "sessionDate": "3:49 am on 29 November, 2023",
+        "temporalContext": {
+          "documentDate": "2023-11-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1701216000000,
+        "temporalEventEndMs": 1701302400000
+      },
+      "similarity": 0.6709504,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.884Z",
+        "createdAt": "2026-12-11T16:59:12.905Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "drsnPXFYxKBVDwtDhduEk5",
+      "memory": "The user volunteered at the 'Food for Thought' charity gala and liked the experience.",
+      "metadata": {
+        "sessionId": "a3838d2b-session-37",
+        "sessionDate": "5:08 am on 29 November, 2023",
+        "temporalContext": {
+          "documentDate": "2023-11-29",
+          "eventDate": [
+            "2023-09-25"
+          ]
+        },
+        "temporalEventStartMs": 1695600000000,
+        "temporalEventEndMs": 1695686400000
+      },
+      "similarity": 0.6631642600000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:05:24.285Z",
+        "createdAt": "2026-12-11T17:05:24.285Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "88ca50c4c42eb71d3447b3",
+      "chunk": "Remember, every small step counts, and your contributions make a difference. Keep up the great work, and I'm sure you'll continue to stay motivated to participate in charity events!\nuser: I totally agree with your tips, especially the one about setting new goals. Speaking of which, I'm thinking of registering for a cycling event next month. Can you suggest some popular cycling routes in my area?\nassistant: That's great to hear! Setting new goals is an excellent way to stay motivated. I'd be happy to help you find popular cycling routes in your area. However, I'm a large language model, I don't have access to your location. But I can suggest a few ways to find popular cycling routes in your area:",
+      "metadata": {
+        "sessionId": "a3838d2b-session-12",
+        "sessionDate": "3:49 am on 29 November, 2023",
+        "temporalContext": {
+          "documentDate": "2023-11-29",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1701216000000,
+        "temporalEventEndMs": 1701302400000
+      },
+      "similarity": 0.6623852299999999,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.884Z",
+        "createdAt": "2026-12-11T16:59:12.905Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "f6iMdaCHJsvbELLNWFGu4g",
+      "memory": "The user plans a 10 km charity cycling event in December and is rebuilding cycling fitness as a beginner; they are interested in a charity swim for a local children's hospital.",
+      "metadata": {
+        "sessionId": "a3838d2b-session-12",
+        "sessionDate": "3:49 am on 29 November, 2023",
+        "temporalContext": {
+          "documentDate": "2023-11-29",
+          "eventDate": [
+            "2023-11-29"
+          ]
+        },
+        "temporalEventStartMs": 1701216000000,
+        "temporalEventEndMs": 1701302400000
+      },
+      "similarity": 0.65716088,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:07.884Z",
+        "createdAt": "2026-12-11T17:01:07.884Z",
+        "filepath": null
+      }
+    }
+  ]
+}

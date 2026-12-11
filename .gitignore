@@ -2,7 +2,9 @@
 /supermemory/
 /supermemory_assets/
 /node_modules
-/data/
+/data/*
+# Run outputs are tracked so others can study them; the dataset stays ignored
+!/data/runs/
 /rmscripts/
 
 .env
