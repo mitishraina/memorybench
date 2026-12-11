@@ -1,0 +1,12 @@
+{
+  "description": "Failed-case subset: questions Supermemory itself misses on its public LongMemEval run page (experiments/supermemory_published_misses.json). Verified on the page, not prompt-tuned, not abstention; random.seed(42), 2 per category for KU/TR/MS. Ingested on the second Supermemory account.",
+  "seed": 42,
+  "questions": [
+    { "id": "a2f3aa27", "type": "knowledge-update" },
+    { "id": "07741c44", "type": "knowledge-update" },
+    { "id": "370a8ff4", "type": "temporal-reasoning" },
+    { "id": "a3838d2b", "type": "temporal-reasoning" },
+    { "id": "7405e8b1", "type": "multi-session" },
+    { "id": "7024f17c", "type": "multi-session" }
+  ]
+}

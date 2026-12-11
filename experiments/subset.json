@@ -1,0 +1,48 @@
+{
+  "description": "LongMemEval-S subset sized for the $5/month Supermemory free plan. First 5 = the smoke run (-l 5). The rest were picked with random.seed(42), one per category, from non-abstention questions not already used. `deferred` = picked but not ingested yet (waiting for the 2027-01-11 credit reset).",
+  "seed": 42,
+  "questions": [
+    {
+      "id": "15745da0",
+      "type": "single-session-user",
+      "source": "smoke"
+    },
+    {
+      "id": "d24813b1",
+      "type": "single-session-preference",
+      "source": "smoke"
+    },
+    {
+      "id": "c7dc5443",
+      "type": "knowledge-update",
+      "source": "smoke"
+    },
+    {
+      "id": "gpt4_483dd43c",
+      "type": "temporal-reasoning",
+      "source": "smoke"
+    },
+    {
+      "id": "gpt4_2f8be40d",
+      "type": "multi-session",
+      "source": "smoke"
+    },
+    {
+      "id": "5809eb10",
+      "type": "single-session-assistant",
+      "source": "seed42"
+    },
+    {
+      "id": "b46e15ed",
+      "type": "temporal-reasoning",
+      "source": "seed42"
+    }
+  ],
+  "deferred": [
+    {
+      "id": "4d6b87c8",
+      "type": "knowledge-update",
+      "source": "seed42"
+    }
+  ]
+}

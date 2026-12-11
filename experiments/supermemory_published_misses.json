@@ -1,0 +1,276 @@
+{
+  "source": "https://supermemory.ai/research/runs/longmemeval.md (fetched 2026-12-11; entries 001-402 read verbatim, 403-500 not verified)",
+  "their_setup": "one hybrid search per question, 30 results, answered by Claude Sonnet 5.5; prompts tuned on 31 questions",
+  "misses": [
+    {
+      "id": "031748ae_abs",
+      "page_id": "031748ae",
+      "type": "knowledge-update",
+      "page_type": "Knowledge update",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": true
+    },
+    {
+      "id": "07741c44",
+      "page_id": "07741c44",
+      "type": "knowledge-update",
+      "page_type": "Knowledge update",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "0a995998",
+      "page_id": "0a995998",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": true,
+      "abstention": false
+    },
+    {
+      "id": "370a8ff4",
+      "page_id": "370a8ff4",
+      "type": "temporal-reasoning",
+      "page_type": "Temporal reasoning",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "37f165cf",
+      "page_id": "37f165cf",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "4100d0a0",
+      "page_id": "4100d0a0",
+      "type": "single-session-user",
+      "page_type": "Single-session user",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "46a3abf7",
+      "page_id": "46a3abf7",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "51a45a95",
+      "page_id": "51a45a95",
+      "type": "single-session-user",
+      "page_type": "Single-session user",
+      "verified_on_page": true,
+      "prompt_tuned_on": true,
+      "abstention": false
+    },
+    {
+      "id": "618f13b2",
+      "page_id": "618f13b2",
+      "type": "knowledge-update",
+      "page_type": "Knowledge update",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "6cb6f249",
+      "page_id": "6cb6f249",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "6d550036",
+      "page_id": "6d550036",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": true,
+      "abstention": false
+    },
+    {
+      "id": "7024f17c",
+      "page_id": "7024f17c",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "7405e8b1",
+      "page_id": "7405e8b1",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "778164c6",
+      "page_id": "778164c6",
+      "type": "single-session-assistant",
+      "page_type": "Single-session assistant",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "9a707b81",
+      "page_id": "9a707b81",
+      "type": "temporal-reasoning",
+      "page_type": "Temporal reasoning",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "9ee3ecd6",
+      "page_id": "9ee3ecd6",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "a2f3aa27",
+      "page_id": "a2f3aa27",
+      "type": "knowledge-update",
+      "page_type": "Knowledge update",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "a3838d2b",
+      "page_id": "a3838d2b",
+      "type": "temporal-reasoning",
+      "page_type": "Temporal reasoning",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "a82c026e",
+      "page_id": "a82c026e",
+      "type": "single-session-user",
+      "page_type": "Single-session user",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "a96c20ee_abs",
+      "page_id": "a96c20ee",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": true
+    },
+    {
+      "id": "bf659f65",
+      "page_id": "bf659f65",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "c18a7dc8",
+      "page_id": "c18a7dc8",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "d01c6aa8",
+      "page_id": "d01c6aa8",
+      "type": "temporal-reasoning",
+      "page_type": "Temporal reasoning",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "d52b4f67",
+      "page_id": "d52b4f67",
+      "type": "single-session-user",
+      "page_type": "Single-session user",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "d851d5ba",
+      "page_id": "d851d5ba",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "efc3f7c2",
+      "page_id": "efc3f7c2",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": true,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "gpt4_2ba83207",
+      "page_id": "2ba83207",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": false,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "gpt4_2f8be40d",
+      "page_id": "2f8be40d",
+      "type": "multi-session",
+      "page_type": "Multi-session",
+      "verified_on_page": false,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "gpt4_4fc4f797",
+      "page_id": "4fc4f797",
+      "type": "temporal-reasoning",
+      "page_type": "Temporal reasoning",
+      "verified_on_page": false,
+      "prompt_tuned_on": false,
+      "abstention": false
+    },
+    {
+      "id": "gpt4_65aabe59",
+      "page_id": "65aabe59",
+      "type": "temporal-reasoning",
+      "page_type": "Temporal reasoning",
+      "verified_on_page": false,
+      "prompt_tuned_on": false,
+      "abstention": false
+    }
+  ]
+}
