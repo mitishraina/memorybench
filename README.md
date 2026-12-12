@@ -1,211 +1,249 @@
-# MemoryBench
+# Where Agent Memory Breaks: a failure study of Supermemory on LongMemEval
 
-A pluggable benchmarking framework for evaluating memory and context systems.
+*A hand-checked look at the questions Supermemory gets wrong on LongMemEval-S, run on a fork of [MemoryBench](https://github.com/supermemoryai/memorybench). By Mitish Raina, December 2026.*
 
-<img width="3584" height="2154" alt="original" src="https://github.com/user-attachments/assets/7fe49b7e-ed0b-4861-92a5-fa5d199cfc72" />
+> This repo is a fork of [supermemoryai/memorybench](https://github.com/supermemoryai/memorybench), and the study lives on its `main` branch. The work was built phase by phase on the [`study/longmemeval-failure-analysis`](https://github.com/mitishraina/memorybench/tree/study/longmemeval-failure-analysis) branch, so its commits show each step. The original MemoryBench README is in [docs/MEMORYBENCH.md](docs/MEMORYBENCH.md). This page is the full study, written as the story of how it went.
 
+**In short:** I expected Supermemory's failures to come from the answer model misreading good memories. After reading every failure by hand, I found **none** of that. 3 failures were search not finding part of the answer, and 4 were problems with the benchmark itself. Correcting 1 ground-truth answer with plainly wrong math turned every answer to that question from wrong to right.
 
-## Features
+---
 
-- 🔌 Interoperable: mix and match any provider with any benchmark
-- 🧩 Bring your own benchmarks: plug in custom datasets and tasks
-- ♻️ Checkpointed runs: resume from any pipeline stage (ingest → index → search → answer → evaluate)
-- 🆚 Multi‑provider comparison: run the same benchmark across providers side‑by‑side
-- 🧪 Judge‑agnostic: swap GPT‑4o, Claude, Gemini, etc. without code changes
-- 📊 Structured reports: export run status, failures, and metrics for analysis
-- 🖥️ Web UI: inspect runs, questions, and failures interactively, in real-time!
+## 1. The question I started with
 
+Supermemory reports about **97% recall** on LongMemEval-S, a benchmark where an assistant has to answer questions about a user from ~50 past chat sessions (~115K tokens). So retrieval looks close to solved.
 
-```
-┌─────────────┐    ┌─────────────┐    ┌─────────────┐
-│  Benchmarks │    │  Providers  │    │   Judges    │
-│  (LoCoMo,   │    │ (Supermem,  │    │  (GPT-4o,   │
-│  LongMem..) │    │  Mem0, Zep) │    │  Claude..)  │
-└──────┬──────┘    └──────┬──────┘    └──────┬──────┘
-       └──────────────────┼──────────────────┘
-                         ▼
-             ┌───────────────────────┐
-             │      MemoryBench      │
-             └───────────┬───────────┘
-                         ▼
-   ┌────────┬─────────┬────────┬──────────┬────────┐
-   │ Ingest │ Indexing│ Search │  Answer  │Evaluate│
-   └────────┴─────────┴────────┴──────────┴────────┘
-```
+But the same report shows answer accuracy falling to about **85%** when the answering model changes from gpt-4o to gpt-5 or gemini-3-pro. The drops are biggest on three question types:
 
-## Quick Start
+- **Knowledge-update (KU):** "What is my *current* X?" when X changed over time.
+- **Temporal-reasoning (TR):** questions that need date math.
+- **Multi-session (MS):** questions that combine or count facts across several chats.
+
+If search finds the right memories 97% of the time, why are the answers wrong? My guess was that the failures happen **after retrieval**: the model gets the right memories and misuses them. I wrote that down as four hypotheses to test:
+
+- ***H1:*** Most failures are answer misses: the evidence was retrieved and the model misused it.
+- ***H2:*** KU questions fail because the model picks an old fact over the new one.
+- ***H3:*** TR questions fail because the model gets the dates wrong.
+- ***H4:*** MS questions fail because the model misses items spread across results.
+
+## 2. Setting it up on a small budget
+
+MemoryBench is Supermemory's open benchmark harness. It runs every question through five steps: **ingest** the chat history into Supermemory, wait for it to **index**, **search** with the question, have a model **answer** from the search results, and have a judge model **evaluate** the answer.
+
+I had two Supermemory free plans (about $10 of credit in total) and the Gemini free tier. Ingestion is the expensive step, so the plan had to be: **ingest each question once, then reuse it for everything.** MemoryBench couldn't do that out of the box, so I added flags to the fork:
+
+- `--questions-file`: run a fixed list of questions instead of the first N.
+- `--reuse-ingest-from`: reuse chat history already ingested by an earlier run.
+- `--temperature`, `--seed`, `--judge-temperature`: control randomness, so runs can be repeated.
+- [`scripts/copy-run.ts`](scripts/copy-run.ts): copy a run's saved search results into a new run, so a different model can answer the **same** results at no Supermemory cost.
+
+With that, I picked **13 questions**:
+
+- **7 random ones** covering all six question types ([subset.json](experiments/subset.json)), as a sanity check.
+- **6 that Supermemory's own published run gets wrong** ([subset_failed.json](experiments/subset_failed.json)), because failures are what I wanted to study.
+
+Each was answered by two models, `gemini-3.5-flash-lite` and `gemini-3.5-flash`, with three seeds each. That's **78 graded answers**, all from the same saved search results, so any difference between runs comes from the model or the judge, not from search.
+
+## 3. First results
+
+| Questions | flash-lite (seeds 1 / 2 / 3) | flash (seeds 1 / 2 / 3) |
+|---|---|---|
+| 7 random | 6 / 7 / 7 | 6 / 6 / 6 |
+| 6 of Supermemory's misses | 1 / 0 / 1 | 0 / 0 / 0 |
+
+The random questions mostly pass. The known misses mostly fail, for both models and every seed. **7 questions failed at least once.** Those seven are the study.
+
+## 4. Reading every failure
+
+An accuracy number can't tell a retrieval problem from a reading problem, so I checked each failure by hand, the same way every time. `<run>` is a run name like `fail-lite`, and `<id>` is a question ID like `370a8ff4`.
+
+1. **What's the ground truth?** The answer the benchmark expects.
+   Source: `groundTruth` in [`data/runs/<run>/results/<id>.json`](data/runs/fail-lite/results/)
+2. **Where's the proof?** The dataset lists the past chats that contain the answer (`answer_session_ids`). I read those chats in `haystack_sessions` and found the exact sentence.
+   Source: `data/benchmarks/longmemeval/datasets/questions/<id>.json` (not in the repo; MemoryBench downloads it on the first run)
+3. **Did search return that sentence?** If not, it's a **retrieval miss**.
+   Source: the 10 `results` in [`data/runs/<run>/results/<id>.json`](data/runs/fail-lite/results/)
+4. **Did the model use it correctly?** If not, it's an **answer miss**. If it did and was still marked wrong, it's a **judge error**.
+   Source: `phases.answer.hypothesis` (the model's answer) and `phases.evaluate.explanation` (the judge's reason) in [`data/runs/<run>/checkpoint.json`](data/runs/fail-lite/checkpoint.json)
+5. **Does the proof agree with the ground truth?** If not, it's a **dataset error**.
+   Source: compare steps 1 and 2.
+
+All of this can also be browsed in MemoryBench's web UI (`bun run src/index.ts serve`, then open a run and a question).
+
+Step 3 has to check the *sentence*, not just the chat. Twice, search returned pieces of the right chat but not the piece containing the answer. A chat-level check would have called those hits.
+
+The label and reason for each failure are in [analysis/classify_failures.ts](analysis/classify_failures.ts).
+
+## 5. What I found
+
+| What went wrong | KU | MS | TR | Total |
+|---|---|---|---|---|
+| Retrieval miss | 1 | 1 | 1 | **3** |
+| Dataset error | 1 | 1 | 1 | **3** |
+| Judge error | 0 | 1 | 0 | **1** |
+| Answer miss | 0 | 0 | 0 | **0** |
+
+**Zero answer misses.** The models never misread good evidence. The 7 failures fell into four patterns:
+
+| Pattern | What happens | Questions |
+|---|---|---|
+| **F1. Crowding** | One topic fills every search slot, so the rest of the answer is never retrieved | 2 |
+| **F2. Old fact lost** | The question asks for an earlier fact, and only the newer one is retrieved | 1 |
+| **F3. Benchmark is wrong** | The ground truth itself is wrong or ambiguous | 3 |
+| **F4. Picky judge** | The same meaning gets a different grade depending on wording | 1 |
+
+### F1. Crowding: one topic takes every search slot
+
+**Example 1** (`7405e8b1`, multi-session)
+- **Question:** "Did I get a higher discount on my first HelloFresh order than on my first UberEats order?"
+- **Ground truth:** yes (40% vs 20%)
+- **Evidence:** one chat says "I tried HelloFresh and got a 40% discount on my first order"; another says "I got 20% off my UberEats order".
+- **Search returned:** 10 results, **all about UberEats or Grubhub**. HelloFresh doesn't appear once, even though the HelloFresh chat was retrieved (through its UberEats paragraphs).
+- **Model answered:** "I don't know, there's nothing about HelloFresh." Honest, given what it saw.
+
+**Example 2** (`a3838d2b`, temporal-reasoning)
+- **Question:** "How many charity events did I take part in before 'Run for the Cure'?"
+- **Ground truth:** 4
+- **Search returned:** **9 of 10 results from the one chat about Run for the Cure.** Only 1 of the 4 earlier events made it in.
+- **Model answered:** 1, with correct date logic for what it had.
+
+**Why it happens:** the question names one thing prominently. Results about that thing fill all 10 slots, and the other part of the answer never makes the cut.
+
+### F2. The old fact gets lost
+
+**Example** (`07741c44`, knowledge-update)
+- **Question:** "Where did I *initially* keep my old sneakers?"
+- **Ground truth:** under my bed
+- **Evidence:** in August, "I've been keeping them under my bed". In November, plans to move them to a shoe rack.
+- **Search returned:** the shoe-rack chat several times, plus the piece of the August chat that starts **right after** the "under my bed" sentence. Nothing mentions the bed.
+- **Model answered:** "shoe rack".
+
+**Why it happens:** Supermemory is built to track the *latest* version of a fact, but this question asks for the *original*. I couldn't confirm whether the old fact was replaced by the update or never extracted; checking needs a search that includes forgotten memories, and I was out of credit. Either way, the history was gone when it was needed.
+
+### F3. The benchmark is wrong
+
+**Clear error** (`370a8ff4`, temporal-reasoning)
+- **Question:** "How many weeks had passed since I recovered from the flu when I went on my 10th jog outdoors?"
+- **Ground truth:** 15
+- **Evidence:** recovered **January 19**, 10th jog on **April 10**. That's **81 days, about 11.6 weeks**. Fifteen weeks would be early May.
+- **Model answered:** every answer from both models found both dates and said about 11 to 12 weeks. Every one was marked wrong.
+
+**Judgment calls:** two more look ambiguous rather than wrong, so here's the evidence; you decide.
+
+| Question | Ground truth | What the chats say | Models answered |
+|---|---|---|---|
+| "How many Instagram followers do I have now?" (`a2f3aa27`) | 1300 | "I've got 1250 followers", then later "I think I'm **close to** 1300 now" | "1250, nearing 1300" → marked wrong |
+| "How many weddings have I attended this year?" (`gpt4_2f8be40d`) | 3 | A chat not marked as evidence: "my **sister's wedding** was just amazing, I'm still on a high from it" | flash said 4 → marked wrong |
+
+### F4. The judge grades wording, not meaning
+
+**Example** (`7024f17c`, multi-session)
+- **Question:** "How many hours of jogging and yoga did I do last week?"
+- **Ground truth:** 0.5
+- **Model answered:** every answer said the same thing: one 30-minute jog, no yoga.
+- **Judge:** answers that wrote "**0 hours** of yoga" passed. Answers that wrote "the context doesn't say how much yoga" failed. Same meaning, different grade.
+
+### So, the hypotheses
+
+| Hypothesis | Verdict | Why |
+|---|---|---|
+| H1: most failures are answer misses | **Rejected** | 0 of 7 are answer misses |
+| H2: KU fails on stale facts | **Not supported** | No stale-fact picks; one case was the reverse (F2) |
+| H3: TR fails on date math | **Not supported** | The models' date math was always right; one ground truth was wrong (F3) |
+| H4: MS fails on missed items | **Partly** | Items were missed, but by search (F1), not by the model |
+
+## 6. Fixing what I could
+
+My original plan was to change how memories are shown to the model, which fixes reading errors. There weren't any, so I targeted what I actually found.
+
+Both fixes re-grade the **same saved answers**. No new searches, no new answers: only the grading changes, so any difference comes from the fix alone.
+
+| Fix | Targets | What it changes | Result |
+|---|---|---|---|
+| **G1: correct the ground truth** | F3 | The judge compares answers against a corrected ground truth | ✅ +3 per model (clear error only) |
+| **J1: judge three times** | F4 | Each answer is graded 3 times; the majority wins | ❌ No change |
+| R1: spread search results | F1, F2 | Fetch 30 results, keep a few per chat | Not run (needs Supermemory credit) |
+
+### G1: correct the ground truth
+
+- **The issue:** the judge marks an answer right only if it matches the ground truth. When the ground truth is wrong, a correct answer gets marked wrong.
+- **The fix:** I wrote corrected answers into [experiments/gold_corrections.json](experiments/gold_corrections.json), each with the original ground truth and the reason for the change. The dataset itself stays untouched.
+- **How:** a new `--gold-file` flag tells the judge to use the corrected answer for those questions. [`bash scripts/rejudge.sh g1`](scripts/rejudge.sh) copies all 12 runs and re-grades them.
+- **The result:**
+
+| | flash-lite | flash |
+|---|---|---|
+| Before | 22/39 | 18/39 |
+| **After, clear error only** (`370a8ff4`) | **25/39** | **21/39** |
+| After, all three corrections | 29/39 | 27/39 |
+
+Every answer to the flu question flipped to correct, and no correct answer turned wrong. I wrote the two judgment-call corrections *after* seeing the model answers, so only the clear error counts as the result.
+
+### J1: judge three times
+
+- **The issue:** the same meaning got different grades (F4). Maybe the judge is just noisy.
+- **The fix:** grade each answer 3 times with some randomness (temperature 1) and keep the majority.
+- **How:** a new `--judge-votes 3` flag. Run with [`bash scripts/rejudge.sh j1`](scripts/rejudge.sh).
+- **The result:** no change (22/39 and 18/39). The 3 votes agreed on 75 of 78 answers.
+
+The judge isn't noisy. **It consistently prefers certain wording**, so more votes can't help. That's still useful: it means a fix for the judge has to change its prompt or model, not the number of votes.
+
+### R1: spread search results (next step)
+
+The natural fix for crowding is to ask search for more results (say 30) and keep at most a few per chat, so one topic can't take every slot. It needs new Supermemory searches, and I had used up my credit. It's the first thing I'd run next.
+
+## 7. What this suggests
+
+1. **On this sample, the remaining errors aren't reading errors.** Every failure was in search or in the benchmark.
+2. **Search needs variety, not just relevance.** A question that names two things needs both of them in the results. Spreading results across chats would likely fix both crowding cases.
+3. **Fact updates should keep history reachable.** "Where did I *initially*…" is a normal question. Version tracking should answer "what was it before?" as well as "what is it now?".
+4. **Benchmark noise is real.** One wrong ground-truth answer cost each model 3 points on this sample. LongMemEval's ground-truth answers and judge deserve an audit before small differences between systems are taken seriously.
+
+## 8. Limitations
+
+- **Small sample.** 13 questions, 6 of them chosen *because* Supermemory fails them. The patterns are the result, not the percentages.
+- **Different setup from Supermemory's published run.** That run used 30 search results and a Claude model to answer. I used 10 results, Gemini models and a free-tier Gemini judge.
+- **One reviewer.** I labeled every failure myself. Every label points to evidence saved in this repo so it can be checked.
+- **Corrections written after seeing answers.** That's why only the math correction counts in the headline.
+
+---
+
+## Reproduce it
 
 ```bash
 bun install
-cp .env.example .env.local  # Add your API keys
-bun run src/index.ts run -p supermemory -b locomo
+cp .env.example .env.local   # add SUPERMEMORY_API_KEY and GOOGLE_API_KEY
+
+# 1. Baseline on a fixed question list (ingests once; uses Supermemory credit)
+bun run src/index.ts run -p supermemory -b longmemeval -r fail-lite \
+  --questions-file experiments/subset_failed.json \
+  -m gemini-3.5-flash-lite -j gemini-3.5-flash-lite \
+  --temperature 0.7 --seed 1 --judge-temperature 0
+
+# 2. Another model or seed on the same search results (no Supermemory cost)
+bun run scripts/copy-run.ts fail-lite fail-alt-s1 answer gemini-3.5-flash gemini-3.5-flash-lite
+bun run src/index.ts run -r fail-alt-s1 -f answer -m gemini-3.5-flash -j gemini-3.5-flash-lite \
+  --temperature 0.7 --seed 1 --judge-temperature 0
+
+# 3. Failure labels and the breakdown table
+bun run analysis/classify_failures.ts
+
+# 4. Re-grade every saved answer: corrected ground truth (g1) or 3 judge votes (j1)
+bash scripts/rejudge.sh g1
+bash scripts/rejudge.sh j1
+
+# 5. Browse every run, question, answer and search result in the web UI
+bun run src/index.ts serve
 ```
 
-## Configuration
+## What's in this fork
 
-```bash
-# Providers (at least one)
-SUPERMEMORY_API_KEY=
-MEM0_API_KEY=
-ZEP_API_KEY=
+| Path | What it is |
+|---|---|
+| [data/runs/](data/runs/) | Every run: answers, judge verdicts, search results ([guide](data/runs/README.md)) |
+| [analysis/classify_failures.ts](analysis/classify_failures.ts) | Retrieval checks plus the hand-written label for each failure |
+| [experiments/](experiments/) | Question lists, ground-truth corrections, run log ([runs.md](experiments/runs.md)) |
+| [results/tables/baseline.md](results/tables/baseline.md) | Baseline tables per seed, question type and question |
+| [notes/architecture.md](notes/architecture.md) | How MemoryBench and Supermemory's search results fit together |
+| [scripts/](scripts/) | `copy-run.ts` (reuse a run's searches), `rejudge.sh` (G1 / J1) |
 
-# Judges (at least one)
-OPENAI_API_KEY=
-ANTHROPIC_API_KEY=
-GOOGLE_API_KEY=
-```
-
-## Commands
-
-| Command | Description |
-|---------|-------------|
-| `run` | Full pipeline: ingest → index → search → answer → evaluate → report |
-| `compare` | Run benchmark across multiple providers simultaneously |
-| `ingest` | Ingest benchmark data into provider (and wait for indexing) |
-| `search` | Run search phase only |
-| `test` | Test single question |
-| `status` | Check run progress |
-| `list-questions` | Browse benchmark questions |
-| `show-failures` | Debug failed questions |
-| `serve` | Start web UI |
-| `protocol` | Fetch the pinned files for, and verify, report on, audit and compare runs made under a benchmark's own protocol |
-| `dolphinbench` | DolphinBench stages (setup, ingest, evaluate, ...) |
-| `help` | Show help (`help providers`, `help models`, `help benchmarks`) |
-
-## Options
-
-```
--p, --provider         Memory provider (supermemory, mem0, zep)
--b, --benchmark        Benchmark (locomo, longmemeval, convomem, beam, atmbench)
--j, --judge            Judge model (gpt-4o, sonnet-4, gemini-2.5-flash, etc.)
--r, --run-id           Run identifier (auto-generated if omitted)
--m, --answering-model  Model for answer generation (default: gpt-4o)
--l, --limit            Limit number of questions
--q, --question-id      Specific question (for test command)
---force                Clear checkpoint and restart
---preset NAME          Run the benchmark under its authors' protocol with named settings
-                       ("published", or a file of src/benchmarks/<benchmark>/configs/)
--c, --config FILE      Like --preset, for a settings file of your own
---benchmark-config X   beam, atmbench: the benchmark's own settings as JSON, e.g. '{"tier":"500K"}'
-```
-
-## Examples
-
-```bash
-# Full run
-bun run src/index.ts run -p mem0 -b locomo
-
-# With custom run ID
-bun run src/index.ts run -p mem0 -b locomo -r my-test
-
-# Resume existing run
-bun run src/index.ts run -r my-test
-
-# Limited questions
-bun run src/index.ts run -p supermemory -b locomo -l 10
-
-# Different models
-bun run src/index.ts run -p zep -b longmemeval -j sonnet-4 -m gemini-2.5-flash
-
-# Compare multiple providers
-bun run src/index.ts compare -p supermemory,mem0,zep -b locomo -s 5
-
-# BEAM with any provider: BEAM's own prompt, judge and scoring
-bun run src/index.ts run -p mem0 -b beam -m sonnet-4.5 -r mem0-beam
-
-# The settings behind a published number (never chosen unless named)
-bun run src/index.ts run -p supermemory -b locomo --preset published
-
-# Test single question
-bun run src/index.ts test -r my-test -q question_42
-
-# Debug
-bun run src/index.ts status -r my-test
-bun run src/index.ts show-failures -r my-test
-```
-
-## Pipeline
-
-```
-1. INGEST    Load benchmark sessions → Push to provider
-2. INDEX     Wait for provider indexing
-3. SEARCH    Query provider → Retrieve context
-4. ANSWER    Build prompt → Generate answer via LLM
-5. EVALUATE  Compare to ground truth → Score via judge
-6. REPORT    Aggregate scores → Output accuracy + latency
-```
-
-Each phase checkpoints independently. Failed runs resume from last successful point.
-
-## MemScore
-
-MemScore is a composite metric that captures three dimensions of provider performance in a single line:
-
-```
-accuracy% / latencyMs / contextTokens
-```
-
-| Component | What it measures |
-|-----------|-----------------|
-| **Quality** | Answer accuracy — `(correct / total) * 100` from judge evaluations |
-| **Latency** | Average search response time in milliseconds |
-| **Tokens** | Average context tokens sent to the answering model (counted client-side) |
-
-After a run completes, MemScore appears in the CLI summary:
-
-```
-Summary:
-  Total Questions: 50
-  Correct: 43
-  Accuracy: 86.00%
-  MemScore: 86% / 145ms / 1823tok
-```
-
-MemScore is intentionally a triple, not a single number — collapsing quality, latency, and cost into one score hides important tradeoffs. Use it to compare providers side-by-side on the same benchmark:
-
-```bash
-bun run src/index.ts compare -p supermemory,mem0,zep -b locomo -j gpt-4o
-```
-
-The `report.json` includes both a display string and structured `memscoreComponents` for programmatic use.
-
-> **[Full MemScore documentation →](https://supermemory.ai/docs/memorybench/memscore)**
-
-## Checkpointing
-
-Runs persist to `data/runs/{runId}/`:
-- `checkpoint.json` - Run state and progress
-- `results/` - Search results per question
-- `report.json` - Final report
-
-Re-running same ID resumes. Use `--force` to restart.
-
-## Benchmark protocols and published results
-
-A standard run compares providers under shared prompts and a judge of your choice. The same pipeline also runs a benchmark under its authors' own protocol: their data release, judge prompts and scoring, ported from their files at a pinned commit, with every model request kept in a hash-chained ledger so the run can be rechecked from its files. It is how the results on [supermemory.ai/research](https://supermemory.ai/research) were produced.
-
-- BEAM and ATM-Bench exist only under their protocols and run with any provider: `run -p <provider> -b beam`.
-- LoCoMo and LongMemEval run under theirs when a run names its settings: `--preset published`, `--preset <name>` or `--config <file>`. Without one, `run -p supermemory -b locomo` is the standard run.
-- `--preset published` with `-p supermemory` is the settings file behind the published number, down to each request Supermemory is sent.
-
-A run under a protocol has the same `checkpoint.json`, `results/` and `report.json` as any other, and adds a manifest, a plan, the ledger and a trace per question; the official scores are in `report.json` under `official`.
-
-| Benchmark | Command | Read |
-|-----------|---------|------|
-| LongMemEval-S, LoCoMo, BEAM (100K, 500K, 1M), ATM-Bench | `bun run src/index.ts run -p supermemory -b <longmemeval\|locomo\|beam\|atmbench> --preset published`, then `protocol <verify\|report\|audit> <run id>` | [src/protocol/README.md](src/protocol/README.md) |
-| DolphinBench | `bun run src/index.ts dolphinbench <stage>` | [src/benchmarks/dolphinbench/README.md](src/benchmarks/dolphinbench/README.md) |
-
-Every benchmark lives in [src/benchmarks/](src/benchmarks/README.md), one folder each.
-
-## Extending
-
-| Component | Guide |
-|-----------|-------|
-| Add Provider | [src/providers/README.md](src/providers/README.md) |
-| Add Benchmark | [src/benchmarks/README.md](src/benchmarks/README.md) |
-| Add Judge | [src/judges/README.md](src/judges/README.md) |
-| Project Structure | [src/README.md](src/README.md) |
-
-## License
-
-MIT
+All changes to MemoryBench are behind flags, so its default behavior is unchanged: `--questions-file`, `--reuse-ingest-from`, `--temperature`, `--seed`, `--judge-temperature`, `--judge-votes`, `--gold-file`.
