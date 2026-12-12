@@ -172,6 +172,7 @@ For each wrong answer in `base-4o` and `base-alt`:
    - `ANSWER_MISS/preference`: ignored or misapplied a user preference.
    - `ANSWER_MISS/abstention`: answered when it should have abstained, or the reverse.
    - `JUDGE_ERROR`: the answer was actually correct and the judge was wrong.
+   - `DATASET_ERROR`: the gold answer itself is wrong or ambiguous given the evidence. *(Added in Phase 2.)*
    - `OTHER`.
 3. Automate what you can (retrieval check), then **manually review every failure** in a spreadsheet/markdown table. The manual review is the most valuable part of the project; don't skip it.
 
@@ -252,10 +253,26 @@ Write analysis scripts in TypeScript with Bun (matches the repo and Supermemory'
 **Done when:** you have two baseline tables and a short note on how close they are to the reported results (and why if not).
 
 ### Phase 2: Failure analysis (days 3–4)
-- [ ] `classify_failures.ts`: automatic retrieval check for every failure.
-- [ ] Manually review every failure, label it (§6.3) and write one line on why it failed in `failures_review.md`.
-- [ ] Breakdown table: category × failure type.
-- [ ] Pick 4–6 representative examples for the blog (question, retrieved evidence, model answer, gold answer, failure type).
+- [x] `classify_failures.ts`: automatic retrieval check for every failure.
+- [x] Manually review every failure, label it (§6.3) and write one line on why it failed. *Labels and reasons live in `analysis/classify_failures.ts` (`LABELS`); run it to print them. No separate review file.*
+- [x] Breakdown table: category × failure type.
+- [x] Pick 4–6 representative examples for the blog (question, retrieved evidence, model answer, gold answer, failure type). *All 7 reviewed failures go in, grouped by finding: **F1 crowding** (7405e8b1, a3838d2b); **F2 old fact lost** (07741c44); **F3 benchmark is wrong** (370a8ff4, a2f3aa27, gpt4_2f8be40d); **F4 inconsistent judge** (7024f17c). Blog frame: H1–H4 = what we expected, F1–F4 = what we found.*
+
+*Result (2026-12-12):* 7 questions failed in at least one run, across both models (gemini-3.5-flash-lite, gemini-3.5-flash) and 3 seeds each. Both models got the same search results, so retrieval labels hold for both.
+
+| Label | KU | MS | TR | Total |
+|---|---|---|---|---|
+| RETRIEVAL_MISS | 1 | 1 | 1 | 3 |
+| DATASET_ERROR | 1 | 1 | 1 | 3 |
+| JUDGE_ERROR | 0 | 1 | 0 | 1 |
+| ANSWER_MISS | 0 | 0 | 0 | **0** |
+
+- **H1 (mostly answer misses): rejected.** 0 of 7 are answer misses. 3 are retrieval misses; 4 are benchmark or judge problems.
+- **H2 (KU = stale fact): not supported.** 07741c44 is the reverse: it asks for the *old* fact, which was never retrieved. a2f3aa27 is a vague gold answer, not a stale fact.
+- **H3 (TR = date errors): not supported.** The models did the date math right; 370a8ff4's gold is wrong (81 days ≈ 11.6 weeks, not 15). a3838d2b is a retrieval miss.
+- **H4 (MS = missed items): partly.** Items were missed, but by retrieval (crowding), not by the model. flash over-counts weddings by including one the gold leaves out.
+- **New:** crowding. When the question names one entity (UberEats, "Run for the Cure"), its session fills all 10 result slots (7405e8b1, a3838d2b).
+- **New:** the judge is inconsistent at temperature 0. The same answer to 7024f17c passed twice and failed once.
 
 **Done when:** H1–H4 can each be answered with numbers.
 
