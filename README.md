@@ -2,6 +2,8 @@
 
 *A hand-checked look at the questions Supermemory gets wrong on LongMemEval-S, run on a fork of [MemoryBench](https://github.com/supermemoryai/memorybench). By Mitish Raina, December 2026.*
 
+**Code and data:** [github.com/mitishraina/memorybench](https://github.com/mitishraina/memorybench) · **Blog version:** [mitishraina.github.io/memorybench](https://mitishraina.github.io/memorybench/)
+
 > This repo is a fork of [supermemoryai/memorybench](https://github.com/supermemoryai/memorybench), and the study lives on its `main` branch. The work was built phase by phase on the [`study/longmemeval-failure-analysis`](https://github.com/mitishraina/memorybench/tree/study/longmemeval-failure-analysis) branch, so its commits show each step. The original MemoryBench README is in [docs/MEMORYBENCH.md](docs/MEMORYBENCH.md). This page is the full study, written as the story of how it went.
 
 **In short:** I expected Supermemory's failures to come from the answer model misreading good memories. After reading every failure by hand, I found **none** of that. 3 failures were search not finding part of the answer, and 4 were problems with the benchmark itself. Correcting 1 ground-truth answer with plainly wrong math turned every answer to that question from wrong to right.

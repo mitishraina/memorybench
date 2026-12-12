@@ -304,9 +304,9 @@ No answer went ✓→✗. Only 370a8ff4 is an objective error; the other two cor
 **Done when:** each intervention has a results table with accuracy and token cost vs baseline.
 
 ### Phase 4: Write-up (days 8–9)
-- [ ] Charts: per-category accuracy (baseline vs variants), failure-type breakdown.
-- [ ] Repo README: what, why, how to reproduce, results, limitations.
-- [ ] Blog post (§10).
+- [x] Charts: per-category accuracy (baseline vs variants), failure-type breakdown. *Done as tables in the README (baseline, failure breakdown, G1/J1 results); no image charts.*
+- [x] Repo README: what, why, how to reproduce, results, limitations. *The README is the full study, written as one story; the original MemoryBench README moved to `docs/MEMORYBENCH.md`.*
+- [x] Blog post (§10). *Same text as the README, published with GitHub Pages from `docs/` (https://mitishraina.github.io/memorybench/). `docs/index.md` is generated from the README by `bun run scripts/build-blog.ts`.*
 - [ ] Get one person to read the blog before publishing.
 
 ### Phase 5: Ship (day 10)
