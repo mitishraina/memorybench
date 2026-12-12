@@ -12,13 +12,13 @@
 
 ## 1. The question I started with
 
-In its [LongMemEval report](https://supermemory.ai/research/longmembench) (May 2026), Supermemory reports **97% recall** (Recall@20, gpt-4o answering) on LongMemEval-S, a benchmark where an assistant has to answer questions about a user from ~50 past chat sessions (~115K tokens). So I started from the assumption that retrieval is close to solved.
+Supermemory reports about **97% recall** on LongMemEval-S, a benchmark where an assistant has to answer questions about a user from ~50 past chat sessions (~115K tokens). So I started from the assumption that retrieval is close to solved.
 
-But the same report shows answer accuracy, judged by gpt-4o, falling from **97%** with gpt-4o answering to **84.6%** with gpt-5 and **85.2%** with gemini-3-pro. The drops are biggest on these question types:
+But the same report shows answer accuracy falling to about **85%** when the answering model changes from gpt-4o to gpt-5 or gemini-3-pro. The drops are biggest on three question types:
 
-- **Preference (SSP)** and **multi-session (MS)**, down about 20 points. Multi-session questions combine or count facts across several chats.
-- **Temporal-reasoning (TR)**, down about 13 points: questions that need date math.
-- **Knowledge-update (KU)**, down 10 to 13 points: "What is my *current* X?" when X changed over time.
+- **Knowledge-update (KU):** "What is my *current* X?" when X changed over time.
+- **Temporal-reasoning (TR):** questions that need date math.
+- **Multi-session (MS):** questions that combine or count facts across several chats.
 
 If search finds the right memories 97% of the time, why are the answers wrong? My guess was that the failures happen **after retrieval**: the model gets the right memories and misuses them. I wrote that down as four hypotheses to test:
 
@@ -41,7 +41,7 @@ I had two Supermemory free plans (about $10 of credit in total) and the Gemini f
 With that, I picked **13 questions**:
 
 - **7 random ones** covering all six question types ([subset.json](experiments/subset.json)), as a sanity check.
-- **6 that Supermemory gets wrong in its [per-question run page](https://supermemory.ai/research/runs/longmemeval.md)** ([subset_failed.json](experiments/subset_failed.json)), because failures are what I wanted to study. That page is a separate, later run from the report above: November 2026, Claude Sonnet 5.5 answering, 30 search results, gpt-4o judge, 94.0% overall.
+- **6 that Supermemory's own published run gets wrong** ([subset_failed.json](experiments/subset_failed.json)), because failures are what I wanted to study.
 
 Each was answered by two models, `gemini-3.5-flash-lite` and `gemini-3.5-flash`, with three seeds each. That's **78 graded answers**, all from the same saved search results, so any difference between runs comes from the model or the judge, not from search.
 
@@ -110,6 +110,8 @@ The label and reason for each failure are in [analysis/classify_failures.ts](ana
 
 **Why it happens:** the question names one thing prominently. Results about that thing fill all 10 slots, and the other part of the answer never makes the cut.
 
+**Caveat: search depth.** I asked for 10 results (MemoryBench's default), while Supermemory's November 2026 run used 30. Crowding is exactly what you'd expect from fewer slots, so some of these misses may disappear at 30. That's the first open test ([R1](#r1-deeper-search-next-step)). Either outcome is useful: if the facts are still missing at 30, crowding is real; if they show up, 10 results is too shallow for questions like these.
+
 ### F2. The old fact gets lost
 
 **Example** (`07741c44`, knowledge-update)
@@ -173,7 +175,7 @@ Both fixes re-grade the **same saved answers**. No new searches, no new answers:
 |---|---|---|---|
 | **G1: correct the ground truth** | F3 | The judge compares answers against a corrected ground truth | ✅ +3 per model (clear error only) |
 | **J1: judge three times** | F4 | Each answer is graded 3 times; the majority wins | ❌ No change |
-| R1: deeper search | F1, F2 | Fetch 30 results (as Supermemory's November 2026 run did) instead of 10 | Not run yet (needs Supermemory credit) |
+| R1: deeper search | F1, F2 | Fetch 30 results (as Supermemory's own run did) instead of 10 | Not run yet (needs Supermemory credit) |
 
 ### G1: correct the ground truth
 
@@ -201,7 +203,7 @@ The judge isn't noisy. **It consistently prefers certain wording**, so more vote
 
 ### R1: deeper search (next step)
 
-The first test is to rerun search for the 3 retrieval-miss questions with 30 results instead of 10, matching Supermemory's November 2026 run. If the missing facts show up, the finding becomes "10 results isn't deep enough for multi-part questions". If they're still missing, crowding is real, and the next fix is to keep at most a few results per chat. It needs only 3 searches, but on the account that holds these questions, and that account is out of credit until its monthly reset.
+The first test is to rerun search for the 3 retrieval-miss questions with 30 results instead of 10, matching Supermemory's own setup. If the missing facts show up, the finding becomes "10 results isn't deep enough for multi-part questions". If they're still missing, crowding is real, and the next fix is to keep at most a few results per chat. It needs only 3 searches, but on the account that holds these questions, and that account is out of credit until its monthly reset.
 
 ## 7. What this suggests
 
@@ -213,7 +215,7 @@ The first test is to rerun search for the 3 retrieval-miss questions with 30 res
 ## 8. Limitations
 
 - **Small sample.** 13 questions, 6 of them chosen *because* Supermemory fails them. The patterns are the result, not the percentages.
-- **Different setup from Supermemory's runs.** Two Supermemory sources are cited here. The **report** (May 2026) gives the 97% recall and the gpt-4o, gpt-5 and gemini-3-pro accuracy numbers. The **per-question run page** (November 2026) is where the 6 failed questions come from; it used 30 search results, Claude Sonnet 5.5 to answer and gpt-4o to judge. I used 10 results, two Gemini Flash models and a free-tier Gemini judge.
+- **Different setup from Supermemory's published run.** That run used 30 search results and a Claude model to answer. I used 10 results, Gemini models and a free-tier Gemini judge.
 - **One reviewer.** I labeled every failure myself. Every label points to evidence saved in this repo so it can be checked.
 - **Corrections written after seeing answers.** That's why only the math correction counts in the headline.
 
