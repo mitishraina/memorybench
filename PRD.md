@@ -282,6 +282,25 @@ Write analysis scripts in TypeScript with Bun (matches the repo and Supermemory'
 - [ ] Run each variant on the same subset with the same answer model and judge.
 - [ ] `compare_runs.ts`: fixed / broken / unchanged per question, plus per-category deltas and token deltas.
 
+*Change of plan (2026-12-12):* Phase 2 found 0 answer misses, so V1–V3 (prompt formatting) target nothing. Phase 3 instead tests fixes for what Phase 2 found: **G1** corrected gold answers, **J1** judge majority vote (3 votes, temp 1), and later **R1** retrieval (needs Supermemory credit). Run with `bash scripts/rejudge.sh g1|j1`: it re-judges the saved answers of all 12 runs, with no new search or answer calls.
+
+*G1 result (2026-12-12),* 39 answers per model (13 questions × 3 seeds). Problem → fix → result:
+
+| Question | What's wrong in the benchmark | Fix (`experiments/gold_corrections.json`) | Answers flipped ✗→✓ |
+|---|---|---|---|
+| 370a8ff4 | Gold says 15 weeks; Jan 19 → Apr 10 is 81 days ≈ 11.6 weeks | Gold → about 11–12 weeks | 6/6 (both models, all seeds) |
+| a2f3aa27 | Gold says 1300; the user only said "close to 1300" (last exact count 1250) | Accept "about / close to 1300" | 6/6 |
+| gpt4_2f8be40d | Gold counts 3 weddings; session 24 mentions a 4th (sister's) | Accept 3, or 4 with the sister's | 4/4 (flash's 3 answers of "4" + one flash-lite judge error) |
+
+| Model | Before | G1-strict (370a8ff4 only) | G1-full (all 3) |
+|---|---|---|---|
+| flash-lite | 22/39 | 25/39 | 29/39 |
+| flash | 18/39 | 21/39 | 27/39 |
+
+No answer went ✓→✗. Only 370a8ff4 is an objective error; the other two corrections were written after seeing the model answers, so the blog headlines **G1-strict** and presents the other two as ambiguous gold with the evidence shown.
+
+*J1 result (2026-12-12):* no change. flash-lite 22/39 → 22/39, flash 18/39 → 18/39, 0 flips. Votes were unanimous on all but 3 answers (gpt4_2f8be40d lite-s1 1/3, lite-s3 2/3; 7024f17c fail-alt-s3 1/3). So the judge is not random on a given answer: on 7024f17c it gives the same verdict to the same text every time, and only the *wording* decides (answers that state "0 hours of yoga" pass; ones that say "not specified" or don't sum fail, 0/3). F4 is wording-sensitivity, not noise, and majority voting can't fix it.
+
 **Done when:** each intervention has a results table with accuracy and token cost vs baseline.
 
 ### Phase 4: Write-up (days 8–9)

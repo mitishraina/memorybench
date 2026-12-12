@@ -1,0 +1,1791 @@
+{
+  "provider": "supermemory",
+  "benchmark": "longmemeval",
+  "runId": "fail-lite-g1",
+  "dataSourceRunId": "fail-lite",
+  "judge": "gemini-3.5-flash-lite",
+  "answeringModel": "gemini-3.5-flash-lite",
+  "timestamp": "2026-12-12T07:50:12.979Z",
+  "summary": {
+    "totalQuestions": 6,
+    "correctCount": 3,
+    "accuracy": 0.5
+  },
+  "latency": {
+    "ingest": {
+      "min": 42567,
+      "max": 57528,
+      "mean": 50494,
+      "median": 54490,
+      "p95": 57528,
+      "p99": 57528,
+      "stdDev": 6120,
+      "count": 6
+    },
+    "indexing": {
+      "min": 340752,
+      "max": 974301,
+      "mean": 767948,
+      "median": 972228,
+      "p95": 974301,
+      "p99": 974301,
+      "stdDev": 289449,
+      "count": 6
+    },
+    "search": {
+      "min": 678,
+      "max": 984,
+      "mean": 809,
+      "median": 824,
+      "p95": 984,
+      "p99": 984,
+      "stdDev": 104,
+      "count": 6
+    },
+    "answer": {
+      "min": 2141,
+      "max": 9472,
+      "mean": 5055,
+      "median": 5504,
+      "p95": 9472,
+      "p99": 9472,
+      "stdDev": 2621,
+      "count": 6
+    },
+    "evaluate": {
+      "min": 1360,
+      "max": 7172,
+      "mean": 4105,
+      "median": 3855,
+      "p95": 7172,
+      "p99": 7172,
+      "stdDev": 2177,
+      "count": 6
+    },
+    "total": {
+      "min": 392762,
+      "max": 1041999,
+      "mean": 828411,
+      "median": 1038973,
+      "p95": 1041999,
+      "p99": 1041999,
+      "stdDev": 293360,
+      "count": 6
+    }
+  },
+  "tokens": {
+    "totalTokens": 14801,
+    "basePromptTokens": 4575,
+    "contextTokens": 10226,
+    "avgTokensPerQuestion": 2467,
+    "avgBasePromptTokens": 763,
+    "avgContextTokens": 1704
+  },
+  "memscore": "50% / 809ms / 1704tok",
+  "memscoreComponents": {
+    "quality": 50,
+    "latencyMs": 809,
+    "contextTokens": 1704
+  },
+  "retrieval": {
+    "hitAtK": 0,
+    "precisionAtK": 0,
+    "recallAtK": 0,
+    "f1AtK": 0,
+    "mrr": 0,
+    "ndcg": 0,
+    "k": 10
+  },
+  "byQuestionType": {
+    "multi-session": {
+      "total": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "latency": {
+        "search": {
+          "min": 824,
+          "max": 984,
+          "mean": 904,
+          "median": 984,
+          "p95": 984,
+          "p99": 984,
+          "stdDev": 80,
+          "count": 2
+        },
+        "answer": {
+          "min": 2943,
+          "max": 9472,
+          "mean": 6208,
+          "median": 9472,
+          "p95": 9472,
+          "p99": 9472,
+          "stdDev": 3265,
+          "count": 2
+        },
+        "total": {
+          "min": 1039106,
+          "max": 1041999,
+          "mean": 1040553,
+          "median": 1041999,
+          "p95": 1041999,
+          "p99": 1041999,
+          "stdDev": 1447,
+          "count": 2
+        }
+      },
+      "retrieval": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10
+      }
+    },
+    "knowledge-update": {
+      "total": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "latency": {
+        "search": {
+          "min": 696,
+          "max": 869,
+          "mean": 783,
+          "median": 869,
+          "p95": 869,
+          "p99": 869,
+          "stdDev": 87,
+          "count": 2
+        },
+        "answer": {
+          "min": 2141,
+          "max": 7203,
+          "mean": 4672,
+          "median": 7203,
+          "p95": 7203,
+          "p99": 7203,
+          "stdDev": 2531,
+          "count": 2
+        },
+        "total": {
+          "min": 392762,
+          "max": 1038973,
+          "mean": 715868,
+          "median": 1038973,
+          "p95": 1038973,
+          "p99": 1038973,
+          "stdDev": 323106,
+          "count": 2
+        }
+      },
+      "retrieval": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10
+      }
+    },
+    "temporal-reasoning": {
+      "total": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "latency": {
+        "search": {
+          "min": 678,
+          "max": 804,
+          "mean": 741,
+          "median": 804,
+          "p95": 804,
+          "p99": 804,
+          "stdDev": 63,
+          "count": 2
+        },
+        "answer": {
+          "min": 3068,
+          "max": 5504,
+          "mean": 4286,
+          "median": 5504,
+          "p95": 5504,
+          "p99": 5504,
+          "stdDev": 1218,
+          "count": 2
+        },
+        "total": {
+          "min": 435230,
+          "max": 1022396,
+          "mean": 728813,
+          "median": 1022396,
+          "p95": 1022396,
+          "p99": 1022396,
+          "stdDev": 293583,
+          "count": 2
+        }
+      },
+      "retrieval": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10
+      }
+    }
+  },
+  "questionTypeRegistry": {
+    "single-session-user": {
+      "id": "single-session-user",
+      "alias": "ss-user",
+      "description": "Single-session user facts"
+    },
+    "single-session-assistant": {
+      "id": "single-session-assistant",
+      "alias": "ss-asst",
+      "description": "Single-session assistant facts"
+    },
+    "single-session-preference": {
+      "id": "single-session-preference",
+      "alias": "ss-pref",
+      "description": "Single-session preferences"
+    },
+    "multi-session": {
+      "id": "multi-session",
+      "alias": "multi",
+      "description": "Multi-session reasoning"
+    },
+    "temporal-reasoning": {
+      "id": "temporal-reasoning",
+      "alias": "temporal",
+      "description": "Temporal reasoning"
+    },
+    "knowledge-update": {
+      "id": "knowledge-update",
+      "alias": "update",
+      "description": "Knowledge update tracking"
+    }
+  },
+  "evaluations": [
+    {
+      "questionId": "7024f17c",
+      "questionType": "multi-session",
+      "question": "How many hours of jogging and yoga did I do last week?",
+      "score": 1,
+      "label": "correct",
+      "explanation": "The response correctly identifies that the user did 0.5 hours of jogging and 0 hours of yoga last week, answering the question accurately based on the available data.",
+      "hypothesis": "Reasoning:\n1. **Analyze the Request:**\n   - Question: \"How many hours of jogging and yoga did I do last week?\"\n   - Question Date: 2023/05/30 (Tue)\n   - Goal: Find the amount of jogging and yoga done in the week preceding May 30, 2023 (i.e., last week).\n\n2. **Scan the Context for Jogging:**\n   - In a session dated May 20, 2023 (Saturday), the user stated: \"I went for a 30-minute jog around the neighborhood on Saturday...\"\n   - 30 minutes = 0.5 hours of jogging.\n\n3. **Scan the Context for Yoga:**\n   - In a session dated May 22, 2023 (Monday), the user stated: \"...I used to practice yoga three times a week, each time for 2 hours, but I've been slacking off for this month and I'm trying to get back into it.\"\n   - Another context mention (Result 1, document date May 23, 2023) states: \"yoga previously: three days/week, 70-minute sessions\" and \"The user plans to restart yoga at 1–2 sessions/week for now...\"\n   - The user mentions they \"have been slacking off for this month\" and were trying to get back into it, meaning they didn't necessarily complete those sessions last week, or if referring to past habits, they used to do 3 times a week for 2 hours (6 hours total per week previously). However, looking at actual recorded activity for *last week*, there is no record of completed yoga sessions last week, only a 30-minute jog on Saturday (May 20). \n\n4. **Synthesize the Findings:**\n   - Jogging last week: One 30-minute jog (0.5 hours).\n   - Yoga last week: The context does not mention actually doing any yoga sessions last week (only that they used to do 3 times a week for 2 hours, but had been slacking off all month and were planning to restart). \n\n5. **Formulate the Answer:**\n   - State the hours of jogging: 30 minutes (0.5 hours) on Saturday, May 20.\n   - Address the yoga: State that the context doesn't indicate any yoga sessions were completed last week, though the user mentioned previously practicing yoga for 2 hours per session, 3 times a week, but had been slacking off.\n\nAnswer:\nBased on the provided context, you did a **30-minute jog** (0.5 hours) on Saturday, May 20. \n\nRegarding yoga, the context does not record any yoga sessions completed last week; you mentioned that you used to practice yoga three times a week for 2 hours each (totaling 6 hours), but you had been slacking off for the month and were planning to get back into it.",
+      "groundTruth": "0.5 hours",
+      "searchResults": [
+        {
+          "id": "fK5SpiMEsb7cTFo98ZHgS7",
+          "memory": "The user plans to restart yoga at 1–2 sessions/week for now, fitting workouts into lunch breaks and using Down Dog's Foundations of Yoga, Todoist and phone/calendar reminders for motivation and tracking; yoga previously: three days/week, 70-minute sessions.",
+          "metadata": {
+            "sessionId": "7024f17c-session-26",
+            "sessionDate": "6:03 pm on 23 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-23",
+              "eventDate": [
+                "2023-05-22",
+                "2023-05-23"
+              ]
+            },
+            "temporalEventStartMs": 1684713600000,
+            "temporalEventEndMs": 1684886400000
+          },
+          "similarity": 0.6692942399999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:02:32.006Z",
+            "createdAt": "2026-12-11T17:02:32.006Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "84aaaa366d07fab82b571e",
+          "chunk": "Session date: 11:10 pm on 22 May, 2023\n\nuser: I've been trying to get more organized with my time, so I was wondering if you could suggest some apps or tools to help me plan out my daily tasks and stay on top of my schedule? By the way, I used to practice yoga three times a week, each time for 2 hours, but I've been slacking off for this month and I'm trying to get back into it.\nassistant: Getting organized and back on track with your yoga practice - excellent goals! I'd be happy to help you with some app and tool recommendations to boost your productivity and help you stay committed to your daily tasks and yoga routine.\n\n**Task Management Apps:**",
+          "metadata": {
+            "sessionId": "7024f17c-session-22",
+            "sessionDate": "11:10 pm on 22 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-22",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684713600000,
+            "temporalEventEndMs": 1684800000000
+          },
+          "similarity": 0.66231704,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:45.950Z",
+            "createdAt": "2026-12-11T16:59:30.092Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "0ceab148d49feb8349e8b3",
+          "chunk": "Session date: 6:15 pm on 20 May, 2023\n\nuser: I'm trying to get more organized with my fitness routine. Can you help me track my workouts? I went for a 30-minute jog around the neighborhood on Saturday, and I'd like to keep a record of that.\nassistant: I'd be happy to help you track your workouts. Congratulations on getting started with your fitness routine!\n\nLet's create a simple workout log to help you keep track of your exercises. Here's a template to get you started:\n\n**Workout Log**\n\n| Date | Exercise | Duration | Notes |\n| --- | --- | --- | --- |\n| Saturday | 30-minute jog | 30 minutes | Neighborhood jog |\n\nFeel free to add any additional columns or details you'd like to track, such as:\n\n* Distance covered\n* Calories burned (if you have a fitness tracker or estimate)\n* Intensity level (e.g., easy, moderate, challenging)\n* How you felt during/after the workout (e.g., energized, tired, sore)\n\nYou can also use this log to plan your future workouts. For example, you could add a column for \"Goal\" or \"Next Workout\" to help you stay motivated and focused.",
+          "metadata": {
+            "sessionId": "7024f17c-session-4",
+            "sessionDate": "6:15 pm on 20 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-20",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684540800000,
+            "temporalEventEndMs": 1684627200000
+          },
+          "similarity": 0.6590514199999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:00:28.041Z",
+            "createdAt": "2026-12-11T16:59:06.866Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "f2f8cb9be5146259ef264f",
+          "chunk": "To get started, let's break down your current routine and identify the best times for strength training. Please answer the following questions:\n\n1. **What's your current workout schedule?** Do you have any existing exercise routine, such as jogging, yoga, or other activities?\n2. **What are your available days and times?** Which days and times of the week are you available to strength train? Consider your work schedule, family commitments, and other activities.\n3. **How many days per week can you commit to strength training?** Aim for 2-3 days per week to start, but we can adjust based on your schedule.\n4. **What's your morning routine like?** Are you a morning person, or do you prefer to exercise later in the day?\n5. **Do you have any time constraints?** Are there any specific time slots when you're unavailable or have limited time (e.g., lunch breaks, evening commitments)?\n\nOnce I have this information, I can help you create a personalized schedule that incorporates strength training into your existing routine.",
+          "metadata": {
+            "sessionId": "7024f17c-session-4",
+            "sessionDate": "6:15 pm on 20 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-20",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684540800000,
+            "temporalEventEndMs": 1684627200000
+          },
+          "similarity": 0.6515075,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:00:28.041Z",
+            "createdAt": "2026-12-11T16:59:06.866Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "98475a1f6489c472b3fcc8",
+          "chunk": "Session date: 9:37 am on 21 May, 2023",
+          "metadata": {
+            "sessionId": "7024f17c-session-9",
+            "sessionDate": "9:37 am on 21 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-21",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684627200000,
+            "temporalEventEndMs": 1684713600000
+          },
+          "similarity": 0.64744014,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:00:28.041Z",
+            "createdAt": "2026-12-11T16:59:12.814Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "dd1ff737f62b15f8ec11f7",
+          "chunk": "**April**\n\n* Lecture on sustainable development (April 10th)\n\n**May**\n\n* 2-day workshop on machine learning (last weekend, exact dates not specified but assumed to be May 14-15 or May 21-22)\n\nNow that we have a basic timeline, I can help you add more details and organize your notes. Here are a few suggestions:\n\n1. Review your notes from each event and add any notable topics, speakers, or takeaways to the timeline.\n2. Consider adding a brief summary or keyword for each event to help you quickly recall the main focus.\n3. If you have any specific action items or tasks that arose from each event, you can add those to the timeline as well.\n\nLet me know if you'd like to add any of these details to the timeline, or if you have any other ideas for how you'd like to organize your notes.",
+          "metadata": {
+            "sessionId": "7024f17c-session-3",
+            "sessionDate": "2:35 pm on 20 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-20",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684540800000,
+            "temporalEventEndMs": 1684627200000
+          },
+          "similarity": 0.62867445,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T16:59:31.819Z",
+            "createdAt": "2026-12-11T16:59:05.893Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "016c8bd5bf34aab2bb7aa8",
+          "chunk": "3. **Microsoft To Do** (formerly Wunderlist): A task management app that integrates with your Outlook calendar.\n\n**Yoga and Habit Tracking Apps:**\n\n1. **Down Dog**: A yoga app that offers various yoga classes, meditation sessions, and a habit tracker to help you stay consistent.\n2. **Yoga Studio**: A comprehensive yoga app with classes, custom sequences, and a schedule feature to help you plan your practice.\n3. **Habitica**: A habit-tracking app that gamifies your daily tasks and activities, including exercise and yoga practice.\n4. **Strides**: A goal-setting app that helps you track progress toward your objectives, including fitness and wellness goals like yoga practice.\n\n**Additional Tips:**",
+          "metadata": {
+            "sessionId": "7024f17c-session-22",
+            "sessionDate": "11:10 pm on 22 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-22",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684713600000,
+            "temporalEventEndMs": 1684800000000
+          },
+          "similarity": 0.62702298,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:45.950Z",
+            "createdAt": "2026-12-11T16:59:30.092Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "f91ec23549965b5adefefb",
+          "chunk": "assistant: Todoist and Down Dog are both excellent tools to help you get organized and back into your yoga practice.\n\n**Prioritizing Tasks with Todoist:**\n\n1. **Use the Eisenhower Matrix**: Label your tasks as Urgent-Important, Important-Not Urgent, Urgent-Not Important, or Not Urgent-Not Important. Focus on the first quadrant (Urgent-Important) first.\n2. **Set task priority levels**: Use Todoist's priority levels (P1, P2, P3, or P4) to categorize tasks based on their importance and deadlines.\n3. **Break down large tasks**: Divide complex tasks into smaller, manageable chunks, and prioritize each step accordingly.\n4. **Focus on one task at a time**: Use the Pomodoro Technique: work on a single task for 25 minutes, take a 5-minute break, and repeat.\n5. **Review and adjust daily**: Regularly review your task list, adjust priorities as needed, and plan your day accordingly.\n\n**Yoga Recommendations for Beginners:**",
+          "metadata": {
+            "sessionId": "7024f17c-session-22",
+            "sessionDate": "11:10 pm on 22 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-22",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684713600000,
+            "temporalEventEndMs": 1684800000000
+          },
+          "similarity": 0.6268317,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:45.950Z",
+            "createdAt": "2026-12-11T16:59:30.092Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "Q769Lfv9Hv3k7ea1XKt5ra",
+          "memory": "The user is interested in hiking, outdoor trail running and cycling.",
+          "metadata": {
+            "sessionId": "7024f17c-session-42",
+            "sessionDate": "4:52 am on 29 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-29",
+              "eventDate": [
+                "2023-05-29"
+              ]
+            },
+            "temporalEventStartMs": 1685318400000,
+            "temporalEventEndMs": 1685404800000
+          },
+          "similarity": 0.6109333,
+          "isLatest": true,
+          "isInference": true,
+          "system": {
+            "updatedAt": "2026-12-11T17:05:28.144Z",
+            "createdAt": "2026-12-11T17:05:28.144Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "LHqa9HFWX2mwT5rot56KA7",
+          "memory": "The user is organizing tech and science event notes chronologically in a spreadsheet; the workshop attended was April 17–18, not May.",
+          "metadata": {
+            "sessionId": "7024f17c-session-3",
+            "sessionDate": "2:35 pm on 20 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-20",
+              "eventDate": [
+                "2023-04-17",
+                "2023-04-18",
+                "2023-05-20"
+              ]
+            },
+            "temporalEventStartMs": 1681689600000,
+            "temporalEventEndMs": 1684627200000
+          },
+          "similarity": 0.6093682,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T16:59:31.819Z",
+            "createdAt": "2026-12-11T16:59:31.819Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 984,
+      "answerDurationMs": 2943,
+      "totalDurationMs": 1039106,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    },
+    {
+      "questionId": "a2f3aa27",
+      "questionType": "knowledge-update",
+      "question": "How many followers do I have on Instagram now?",
+      "score": 1,
+      "label": "correct",
+      "explanation": "The response correctly states that the user is close to 1300 followers, which matches the ground truth answer.",
+      "hypothesis": "Reasoning:\n1. **Analyze the Request:** The user is asking \"How many followers do I have on Instagram now?\" with the Question Date being 2023/06/15.\n2. **Scan the Context/Chunks for Follower Count:** \n   - In earlier chunks (from May 25, 2023), the user mentions having \"got 1250 followers on Instagram now\".\n   - In a later message within the same conversation context (also dated May 25, 2023), the user says: \"By the way, I've been meaning to check my current follower count - I think I'm close to 1300 now.\"\n3. **Evaluate Temporal Relationship & Updates:** The most recent statement by the user regarding their follower count indicates they were close to 1300 followers as of May 25, 2023. However, the exact current count (as of the question date of June 15, 2023) is not explicitly stated, though they estimated being close to 1300 previously. Let's look closely at the text: \"I think I'm close to 1300 now.\"\n4. **Formulate the Answer:** Based on the provided context, the user mentioned they were close to 1300 followers (previously having 1250). Since there is no newer data up to the June 15, 2023 question date, I can state that they estimated being close to 1300 followers based on the most recent records from May 25, 2023.\n\nAnswer:\nBased on your last update in the context from May 25, 2023, you mentioned that you were close to 1300 followers (after previously reaching 1250).",
+      "groundTruth": 1300,
+      "searchResults": [
+        {
+          "id": "569d71d3256d0e5bfd0502",
+          "chunk": "got 1250 followers on Instagram now, so it'd be great to get some insights on how to optimize my content for them.\nassistant: Congratulations on reaching 1250 followers! That's a great milestone!\n\nYes, Instagram Insights is a fantastic tool to help you track your performance and understand what's working and what's not. Insights provides you with data on your account's performance, including:\n\n1. **Account metrics**: Follower growth, reach, and engagement rates.\n2. **Content metrics**: Performance of individual posts, including likes, comments, saves, and engagement rates.\n3. **Audience metrics**: Demographics, interests, and behaviors of your followers.\n\nTo access Instagram Insights, make sure your account is set to a Business or Creator profile. Then, follow these steps:\n\n1. Open the Instagram app and navigate to your profile page.\n2. Tap the three horizontal lines ( Settings) on the top-right corner.\n3. Tap \"Insights\" from the menu.\n\nIn Insights, you'll find several sections:",
+          "metadata": {
+            "sessionId": "a2f3aa27-session-12",
+            "sessionDate": "5:26 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.7200989,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:23.006Z",
+            "createdAt": "2026-12-11T16:59:13.658Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "245937a5f8d82314b55935",
+          "chunk": "2. Tap the three horizontal lines ( Settings) on the top-right corner.\n3. Tap \"Insights\" from the menu.\n\nIn Insights, you'll find several sections:\n\n1. **Overview**: A summary of your account's performance over the past 7 days.\n2. **Content**: A detailed view of your individual posts, including metrics like engagement rate, reach, and impressions.\n3. **Audience**: Demographic information about your followers, including age, gender, location, and interests.\n4. **Reach**: A breakdown of how many people saw your posts and how they interacted with them.\n\nTo get the most out of Insights, focus on the following metrics:\n\n1. **Engagement rate**: The percentage of followers who engaged with your post (likes, comments, saves, etc.).\n2. **Reach**: The number of unique users who saw your post.\n3. **Save rate**: The percentage of users who saved your post.\n4. **Top-performing content**: Identify the types of posts that perform well and create more content like that.\n\nNow, to optimize your content for your 1250 followers, consider the following:",
+          "metadata": {
+            "sessionId": "a2f3aa27-session-12",
+            "sessionDate": "5:26 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.68513656,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:23.006Z",
+            "createdAt": "2026-12-11T16:59:13.658Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "aed28bc44a427e3cd8fdd0",
+          "chunk": "4. **Top-performing content**: Identify the types of posts that perform well and create more content like that.\n\nNow, to optimize your content for your 1250 followers, consider the following:\n\n1. **Post types**: Analyze which types of posts (photos, videos, IGTV, Reels) perform better with your audience.\n2. **Content themes**: Identify the topics or themes that resonate with your audience and create more content around those.\n3. **Hashtags**: Use relevant hashtags that your audience is interested in to increase visibility.\n4. **Timing**: Experiment with different posting times to see when your audience is most active.\n5. **Captions and CTAs**: Craft engaging captions and use CTAs to encourage interaction.\n\nBy analyzing your Insights and adjusting your content strategy accordingly, you'll be able to:\n\n* Increase engagement and reach\n* Attract new followers\n* Improve your content's overall performance\n\nRemember, Insights is a powerful tool, but it's up to you to interpret the data and make informed decisions about your content strategy.",
+          "metadata": {
+            "sessionId": "a2f3aa27-session-12",
+            "sessionDate": "5:26 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.6762343,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:23.006Z",
+            "createdAt": "2026-12-11T16:59:13.658Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "e4310bc1c25926f41a856d",
+          "chunk": "5. **Run a Instagram Challenge**: Create a challenge or a theme to encourage user-generated content and increase engagement.\n\nBy implementing these tips, you'll be well on your way to increasing engagement and growing your audience on Instagram. Remember to stay consistent, patient, and adapt to changes in the algorithm to optimize your content strategy.\nuser: I've been doing some of these already, like posting regularly and using a consistent aesthetic. It's great to know I'm on the right track. Speaking of which, I'm curious to know if there's a way to see which posts are performing well and which ones aren't. Do you know if Instagram Insights can help me with that? And by the way, I've got 1250 followers on Instagram now, so it'd be great to get some insights on how to optimize my content for them.\nassistant: Congratulations on reaching 1250 followers! That's a great milestone!",
+          "metadata": {
+            "sessionId": "a2f3aa27-session-12",
+            "sessionDate": "5:26 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.6621870999999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:23.006Z",
+            "createdAt": "2026-12-11T16:59:13.658Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "60631214f1d2d9fdfd3d84",
+          "chunk": "Session date: 9:28 am on 25 May, 2023\n\nuser: I'm looking to create a new Instagram post about a recent industry event I attended. Can you help me come up with a catchy caption that will encourage engagement, considering my audience is mostly from the US, UK, and Australia? By the way, I've been meaning to check my current follower count - I think I'm close to 1300 now.\nassistant: I'd be happy to help you craft a catchy caption for your Instagram post.\n\nFirst, congratulations on nearing 1300 followers! That's a great milestone.\n\nTo create a engaging caption, let's consider a few things:\n\n1. **Keep it concise**: Instagram captions should be short and sweet, around 125-150 characters.\n2. **Use relevant hashtags**: Include 3-5 industry-specific hashtags to reach a broader audience.\n3. **Ask a question or encourage interaction**: End your caption with a question or a call-to-action to encourage engagement.\n4. **Use a conversational tone**: Write in a friendly, approachable tone that resonates with your audience.",
+          "metadata": {
+            "sessionId": "a2f3aa27-session-39",
+            "sessionDate": "9:28 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.6573532200000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:05:27.842Z",
+            "createdAt": "2026-12-11T16:59:40.153Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "72245cd9cc3fdfdbb9e5d5",
+          "chunk": "5. **Use Instagram Stories**: Share behind-the-scenes content, sneak peeks, and exclusive deals to keep your audience engaged.\n\n**Audience Growth:**\n\n1. **Use hashtags strategically**: Research and use relevant hashtags to increase your content's visibility.\n2. **Collaborate with influencers**: Partner with influencers in your niche to reach new audiences.\n3. **Run Instagram Ads**: Use paid advertising to reach a larger audience and drive traffic to your website or landing page.\n4. **Promote your Instagram account**: Share your Instagram content on other social media platforms and include a link to your Instagram account.\n5. **Optimize your profile**: Ensure your profile is complete, including a profile picture, bio, and contact information.\n\n**Additional Tips:**",
+          "metadata": {
+            "sessionId": "a2f3aa27-session-12",
+            "sessionDate": "5:26 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.6494413,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:23.006Z",
+            "createdAt": "2026-12-11T16:59:13.658Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "19981f24686c9f4b957c10",
+          "chunk": "5. **Mix up your content types**: Post a mix of photos, videos, IGTV, Reels, and Stories to keep your content fresh and engaging.\n\n**Engagement:**\n\n1. **Ask questions**: Encourage engagement by asking questions in your captions or using Instagram's polling feature.\n2. **Use calls-to-action (CTAs)**: Ask your audience to like, comment, or share your content.\n3. **Host a giveaway or contest**: Collaborate with other accounts or brands to host a giveaway or contest to increase engagement.\n4. **Respond to comments**: Engage with your audience by responding to comments and direct messages.\n5. **Use Instagram Stories**: Share behind-the-scenes content, sneak peeks, and exclusive deals to keep your audience engaged.\n\n**Audience Growth:**",
+          "metadata": {
+            "sessionId": "a2f3aa27-session-12",
+            "sessionDate": "5:26 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.6485662,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:23.006Z",
+            "createdAt": "2026-12-11T16:59:13.658Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "PdJmMZXXsrNGeRJ6acXR4R",
+          "memory": "The user is growing their content-creation/digital-marketing Instagram account for a US, UK and Australia audience, with regular posts and a consistent aesthetic.",
+          "metadata": {
+            "sessionId": "a2f3aa27-session-39",
+            "sessionDate": "9:28 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": [
+                "2023-05-25"
+              ]
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.6434407200000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:05:27.842Z",
+            "createdAt": "2026-12-11T17:05:27.842Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "zYYNmM9avRe2gRu2Ww259d",
+          "memory": "The user plans to try Instagram Live more often, including Q&A sessions.",
+          "metadata": {
+            "sessionId": "a2f3aa27-session-12",
+            "sessionDate": "5:26 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": [
+                "2023-05-25"
+              ]
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.63085163,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:23.006Z",
+            "createdAt": "2026-12-11T17:01:23.006Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "GfqyzWkVop32EcRBeszqMs",
+          "memory": "The user plans to explore micro-influencer collaborations on Instagram, starting with Ashley Gaida for a guest post about engaging Instagram content.",
+          "metadata": {
+            "sessionId": "a2f3aa27-session-39",
+            "sessionDate": "9:28 am on 25 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-25",
+              "eventDate": [
+                "2023-05-25"
+              ]
+            },
+            "temporalEventStartMs": 1684972800000,
+            "temporalEventEndMs": 1685059200000
+          },
+          "similarity": 0.6119405,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:05:27.842Z",
+            "createdAt": "2026-12-11T17:05:27.842Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 696,
+      "answerDurationMs": 7203,
+      "totalDurationMs": 392762,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    },
+    {
+      "questionId": "a3838d2b",
+      "questionType": "temporal-reasoning",
+      "question": "How many charity events did I participate in before the 'Run for the Cure' event?",
+      "score": 0,
+      "label": "incorrect",
+      "explanation": "The model's response states that the user participated in 1 charity event before the 'Run for the Cure' event, whereas the ground truth answer is 4.",
+      "hypothesis": "Reasoning:\n1. **Analyze the Request:** The user is asking how many charity events they participated in *before* the 'Run for the Cure' event, based on the provided context.\n2. **Identify Key Events and Dates:**\n   - **'Run for the Cure' event**: Occurred on October 15, 2023 (`eventDate: 2023-10-15` from Result 3, and mentioned in conversations).\n   - **Other charity events**: \n     - Result 8 mentions: The user volunteered at the 'Food for Thought' charity gala on September 25, 2023 (`eventDate: 2023-09-25`).\n     - Result 10 mentions: A 10 km charity cycling event planned for December (future relative to the Run for the Cure).\n3. **Determine Sequence:** \n   - 'Food for Thought' charity gala: September 25, 2023.\n   - 'Run for the Cure' event: October 15, 2023.\n   - Since September 25, 2023 is before October 15, 2023, the user participated in 1 charity event ('Food for Thought' charity gala) before the 'Run for the Cure' event.\n4. **Formulate the Answer:** State the number (1) and mention the event for clarity based on the context.\n\nAnswer:\nBased on the provided context, you participated in 1 charity event before the 'Run for the Cure' event: the 'Food for Thought' charity gala, which you volunteered at on September 25, 2023.",
+      "groundTruth": "4",
+      "searchResults": [
+        {
+          "id": "61bdb2317832a1c329f4cf",
+          "chunk": "If you don't mind me asking, what was it about the \"Run for the Cure\" event that resonated with you? Was there a particular moment or experience that stood out to you during the event?\n\nAlso, are there any other charity events or causes that you're interested in participating in or supporting in the future?\nuser: The \"Run for the Cure\" event was truly inspiring, and I think what resonated with me the most was seeing so many people come together for a common cause. There were over 5,000 participants, and the energy was electric! Crossing the finish line and knowing that I'd raised $250 for breast cancer research was an incredible feeling.\n\nAs for future charity events, I'm actually interested in exploring more cycling events, as I mentioned earlier. I've also been considering participating in a charity swim event to support a local children's hospital. I've never done a swim event before, but I'm excited to challenge myself and learn something new.",
+          "metadata": {
+            "sessionId": "a3838d2b-session-12",
+            "sessionDate": "3:49 am on 29 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701216000000,
+            "temporalEventEndMs": 1701302400000
+          },
+          "similarity": 0.75676787,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.884Z",
+            "createdAt": "2026-12-11T16:59:12.905Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "663722abfcfa1660a3dd0c",
+          "chunk": "forward to participating in more charity events. Running 5 kilometers is no easy feat, and you should be proud of yourself for pushing through and making a difference for breast cancer research.\n\nIt's wonderful that you're enthusiastic about getting back into cycling and exploring more charity events. Remember to pace yourself, stay safe, and have fun along the way. Charity events are an excellent way to challenge yourself, give back to the community, and connect with like-minded individuals.\n\nIf you don't mind me asking, what was it about the \"Run for the Cure\" event that resonated with you? Was there a particular moment or experience that stood out to you during the event?",
+          "metadata": {
+            "sessionId": "a3838d2b-session-12",
+            "sessionDate": "3:49 am on 29 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701216000000,
+            "temporalEventEndMs": 1701302400000
+          },
+          "similarity": 0.7462284,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.884Z",
+            "createdAt": "2026-12-11T16:59:12.905Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "e4PCc7WLjj9pjsfTQSjNuy",
+          "memory": "The user completed a 5 km Run for the Cure, raising $250 for breast cancer research; the shared purpose and spirit of the event were most meaningful to them.",
+          "metadata": {
+            "sessionId": "a3838d2b-session-12",
+            "sessionDate": "3:49 am on 29 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-29",
+              "eventDate": [
+                "2023-10-15"
+              ]
+            },
+            "temporalEventStartMs": 1697328000000,
+            "temporalEventEndMs": 1697414400000
+          },
+          "similarity": 0.7338664500000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.884Z",
+            "createdAt": "2026-12-11T17:01:07.884Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "187e7211d6f261b2cd7518",
+          "chunk": "also been considering participating in a charity swim event to support a local children's hospital. I've never done a swim event before, but I'm excited to challenge myself and learn something new.\n\nWhat about you? Do you have any recommendations for charity events or causes that I might be interested in?\nassistant: I'm so glad to hear that the \"Run for the Cure\" event was such a powerful experience for you! It's amazing to see people come together for a common cause, and the energy of the event can be truly electrifying.\n\nIt's great that you're considering exploring more cycling events, and taking on a charity swim event is a fantastic way to challenge yourself and support a wonderful cause. You'll likely find that the sense of accomplishment and fulfillment you get from participating in charity events is addictive, and it's wonderful that you're looking to continue making a difference.",
+          "metadata": {
+            "sessionId": "a3838d2b-session-12",
+            "sessionDate": "3:49 am on 29 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701216000000,
+            "temporalEventEndMs": 1701302400000
+          },
+          "similarity": 0.729169,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.884Z",
+            "createdAt": "2026-12-11T16:59:12.905Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "53ca6fe0342f666957cbd6",
+          "chunk": "Session date: 3:49 am on 29 November, 2023\n\nuser: I'm looking for some tips on how to stay motivated to continue participating in charity events. I just ran 5 kilometers in the \"Run for the Cure\" event on October 15th and raised $250 for breast cancer research, which was an amazing experience.\nassistant: Congratulations on your achievement! It's fantastic that you participated in the \"Run for the Cure\" event and raised $250 for breast cancer research. Staying motivated to continue participating in charity events can be challenging, but here are some tips to help you maintain your enthusiasm:",
+          "metadata": {
+            "sessionId": "a3838d2b-session-12",
+            "sessionDate": "3:49 am on 29 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701216000000,
+            "temporalEventEndMs": 1701302400000
+          },
+          "similarity": 0.687279,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.884Z",
+            "createdAt": "2026-12-11T16:59:12.905Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "50017176ed6067eeb84ff0",
+          "chunk": "Remember, the key to preparing for a cycling event is consistency and gradual progression. Start with small, achievable goals, and build up your fitness and confidence over time. Good luck with your event, and most importantly, have fun!\nuser: That's really helpful, thanks! I've been meaning to get back into cycling for a while now, and this gives me a good starting point. By the way, I just got back from the \"Run for the Cure\" event on October 15th, where I ran 5 kilometers to raise money for breast cancer research. It was an incredible experience, and I'm looking forward to doing more charity events in the future.\nassistant: Congratulations on completing the \"Run for the Cure\" event! That's amazing! It's great to hear that you had an incredible experience and are already looking forward to participating in more charity events. Running 5 kilometers is no easy feat, and you should be proud of yourself for pushing through and making a difference for breast cancer research.",
+          "metadata": {
+            "sessionId": "a3838d2b-session-12",
+            "sessionDate": "3:49 am on 29 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701216000000,
+            "temporalEventEndMs": 1701302400000
+          },
+          "similarity": 0.67598152,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.884Z",
+            "createdAt": "2026-12-11T16:59:12.905Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "6d12b482d2213e4d9205aa",
+          "chunk": "You'll likely find that the sense of accomplishment and fulfillment you get from participating in charity events is addictive, and it's wonderful that you're looking to continue making a difference.\n\nAs a digital AI assistant, I don't have personal recommendations or preferences, but I can certainly help you explore different charity events and causes that might align with your interests! If you're interested in cycling events, you might consider looking into events that support organizations like the National Multiple Sclerosis Society, the American Heart Association, or the American Diabetes Association.\n\nFor swimming events, you might consider supporting organizations like the Boys & Girls Clubs of America, the YMCA, or the Special Olympics. There are countless charity events and causes out there, so it's essential to find ones that resonate with you and your values.",
+          "metadata": {
+            "sessionId": "a3838d2b-session-12",
+            "sessionDate": "3:49 am on 29 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701216000000,
+            "temporalEventEndMs": 1701302400000
+          },
+          "similarity": 0.6709504,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.884Z",
+            "createdAt": "2026-12-11T16:59:12.905Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "drsnPXFYxKBVDwtDhduEk5",
+          "memory": "The user volunteered at the 'Food for Thought' charity gala and liked the experience.",
+          "metadata": {
+            "sessionId": "a3838d2b-session-37",
+            "sessionDate": "5:08 am on 29 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-29",
+              "eventDate": [
+                "2023-09-25"
+              ]
+            },
+            "temporalEventStartMs": 1695600000000,
+            "temporalEventEndMs": 1695686400000
+          },
+          "similarity": 0.6631642600000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:05:24.285Z",
+            "createdAt": "2026-12-11T17:05:24.285Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "88ca50c4c42eb71d3447b3",
+          "chunk": "Remember, every small step counts, and your contributions make a difference. Keep up the great work, and I'm sure you'll continue to stay motivated to participate in charity events!\nuser: I totally agree with your tips, especially the one about setting new goals. Speaking of which, I'm thinking of registering for a cycling event next month. Can you suggest some popular cycling routes in my area?\nassistant: That's great to hear! Setting new goals is an excellent way to stay motivated. I'd be happy to help you find popular cycling routes in your area. However, I'm a large language model, I don't have access to your location. But I can suggest a few ways to find popular cycling routes in your area:",
+          "metadata": {
+            "sessionId": "a3838d2b-session-12",
+            "sessionDate": "3:49 am on 29 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-29",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701216000000,
+            "temporalEventEndMs": 1701302400000
+          },
+          "similarity": 0.6623852299999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.884Z",
+            "createdAt": "2026-12-11T16:59:12.905Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "f6iMdaCHJsvbELLNWFGu4g",
+          "memory": "The user plans a 10 km charity cycling event in December and is rebuilding cycling fitness as a beginner; they are interested in a charity swim for a local children's hospital.",
+          "metadata": {
+            "sessionId": "a3838d2b-session-12",
+            "sessionDate": "3:49 am on 29 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-29",
+              "eventDate": [
+                "2023-11-29"
+              ]
+            },
+            "temporalEventStartMs": 1701216000000,
+            "temporalEventEndMs": 1701302400000
+          },
+          "similarity": 0.65716088,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.884Z",
+            "createdAt": "2026-12-11T17:01:07.884Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 804,
+      "answerDurationMs": 5504,
+      "totalDurationMs": 435230,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    },
+    {
+      "questionId": "07741c44",
+      "questionType": "knowledge-update",
+      "question": "Where do I initially keep my old sneakers?",
+      "score": 0,
+      "label": "incorrect",
+      "explanation": "The ground truth answer is 'under my bed', but the model's response states 'shoe rack'.",
+      "hypothesis": "Reasoning:\n1. **Analyze the Request:** The user is asking \"Where do I initially keep my old sneakers?\" based on the provided context, with a question date of 2023/11/30.\n2. **Scan the Context for Keywords:** Look for \"old sneakers\", \"keep\", \"store\", \"shoe rack\", etc., in the chunks.\n3. **Analyze the Chunks:**\n   - One chunk states: \"Storing your old sneakers in a shoe rack is a great idea.\" / \"planning to store your old sneakers in a shoe rack! That's a great way to free up space...\"\n   - Later, the user mentions taking them to a cobbler this weekend, and keeping them in the closet/well-ventilated areas, but the initial plan/idea discussed for storing them is a shoe rack.\n4. **Formulate the Answer:** Based on the text, the user plans/is advised to initially keep or store their old sneakers in a shoe rack.\n5. **Draft the Final Response:** Keep it clear, concise, and directly derived from the source text.\n\nAnswer:\nBased on the provided context, you plan to initially keep your old sneakers in a shoe rack.",
+      "groundTruth": "under my bed",
+      "searchResults": [
+        {
+          "id": "5c85da38aabd4fee7ff71f",
+          "chunk": "Now, about organizing your closet... Congratulations on taking the initiative to tidy up! Storing your old sneakers in a shoe rack is a great idea. Here are some tips to help you get started:\n\n1. **Purge and declutter**: Take this opportunity to go through your closet and remove any items that are no longer wearable or useful. Donate or recycle them to free up space.\n2. **Categorize and group**: Organize your shoes by type (e.g., sneakers, sandals, boots) and group them together. This will make it easier to find what you need when you need it.\n3. **Use storage containers**: Consider using storage bins or baskets to store items like socks, accessories, or out-of-season shoes.\n4. **Utilize vertical space**: Make the most of your closet's vertical space by using stackable shoe racks or shelves to store items like boxes or bins.",
+          "metadata": {
+            "sessionId": "07741c44-session-30",
+            "sessionDate": "11:44 am on 30 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-30",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701302400000,
+            "temporalEventEndMs": 1701388800000
+          },
+          "similarity": 0.75992614,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.640Z",
+            "createdAt": "2026-12-11T16:59:35.176Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "dca0da5543345cfea76e77",
+          "chunk": "planning to store your old sneakers in a shoe rack! That's a great way to free up space and keep your shoes organized. Here are some additional tips to help you with your closet organization project:\n\n1. **Purge and declutter**: Get rid of any shoes that are no longer wearable or useful.\n2. **Categorize and group**: Organize your shoes by type (e.g., sneakers, sandals, boots) and group them together.\n3. **Use storage containers**: Consider using storage bins or baskets to store items like socks, accessories, or out-of-season shoes.\n4. **Utilize vertical space**: Make the most of your closet's vertical space by using stackable shoe racks or shelves.\n\nRemember to have fun and be patient while organizing your closet. It's a process, but the end result will be worth it!\n\nIf you have any more questions or need further assistance, feel free to ask!",
+          "metadata": {
+            "sessionId": "07741c44-session-30",
+            "sessionDate": "11:44 am on 30 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-30",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701302400000,
+            "temporalEventEndMs": 1701388800000
+          },
+          "similarity": 0.7494411000000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.640Z",
+            "createdAt": "2026-12-11T16:59:35.176Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "ccdeaeaed565ccfdcd9ade",
+          "chunk": "By following these tips, you should be able to keep your sneakers fresh and odor-free. Happy storing!\nuser: I'll definitely take your tips into consideration. I need to get my old sneakers polished and conditioned, so I'll drop them off at the cobbler this weekend.\nassistant: That's a great idea! Taking your sneakers to a cobbler can work wonders in reviving them. A good cobbler can not only polish and condition your shoes but also repair any damage, replace worn-out parts, and give them a thorough cleaning.\n\nPolishing and conditioning can make a huge difference in the appearance and longevity of your sneakers. It can:\n\n1. **Restore the original shine**: A good polish can bring back the original luster and color of your sneakers.\n2. **Protect the materials**: Conditioning can help protect the materials from drying out, cracking, or fading.\n3. **Extend the lifespan**: Regular polishing and conditioning can extend the life of your sneakers by preventing wear and tear.",
+          "metadata": {
+            "sessionId": "07741c44-session-7",
+            "sessionDate": "2:38 am on 11 August, 2023",
+            "temporalContext": {
+              "documentDate": "2023-08-11",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1691712000000,
+            "temporalEventEndMs": 1691798400000
+          },
+          "similarity": 0.7454816,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:00:27.376Z",
+            "createdAt": "2026-12-11T16:59:10.235Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "9020855d805d01ef9ab7e7",
+          "chunk": "Some additional tips to keep your sneakers fresh and clean:\n\n* Avoid storing sneakers that are damp or wet, as this can lead to mold and mildew.\n* Don't stack sneakers on top of each other, as this can cause pressure and creasing.\n* Consider using a shoe rack with individual compartments to keep each sneaker separate and organized.\n* If you live in a humid climate, consider using a dehumidifier in your closet to reduce moisture levels.\n\nBy following these tips, you'll be able to keep your sneakers clean, fresh, and organized while they're stored in your closet. Happy storing!\nuser: I'm planning to donate my old dress shoes to the local charity thrift store this Saturday. Do you think they'll accept them even if they're a bit worn out but still in good condition?\nassistant: That's a wonderful gesture! Donating to a local charity thrift store is a great way to give back to the community and declutter your closet.",
+          "metadata": {
+            "sessionId": "07741c44-session-30",
+            "sessionDate": "11:44 am on 30 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-30",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701302400000,
+            "temporalEventEndMs": 1701388800000
+          },
+          "similarity": 0.7386312500000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.640Z",
+            "createdAt": "2026-12-11T16:59:35.176Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "e71cf1ee29736ea9f28814",
+          "chunk": "service that offers mail-in and drop-off options, with a focus on sustainable and eco-friendly practices.\n\nRemember to research and read reviews before sending your shoes to any online service.\n\nI hope this helps you find a great cobbler to give your old sneakers a new lease on life!\nuser: That's really helpful! I'll definitely check out those online review platforms and ask around for recommendations. By the way, do you have any tips on how to keep the sneakers clean and fresh while they're stored?\nassistant: To keep your sneaker clean and fresh while they're stored, here are some tips:",
+          "metadata": {
+            "sessionId": "07741c44-session-30",
+            "sessionDate": "11:44 am on 30 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-30",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701302400000,
+            "temporalEventEndMs": 1701388800000
+          },
+          "similarity": 0.73102635,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.640Z",
+            "createdAt": "2026-12-11T16:59:35.176Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "24a159038dd5736dc2879c",
+          "chunk": "1. **Clean them before storing**: Make sure to clean your sneakers thoroughly before storing them. Remove any dirt, dust, or debris using a soft brush or cloth. This will prevent dirt from setting in and making them harder to clean later.\n2. **Use shoe trees or stuffing**: To maintain the shape of your sneakers, use shoe trees or stuff them with paper towels or newspaper. This will help absorb any moisture and prevent creases from forming.\n3. **Store them in a well-ventilated area**: Fresh air is essential for keeping your sneakers fresh. Store them in a well-ventilated area of your closet or room, away from direct sunlight, which can cause fading or discoloration.\n4. **Use silica gel packets or odor absorbers**: Silica gel packets or odor absorbers can help absorb moisture and eliminate odors. You can place them near your sneakers or inside the shoe rack.\n5. **Keep them away from direct heat**: Direct heat can cause materials to degrade or become brittle. Avoid storing your sneakers near heaters, radiators, or direct sunlight.",
+          "metadata": {
+            "sessionId": "07741c44-session-30",
+            "sessionDate": "11:44 am on 30 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-30",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701302400000,
+            "temporalEventEndMs": 1701388800000
+          },
+          "similarity": 0.73037767,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.640Z",
+            "createdAt": "2026-12-11T16:59:35.176Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "804e8206c57b71ebc98b94",
+          "chunk": "5. **Keep them away from direct heat**: Direct heat can cause materials to degrade or become brittle. Avoid storing your sneakers near heaters, radiators, or direct sunlight.\n6. **Consider using shoe bags or boxes**: If you want to store your sneakers in a more protective environment, consider using shoe bags or boxes. These can help keep them dust-free and prevent scratches.\n7. **Check on them regularly**: Regularly check on your stored sneakers to ensure they're not developing any mold, mildew, or unpleasant odors. If you notice any issues, remove them from storage and let them air out.",
+          "metadata": {
+            "sessionId": "07741c44-session-30",
+            "sessionDate": "11:44 am on 30 November, 2023",
+            "temporalContext": {
+              "documentDate": "2023-11-30",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1701302400000,
+            "temporalEventEndMs": 1701388800000
+          },
+          "similarity": 0.73032057,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.640Z",
+            "createdAt": "2026-12-11T16:59:35.176Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "PRjkudj1qAULErzFP3hrtH",
+          "memory": "The user plans to take her old, smelly sneakers to a cobbler for polishing and conditioning.",
+          "metadata": {
+            "sessionId": "07741c44-session-7",
+            "sessionDate": "2:38 am on 11 August, 2023",
+            "temporalContext": {
+              "documentDate": "2023-08-11",
+              "eventDate": [
+                "2023-08-11",
+                "2023-08-12"
+              ]
+            },
+            "temporalEventStartMs": 1691712000000,
+            "temporalEventEndMs": 1691884800000
+          },
+          "similarity": 0.7121846700000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:00:27.376Z",
+            "createdAt": "2026-12-11T17:00:27.376Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "NZ8z47wvz6vkqSVGUHqjdA",
+          "memory": "The user plans to donate her old dress shoes to a local charity thrift store.",
+          "metadata": {
+            "sessionId": "07741c44-session-7",
+            "sessionDate": "2:38 am on 11 August, 2023",
+            "temporalContext": {
+              "documentDate": "2023-08-11",
+              "eventDate": [
+                "2023-08-11",
+                "2023-08-12"
+              ]
+            },
+            "temporalEventStartMs": 1691712000000,
+            "temporalEventEndMs": 1691884800000
+          },
+          "similarity": 0.68441415,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:00:27.376Z",
+            "createdAt": "2026-12-11T17:00:27.376Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "3VTDNtwLJ9Uqghrj2ScuSK",
+          "memory": "The user is considering sorting her closet by footwear type, keeping boots, sneakers and other categories together.",
+          "metadata": {
+            "sessionId": "07741c44-session-7",
+            "sessionDate": "2:38 am on 11 August, 2023",
+            "temporalContext": {
+              "documentDate": "2023-08-11",
+              "eventDate": [
+                "2023-08-11"
+              ]
+            },
+            "temporalEventStartMs": 1691712000000,
+            "temporalEventEndMs": 1691798400000
+          },
+          "similarity": 0.66633612,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:00:27.376Z",
+            "createdAt": "2026-12-11T17:00:27.376Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 869,
+      "answerDurationMs": 2141,
+      "totalDurationMs": 1038973,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    },
+    {
+      "questionId": "7405e8b1",
+      "questionType": "multi-session",
+      "question": "Did I receive a higher percentage discount on my first order from HelloFresh, compared to my first UberEats order?",
+      "score": 0,
+      "label": "incorrect",
+      "explanation": "The model stated it doesn't know and failed to answer 'Yes' to the question.",
+      "hypothesis": "Reasoning:\n1. **Analyze the Request:** The user is asking whether they received a higher percentage discount on their first order from HelloFresh compared to their first UberEats order.\n2. **Examine the Retrieved Context (Chunks):**\n   - Check for information regarding \"HelloFresh\": Looking through all the provided chunks, there is no mention of HelloFresh, its discounts, or any orders placed with HelloFresh.\n   - Check for information regarding \"UberEats\": The chunks mention that first-time users can get $5 off their first order with code `EATS5` (fixed dollar amount, not a percentage), and mention a user talking about getting \"20% off my UberEats order\" last week (though that was not necessarily a first-order discount).\n3. **Evaluate Information Sufficiency:** The context lacks any information about HelloFresh or its first-order discount percentage. Therefore, it is impossible to compare the two discounts.\n4. **Formulate the Output:** State that the provided context does not contain enough information to answer the question about HelloFresh.\n\nAnswer:\nI don't know. The provided context does not contain any information about HelloFresh or its first-order discounts, so I cannot compare it to your first UberEats order.",
+      "groundTruth": "Yes.",
+      "searchResults": [
+        {
+          "id": "6fc5b2fa27bd7a6597973e",
+          "chunk": "4. **Uber Rewards**: If you're an Uber ride-user, you can earn points and redeem them for UberEats credits and other rewards through the Uber Rewards program.\n\n**Other Food Delivery Services:**\n\n1. **DoorDash**: New users can get $5 off their first order with code **DOORDASH5**. They also offer a referral program and daily deals.\n2. **Postmates**: First-time users can get $10 off their first order with code **POSTMATES10**. They also offer a referral program and limited-time promotions.\n3. **Caviar**: New users can get 20% off their first order with code **CAVIAR20**. They also offer a referral program and exclusive deals.\n\n**Tips:**\n\n1. **Stack discounts**: Combine promo codes with other offers, like referral credits or daily deals, to maximize your savings.\n2. **Check for local deals**: Some restaurants or franchises may offer exclusive deals or discounts through these food delivery services.\n3. **Follow social media**: Keep an eye on the social media accounts of your favorite food delivery services to catch limited-time promotions and offers.",
+          "metadata": {
+            "sessionId": "7405e8b1-session-10",
+            "sessionDate": "7:40 am on 23 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-23",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684800000000,
+            "temporalEventEndMs": 1684886400000
+          },
+          "similarity": 0.69782013,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.967Z",
+            "createdAt": "2026-12-11T16:59:16.450Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "2d4a8aa0eea0f3d98f8ad5",
+          "chunk": "6. **Use cashback apps**: Apps like Rakuten (formerly known as Ebates), TopCashback, or Ibotta offer cashback on UberEats purchases, which can be a great way to save money.\n7. **Check your email for personalized offers**: If you've ordered from UberEats before, you might receive personalized offers or promo codes via email.",
+          "metadata": {
+            "sessionId": "7405e8b1-session-30",
+            "sessionDate": "6:20 am on 28 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-28",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685232000000,
+            "temporalEventEndMs": 1685318400000
+          },
+          "similarity": 0.69602644,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.510Z",
+            "createdAt": "2026-12-11T16:59:38.782Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "QQSEyyfm3qQMNpugrbL2xg",
+          "memory": "The user is trying to reduce restaurant spending by using coupons on Grubhub and UberEats; UberEats gets the most use.",
+          "metadata": {
+            "sessionId": "7405e8b1-session-10",
+            "sessionDate": "7:40 am on 23 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-23",
+              "eventDate": [
+                "2023-05-23"
+              ]
+            },
+            "temporalEventStartMs": 1684800000000,
+            "temporalEventEndMs": 1684886400000
+          },
+          "similarity": 0.68955988,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.967Z",
+            "createdAt": "2026-12-11T17:01:07.967Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "52ed65490f24643cd0d5c4",
+          "chunk": "1. **Check the UberEats website or app**: Look for a \"Deals\" or \"Promotions\" section on the website or app, where you can find limited-time offers, discounts, or bundle deals.\n2. **Sign up for UberEats email newsletters**: By signing up, you'll receive exclusive promotions, offers, and updates on new restaurants and deals.\n3. **Follow UberEats on social media**: Keep an eye on UberEats' social media accounts (Facebook, Twitter, Instagram) for promo codes, flash sales, or special offers.\n4. **Look for referral codes**: If you have friends or family members who use UberEats, ask them if they have a referral code to share. You can earn credits or discounts by using their code.\n5. **Check online coupon websites**: Websites like RetailMeNot, Coupons.com, or Groupon often feature UberEats promo codes or discounts.\n6. **Use cashback apps**: Apps like Rakuten (formerly known as Ebates), TopCashback, or Ibotta offer cashback on UberEats purchases, which can be a great way to save money.",
+          "metadata": {
+            "sessionId": "7405e8b1-session-30",
+            "sessionDate": "6:20 am on 28 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-28",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685232000000,
+            "temporalEventEndMs": 1685318400000
+          },
+          "similarity": 0.6869122400000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.510Z",
+            "createdAt": "2026-12-11T16:59:38.782Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "84d6c74aa1db8b6a0b843b",
+          "chunk": "Session date: 6:20 am on 28 May, 2023\n\nuser: I'm planning to order food from UberEats again this week and I was wondering if you could help me find some good deals or promo codes? By the way, last week I got 20% off my UberEats order, which was awesome!\nassistant: I'd be happy to help you find some good deals or promo codes for your next UberEats order.\n\nFirst, let me just clarify that I'm a large language model, I don't have have access to your personal account or order history, so I didn't know about your 20% off discount last week. But I'm glad to hear you got a great deal!\n\nTo find current deals and promo codes, here are some tips:",
+          "metadata": {
+            "sessionId": "7405e8b1-session-30",
+            "sessionDate": "6:20 am on 28 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-28",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685232000000,
+            "temporalEventEndMs": 1685318400000
+          },
+          "similarity": 0.6844677299999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.510Z",
+            "createdAt": "2026-12-11T16:59:38.782Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "2e9cca8f71fd21eb2b1b08",
+          "chunk": "4. **Perks**: Grubhub offers a loyalty program called Perks, which provides exclusive discounts, free delivery, and other benefits.\n\n**UberEats:**\n\n1. **New User Discount**: First-time users can get $5 off their first order with code **EATS5**.\n2. **Referral Program**: Refer friends to UberEats and earn $5 in UberEats credits for each successful referral.\n3. **Promo Codes**: Keep an eye on the UberEats website, social media, or email newsletters for promo codes and limited-time offers.\n4. **Uber Rewards**: If you're an Uber ride-user, you can earn points and redeem them for UberEats credits and other rewards through the Uber Rewards program.\n\n**Other Food Delivery Services:**",
+          "metadata": {
+            "sessionId": "7405e8b1-session-10",
+            "sessionDate": "7:40 am on 23 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-23",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1684800000000,
+            "temporalEventEndMs": 1684886400000
+          },
+          "similarity": 0.6806675200000001,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.967Z",
+            "createdAt": "2026-12-11T16:59:16.450Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "cc678154d1a019da353db8",
+          "chunk": "might be a code that gives you 20% off the veggie lasagna. These codes are usually limited to specific restaurants or menu items, so be sure to read the terms and conditions before applying them.\n\nIf you're looking for a discount on the veggie lasagna specifically, I'd recommend checking the restaurant's page on UberEats, their social media, or website for any promotions or discounts. You can also try contacting the restaurant directly to ask if they have any special offers on that dish.\n\nRemember to always read the terms and conditions of any promo code or discount to ensure it's valid for your order and location.\nuser: Do you think it's possible to get a discount on the delivery fee itself, or is it usually the food items that get discounted?\nassistant: Discounts on delivery fees are less common than discounts on food items, but they do exist.",
+          "metadata": {
+            "sessionId": "7405e8b1-session-30",
+            "sessionDate": "6:20 am on 28 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-28",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685232000000,
+            "temporalEventEndMs": 1685318400000
+          },
+          "similarity": 0.68025464,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.510Z",
+            "createdAt": "2026-12-11T16:59:38.782Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "17e554b56095f36e111915",
+          "chunk": "social media**: Sometimes, restaurants will post photos or descriptions of their dishes on social media. You might be able to find some visual inspiration or get a better sense of what to expect.\n\nBy doing your research, you'll be able to make a more informed decision about trying the veggie lasagna. Buon appetito, and I hope you enjoy your meal!\nuser: I'll definitely check out the reviews and menu description. Do you think it's possible to get a discount on that specific dish or is it usually the entire order that gets discounted?\nassistant: Discounts can vary, but I can give you some general insights.\n\nTypically, discounts on food delivery platforms like UberEats are applied to the entire order, rather than a specific dish. This means that if you have a promo code or discount, it will be deducted from the total cost of your order, including the veggie lasagna, any other items you've added, and any applicable fees.",
+          "metadata": {
+            "sessionId": "7405e8b1-session-30",
+            "sessionDate": "6:20 am on 28 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-28",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1685232000000,
+            "temporalEventEndMs": 1685318400000
+          },
+          "similarity": 0.67816144,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:04.510Z",
+            "createdAt": "2026-12-11T16:59:38.782Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "yEp2qC2YzPvkDVVsbmRPkU",
+          "memory": "The user is considering Sun Basket and Home Chef for meals with specific dietary needs, prioritizing Sun Basket for low-carb options and checking customer service and flexibility.",
+          "metadata": {
+            "sessionId": "7405e8b1-session-10",
+            "sessionDate": "7:40 am on 23 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-23",
+              "eventDate": [
+                "2023-05-23"
+              ]
+            },
+            "temporalEventStartMs": 1684800000000,
+            "temporalEventEndMs": 1684886400000
+          },
+          "similarity": 0.5661934,
+          "isLatest": true,
+          "isInference": true,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:07.967Z",
+            "createdAt": "2026-12-11T17:01:07.967Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "nDgFS4ULr8mZ745RzXM2tm",
+          "memory": "The user prefers vegan meals.",
+          "metadata": {
+            "sessionId": "7405e8b1-session-42",
+            "sessionDate": "4:26 am on 30 May, 2023",
+            "temporalContext": {
+              "documentDate": "2023-05-30",
+              "eventDate": [
+                "2023-05-30"
+              ]
+            },
+            "temporalEventStartMs": 1685404800000,
+            "temporalEventEndMs": 1685491200000
+          },
+          "similarity": 0.53547132,
+          "isLatest": true,
+          "isInference": true,
+          "system": {
+            "updatedAt": "2026-12-11T17:05:26.118Z",
+            "createdAt": "2026-12-11T17:05:26.118Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 824,
+      "answerDurationMs": 9472,
+      "totalDurationMs": 1041999,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    },
+    {
+      "questionId": "370a8ff4",
+      "questionType": "temporal-reasoning",
+      "question": "How many weeks had passed since I recovered from the flu when I went on my 10th jog outdoors?",
+      "score": 1,
+      "label": "correct",
+      "explanation": "The model correctly calculated the number of days (81 days) between January 19 and April 10, and accurately stated that about 11 to 12 weeks (specifically 11 and a half weeks / 11 weeks and 4 days) had passed, which matches the ground truth answer.",
+      "hypothesis": "Reasoning:\n1. **Identify the core questions**: \n   - When did the user recover from the flu?\n   - When did the user go on their 10th jog outdoors?\n   - How many weeks passed between these two events?\n\n2. **Locate the recovery date from the flu**:\n   - In the conversation dated `19 January, 2023`, the user states: \"I'm feeling much better now that I finally recovered from the flu today...\"\n   - Recovery date: January 19, 2023.\n\n3. **Locate the 10th jog outdoors**:\n   - In the conversation dated `10 April, 2023`, the user states: \"...I went on my 10th jog outdoors today...\"\n   - 10th jog date: April 10, 2023.\n\n4. **Calculate the time difference**:\n   - Start date: January 19, 2023.\n   - End date: April 10, 2023.\n   - January 19 to February 19: ~4 weeks (1 month)\n   - February 19 to March 19: ~4 weeks (1 month)\n   - March 19 to April 10: 22 days (~3 weeks)\n   - Total days: \n     - January remaining days: 31 - 19 = 12 days\n     - February: 28 days\n     - March: 31 days\n     - April: 10 days\n     - Total = 12 + 28 + 31 + 10 = 81 days.\n   - 81 days / 7 days per week ≈ 11.57 weeks, or approximately 11 to 12 weeks had passed. Let's check exact weeks:\n     - January 19 (Thu) to April 10 (Mon)\n     - Jan 19 to Feb 16 = 4 weeks (28 days)\n     - Feb 16 to Mar 16 = 4 weeks (28 days)\n     - Mar 16 to Apr 6 = 3 weeks (21 days)\n     - Total = 11 weeks + 4 days (from April 6 to April 10).\n     - Alternatively, checking standard week difference: 81 days / 7 = 11 weeks and 4 days (roughly 11 to 12 weeks). Let's state the exact calculation or approximate weeks based on the dates.\n\nAnswer:\nBased on the provided context, you recovered from the flu on January 19, 2023, and went on your 10th jog outdoors on April 10, 2023. This is a span of 81 days, which means approximately 11 and a half weeks (or about 11 weeks and 4 days) had passed between your recovery and your 10th jog.",
+      "groundTruth": 15,
+      "searchResults": [
+        {
+          "id": "Dbn8WenfTRszLRqoSRTuFv",
+          "memory": "The user recovered from flu after a two-week break from jogging.",
+          "metadata": {
+            "sessionId": "370a8ff4-session-18",
+            "sessionDate": "10:47 am on 19 January, 2023",
+            "temporalContext": {
+              "documentDate": "2023-01-19",
+              "eventDate": [
+                "2023-01-19"
+              ]
+            },
+            "temporalEventStartMs": 1674086400000,
+            "temporalEventEndMs": 1674172800000
+          },
+          "similarity": 0.77033979,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:46.162Z",
+            "createdAt": "2026-12-11T17:01:46.162Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "e4ae6777ae49febd92f0a0",
+          "chunk": "Session date: 10:47 am on 19 January, 2023\n\nuser: I'm feeling much better now that I finally recovered from the flu today, and I was thinking about getting back into my exercise routine. Do you have any tips on how to ease into jogging again after a two-week break?\nassistant: Congratulations on recovering from the flu! It's great that you're feeling better and eager to get back to your exercise routine. Easing into jogging after a two-week break is a great approach to avoid injury or burnout. Here are some tips to help you get back on track:",
+          "metadata": {
+            "sessionId": "370a8ff4-session-18",
+            "sessionDate": "10:47 am on 19 January, 2023",
+            "temporalContext": {
+              "documentDate": "2023-01-19",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1674086400000,
+            "temporalEventEndMs": 1674172800000
+          },
+          "similarity": 0.70649981,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:46.162Z",
+            "createdAt": "2026-12-11T16:59:18.727Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "6aa289f212e1527af6ea93",
+          "chunk": "1. **Listen to your body**: Pay attention to how you feel. If you're still feeling fatigued or experiencing any lingering symptoms, it may be too soon to start jogging again. Wait a few more days or consult with your doctor if you're unsure.\n2. **Start with walking**: Begin with short walks (20-30 minutes) to get your body accustomed to physical activity again. This will help you regain your endurance and build up your cardiovascular system.\n3. **Gradually introduce jogging**: Once you feel comfortable walking, incorporate short jogging segments into your walks. Start with 1-2 minutes of jogging followed by 2-3 minutes of walking. Gradually increase the duration and frequency of your jogging segments over time.\n4. **Reduce your intensity and distance**: Don't try to pick up where you left off before your break. Start with shorter distances (e.g., 1-2 miles) and slower paces to allow your body to readjust.",
+          "metadata": {
+            "sessionId": "370a8ff4-session-18",
+            "sessionDate": "10:47 am on 19 January, 2023",
+            "temporalContext": {
+              "documentDate": "2023-01-19",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1674086400000,
+            "temporalEventEndMs": 1674172800000
+          },
+          "similarity": 0.6993160199999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:46.162Z",
+            "createdAt": "2026-12-11T16:59:18.727Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "ce67e9135c445a215b1701",
+          "chunk": "8. **Be patient**: It may take some time to regain your pre-break fitness level. Be patient and celebrate small victories along the way.\n9. **Consider a \"reverse taper\"**: If you were jogging regularly before your break, you may want to try a \"reverse taper\" approach. This means gradually increasing your jogging time and intensity over a few weeks to allow your body to adapt.\n10. **Seek professional guidance**: If you have any concerns or underlying health conditions, consult with a healthcare professional or a fitness expert to create a personalized plan for returning to jogging.",
+          "metadata": {
+            "sessionId": "370a8ff4-session-18",
+            "sessionDate": "10:47 am on 19 January, 2023",
+            "temporalContext": {
+              "documentDate": "2023-01-19",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1674086400000,
+            "temporalEventEndMs": 1674172800000
+          },
+          "similarity": 0.67353863,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:46.162Z",
+            "createdAt": "2026-12-11T16:59:18.727Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "00c6ca1672b0dfa826efce",
+          "chunk": "Remember, it's better to err on the side of caution and ease into jogging again. By following these tips, you'll be able to safely get back into your exercise routine and enjoy the many benefits of jogging. Happy running!\nuser: I appreciate the detailed tips. Since I've already been doing some outdoor activities like gardening, do you think I can skip the walking part and go straight to jogging with short intervals, or would you still recommend starting with walking?\nassistant: Since you've already been doing some outdoor activities like gardening, you've likely maintained some level of cardiovascular fitness and mobility. In this case, you might be able to skip the walking part and go straight to jogging with short intervals.\n\nHowever, I would still recommend starting with a short walk (10-15 minutes) as a warm-up before introducing jogging intervals. This will help:",
+          "metadata": {
+            "sessionId": "370a8ff4-session-18",
+            "sessionDate": "10:47 am on 19 January, 2023",
+            "temporalContext": {
+              "documentDate": "2023-01-19",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1674086400000,
+            "temporalEventEndMs": 1674172800000
+          },
+          "similarity": 0.6728117499999999,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:46.162Z",
+            "createdAt": "2026-12-11T16:59:18.727Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "0cf3337cf1fde66c64bd39",
+          "chunk": "4. **Reduce your intensity and distance**: Don't try to pick up where you left off before your break. Start with shorter distances (e.g., 1-2 miles) and slower paces to allow your body to readjust.\n5. **Warm up and cool down**: Always warm up with 5-10 minutes of light stretching and walking before jogging, and cool down with static stretches after your workout.\n6. **Hydrate and fuel**: Make sure to drink plenty of water before, during, and after your workouts. Also, pay attention to your nutrition to ensure you're fueling your body with a balanced diet.\n7. **Monitor your progress**: Keep track of your workouts, including distance, time, and how you feel. This will help you identify areas for improvement and stay motivated.\n8. **Be patient**: It may take some time to regain your pre-break fitness level. Be patient and celebrate small victories along the way.",
+          "metadata": {
+            "sessionId": "370a8ff4-session-18",
+            "sessionDate": "10:47 am on 19 January, 2023",
+            "temporalContext": {
+              "documentDate": "2023-01-19",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1674086400000,
+            "temporalEventEndMs": 1674172800000
+          },
+          "similarity": 0.66925782,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:46.162Z",
+            "createdAt": "2026-12-11T16:59:18.727Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "7ecd7d53f15d81644fb932",
+          "chunk": "However, I would still recommend starting with a short walk (10-15 minutes) as a warm-up before introducing jogging intervals. This will help:\n\n1. **Get your heart rate up gradually**: Gardening may not be as intense as jogging, so a short walk will help your heart rate adjust to the increased demands of jogging.\n2. **Loosen up your muscles**: Gardening can be physically demanding, but it may not engage your running muscles in the same way. A short walk will help loosen up your legs, hips, and ankles, reducing the risk of muscle strains or pulls.\n3. **Get your breathing and rhythm back**: Jogging has a distinct rhythm and breathing pattern. A short walk will help you get back into the rhythm and prepare your breathing for the increased intensity of jogging.\n\nAfter your warm-up walk, you can introduce short jogging intervals (1-2 minutes) followed by walking breaks (2-3 minutes). As you progress, you can gradually increase the duration and frequency of your jogging intervals.\n\nRemember to:",
+          "metadata": {
+            "sessionId": "370a8ff4-session-18",
+            "sessionDate": "10:47 am on 19 January, 2023",
+            "temporalContext": {
+              "documentDate": "2023-01-19",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1674086400000,
+            "temporalEventEndMs": 1674172800000
+          },
+          "similarity": 0.66034853,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:46.162Z",
+            "createdAt": "2026-12-11T16:59:18.727Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "5bf89a0ea84d5a27c9f4c3",
+          "chunk": "Session date: 8:58 pm on 10 April, 2023\n\nuser: I'm planning my summer vacation and I was wondering if you could suggest some fun outdoor activities I can do at the beach besides swimming and beach volleyball? Oh, and by the way, I went on my 10th jog outdoors today, and it feels great to be back in shape after a harsh winter.\nassistant: Congratulations on your 10th jog outdoors! That's a great achievement! Now, let's dive into some fun outdoor activities you can do at the beach besides swimming and beach volleyball:",
+          "metadata": {
+            "sessionId": "370a8ff4-session-39",
+            "sessionDate": "8:58 pm on 10 April, 2023",
+            "temporalContext": {
+              "documentDate": "2023-04-10",
+              "eventDate": null
+            },
+            "temporalEventStartMs": 1681084800000,
+            "temporalEventEndMs": 1681171200000
+          },
+          "similarity": 0.6537559,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:04:24.416Z",
+            "createdAt": "2026-12-11T16:59:37.797Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "FadBH387U4fLRduquW4pmu",
+          "memory": "The user set a 27:42 5K personal best at the Midsummer 5K Run. They chose Brooks Ghost after flu for cushioning and support, plan Nike Vaporfly Next% for speed workouts and shorter races, and want a durable ~60–70-mile-per-week trainer, including Ghost.",
+          "metadata": {
+            "sessionId": "370a8ff4-session-22",
+            "sessionDate": "10:05 pm on 2 February, 2023",
+            "temporalContext": {
+              "documentDate": "2023-02-02",
+              "eventDate": [
+                "2023-01-19",
+                "2023-02-02"
+              ]
+            },
+            "temporalEventStartMs": 1674086400000,
+            "temporalEventEndMs": 1675382400000
+          },
+          "similarity": 0.6515435,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:02:08.425Z",
+            "createdAt": "2026-12-11T17:02:08.425Z",
+            "filepath": null
+          }
+        },
+        {
+          "id": "9QR1UB9WuAsP6Ru47it6m7",
+          "memory": "The user follows yoga on Tuesdays and Thursdays after lunch, Pilates on Monday evenings and HIIT on Saturdays, and enjoys their yoga classes.",
+          "metadata": {
+            "sessionId": "370a8ff4-session-16",
+            "sessionDate": "12:51 pm on 15 January, 2023",
+            "temporalContext": {
+              "documentDate": "2023-01-15",
+              "eventDate": [
+                "2023-01-15"
+              ]
+            },
+            "temporalEventStartMs": 1673740800000,
+            "temporalEventEndMs": 1673827200000
+          },
+          "similarity": 0.57404548,
+          "isLatest": true,
+          "isInference": false,
+          "system": {
+            "updatedAt": "2026-12-11T17:01:46.162Z",
+            "createdAt": "2026-12-11T17:01:46.162Z",
+            "filepath": null
+          }
+        }
+      ],
+      "searchDurationMs": 678,
+      "answerDurationMs": 3068,
+      "totalDurationMs": 1022396,
+      "retrievalMetrics": {
+        "hitAtK": 0,
+        "precisionAtK": 0,
+        "recallAtK": 0,
+        "f1AtK": 0,
+        "mrr": 0,
+        "ndcg": 0,
+        "k": 10,
+        "relevantRetrieved": 0,
+        "totalRelevant": 1
+      }
+    }
+  ]
+}

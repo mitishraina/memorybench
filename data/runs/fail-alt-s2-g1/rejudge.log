@@ -1,0 +1,76 @@
+[0m[2026-12-12T07:52:14.547Z] [36mINFO[0m Continuing run fail-alt-s2-g1 (supermemory/longmemeval)
+[0m[2026-12-12T07:52:14.548Z] [36mINFO[0m Starting MemoryBench run: supermemory + longmemeval
+[0m[2026-12-12T07:52:14.548Z] [36mINFO[0m Run ID: fail-alt-s2-g1
+[0m[2026-12-12T07:52:14.548Z] [36mINFO[0m Judge: gemini-3.5-flash-lite, Answering Model: gemini-3.5-flash
+[0m[2026-12-12T07:52:14.548Z] [36mINFO[0m Force: false, Phases: evaluate, report
+[0m[2026-12-12T07:52:14.548Z] [36mINFO[0m No sampling or limit provided
+[0m[2026-12-12T07:52:14.974Z] [36mINFO[0m Loaded 500 questions from LongMemEval
+[0m[2026-12-12T07:52:14.974Z] [36mINFO[0m Resuming from checkpoint: 6/6 ingested, 0/6 evaluated
+[0m[2026-12-12T07:52:14.975Z] [36mINFO[0m Answer temperature: model default, seed: none, judge temperature: 0
+[0m[2026-12-12T07:52:14.975Z] [36mINFO[0m Corrected gold answers for: 370a8ff4, a2f3aa27, gpt4_2f8be40d
+[0m[2026-12-12T07:52:14.975Z] [36mINFO[0m Initialized Supermemory provider (v5 API, settings: API defaults)
+[0m[2026-12-12T07:52:14.976Z] [36mINFO[0m Initialized Google judge with model: gemini-3.5-flash-lite (gemini-3.5-flash-lite)
+[0m[2026-12-12T07:52:14.976Z] [36mINFO[0m Evaluating 6 questions with google (concurrency: 50)...
+[0m[2026-12-12T07:52:14.977Z] [36mINFO[0m [evaluate] Processing 6 items with concurrency 50
+[36m[█████████████░░░░░░░][0m 67% Evaluated 07741c44: incorrect | Hit@10=0, MRR=0.00 (1760ms)[36m[██████░░░░░░░░░░░░░░][0m 33% Evaluated a2f3aa27: correct | Hit@10=0, MRR=0.00 (1892ms)[36m[████████████████░░░░][0m 83% Evaluated 7405e8b1: incorrect | Hit@10=0, MRR=0.00 (1931ms)[36m[███░░░░░░░░░░░░░░░░░][0m 17% Evaluated 7024f17c: incorrect | Hit@10=0, MRR=0.00 (2315ms)[36m[██████████░░░░░░░░░░][0m 50% Evaluated a3838d2b: incorrect | Hit@10=0, MRR=0.00 (7429ms)[36m[████████████████████][0m 100% Evaluated 370a8ff4: correct | Hit@10=0, MRR=0.00 (7645ms)
+[32m✓[0m Evaluate phase complete
+[32m✓[0m Report saved to data/runs/fail-alt-s2-g1/report.json
+
+============================================================
+MEMORYBENCH RESULTS
+============================================================
+Provider: supermemory
+Benchmark: longmemeval
+Run ID: fail-alt-s2-g1
+Data Source: fail-lite
+Judge: gemini-3.5-flash-lite
+Answering Model: gemini-3.5-flash
+------------------------------------------------------------
+
+SUMMARY:
+  Total Questions: 6
+  Correct: 2
+  Accuracy: 33.33%
+
+  Quality:  33%
+  Latency:  809ms (avg)
+  Tokens:   1,704 (avg context sent to answering model)
+
+  MemScore: 33% / 809ms / 1704tok
+------------------------------------------------------------
+
+LATENCY (ms):
+                    min     max    mean  median     p95     p99
+  Ingest:         42567   57528   50494   54490   57528   57528
+  Indexing:      340752  974301  767948  972228  974301  974301
+  Search:           678     984     809     824     984     984
+  Answer:          6692   22291   12114   11202   22291   22291
+  Evaluate:        1760    7645    3829    2315    7645    7645
+  Total:         393199 1053929  835193 1042953 1053929 1053929
+------------------------------------------------------------
+
+RETRIEVAL QUALITY (K=10):
+  Hit@K:      0.0%
+  Precision:  0.0%
+  Recall:     0.0%
+  F1:         0.0%
+  MRR:        0.000
+  NDCG:       0.000
+------------------------------------------------------------
+
+BY QUESTION TYPE:
+  multi-session (Multi-session reasoning):
+    Total: 2, Correct: 0, Accuracy: 0.00%
+    Latency: search=984ms, answer=22291ms, total=1053929ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  knowledge-update (Knowledge update tracking):
+    Total: 2, Correct: 1, Accuracy: 50.00%
+    Latency: search=869ms, answer=16925ms, total=1048345ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  temporal-reasoning (Temporal reasoning):
+    Total: 2, Correct: 1, Accuracy: 50.00%
+    Latency: search=804ms, answer=8465ms, total=1031583ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+============================================================
+
+[32m✓[0m Run complete!

@@ -22,6 +22,17 @@ import { Orchestrator } from "../../orchestrator"
 const DEFAULT_JUDGE_MODEL = "gpt-4o"
 
 /** Question IDs from a JSON file: ["id", ...] or { questions: ["id" | { id }, ...] } */
+/** Corrected gold answers: { "<id>": "answer" } or { "<id>": { "answer": "...", ... } } */
+function readGoldFile(path: string): Record<string, string> {
+  const raw = JSON.parse(readFileSync(path, "utf8"))
+  const out: Record<string, string> = {}
+  for (const [id, v] of Object.entries<any>(raw)) {
+    if (id.startsWith("_")) continue
+    out[id] = typeof v === "string" ? v : String(v.answer)
+  }
+  return out
+}
+
 function readQuestionsFile(path: string): string[] {
   const data = JSON.parse(readFileSync(path, "utf8"))
   const list: unknown[] = Array.isArray(data) ? data : data?.questions
@@ -66,6 +77,10 @@ interface RunArgs {
   temperature?: number
   seed?: number
   judgeTemperature?: number
+  /** Judge each answer N times and keep the majority */
+  judgeVotes?: number
+  /** A JSON file of corrected gold answers: { "<id>": "answer" } or { "<id>": { "answer": "..." } } */
+  goldFile?: string
 }
 
 interface SettingsRun {
@@ -211,6 +226,15 @@ export function parseRunArgs(args: string[]): RunArgs | null {
       }
       if (arg === "--temperature") parsed.temperature = temperature
       else parsed.judgeTemperature = temperature
+    } else if (arg === "--judge-votes") {
+      const votes = Number(args[++i])
+      if (!Number.isInteger(votes) || votes < 1 || votes % 2 === 0) {
+        logger.error(`Invalid --judge-votes: ${args[i]} (use an odd number, e.g. 3)`)
+        return null
+      }
+      parsed.judgeVotes = votes
+    } else if (arg === "--gold-file") {
+      parsed.goldFile = args[++i]
     } else if (arg === "--seed") {
       const seed = Number(args[++i])
       if (!Number.isInteger(seed)) {
@@ -302,6 +326,8 @@ export async function runCommand(args: string[]): Promise<void> {
     console.log("  --temperature T        Answering model's temperature (kept for resumed runs)")
     console.log("  --seed N               Answering model's sampling seed (kept for resumed runs)")
     console.log("  --judge-temperature T  Judge's temperature (kept for resumed runs)")
+    console.log("  --judge-votes N        Judge each answer N times (odd), keep the majority (kept for resumed runs)")
+    console.log("  --gold-file F          JSON of corrected gold answers by question ID, used by the judge")
     console.log("  --reuse-ingest-from R  Reuse run R's ingested containers for the questions it has (new runs only)")
     console.log(
       "  --provider-config X    Provider settings as JSON or a JSON file path (stored with the run)"
@@ -449,6 +475,8 @@ export async function runCommand(args: string[]): Promise<void> {
       temperature: parsed.temperature,
       seed: parsed.seed,
       judgeTemperature: parsed.judgeTemperature,
+      judgeVotes: parsed.judgeVotes,
+      goldOverrides: parsed.goldFile ? readGoldFile(parsed.goldFile) : undefined,
       concurrency: parsed.concurrency,
       force: parsed.force,
       phases,

@@ -1,0 +1,237 @@
+{
+  "questionId": "a2f3aa27",
+  "question": "How many followers do I have on Instagram now?",
+  "questionType": "knowledge-update",
+  "groundTruth": 1300,
+  "containerTag": "a2f3aa27-fail-lite",
+  "timestamp": "2026-12-11T17:16:13.745Z",
+  "durationMs": 696,
+  "results": [
+    {
+      "id": "569d71d3256d0e5bfd0502",
+      "chunk": "got 1250 followers on Instagram now, so it'd be great to get some insights on how to optimize my content for them.\nassistant: Congratulations on reaching 1250 followers! That's a great milestone!\n\nYes, Instagram Insights is a fantastic tool to help you track your performance and understand what's working and what's not. Insights provides you with data on your account's performance, including:\n\n1. **Account metrics**: Follower growth, reach, and engagement rates.\n2. **Content metrics**: Performance of individual posts, including likes, comments, saves, and engagement rates.\n3. **Audience metrics**: Demographics, interests, and behaviors of your followers.\n\nTo access Instagram Insights, make sure your account is set to a Business or Creator profile. Then, follow these steps:\n\n1. Open the Instagram app and navigate to your profile page.\n2. Tap the three horizontal lines ( Settings) on the top-right corner.\n3. Tap \"Insights\" from the menu.\n\nIn Insights, you'll find several sections:",
+      "metadata": {
+        "sessionId": "a2f3aa27-session-12",
+        "sessionDate": "5:26 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.7200989,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:23.006Z",
+        "createdAt": "2026-12-11T16:59:13.658Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "245937a5f8d82314b55935",
+      "chunk": "2. Tap the three horizontal lines ( Settings) on the top-right corner.\n3. Tap \"Insights\" from the menu.\n\nIn Insights, you'll find several sections:\n\n1. **Overview**: A summary of your account's performance over the past 7 days.\n2. **Content**: A detailed view of your individual posts, including metrics like engagement rate, reach, and impressions.\n3. **Audience**: Demographic information about your followers, including age, gender, location, and interests.\n4. **Reach**: A breakdown of how many people saw your posts and how they interacted with them.\n\nTo get the most out of Insights, focus on the following metrics:\n\n1. **Engagement rate**: The percentage of followers who engaged with your post (likes, comments, saves, etc.).\n2. **Reach**: The number of unique users who saw your post.\n3. **Save rate**: The percentage of users who saved your post.\n4. **Top-performing content**: Identify the types of posts that perform well and create more content like that.\n\nNow, to optimize your content for your 1250 followers, consider the following:",
+      "metadata": {
+        "sessionId": "a2f3aa27-session-12",
+        "sessionDate": "5:26 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.68513656,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:23.006Z",
+        "createdAt": "2026-12-11T16:59:13.658Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "aed28bc44a427e3cd8fdd0",
+      "chunk": "4. **Top-performing content**: Identify the types of posts that perform well and create more content like that.\n\nNow, to optimize your content for your 1250 followers, consider the following:\n\n1. **Post types**: Analyze which types of posts (photos, videos, IGTV, Reels) perform better with your audience.\n2. **Content themes**: Identify the topics or themes that resonate with your audience and create more content around those.\n3. **Hashtags**: Use relevant hashtags that your audience is interested in to increase visibility.\n4. **Timing**: Experiment with different posting times to see when your audience is most active.\n5. **Captions and CTAs**: Craft engaging captions and use CTAs to encourage interaction.\n\nBy analyzing your Insights and adjusting your content strategy accordingly, you'll be able to:\n\n* Increase engagement and reach\n* Attract new followers\n* Improve your content's overall performance\n\nRemember, Insights is a powerful tool, but it's up to you to interpret the data and make informed decisions about your content strategy.",
+      "metadata": {
+        "sessionId": "a2f3aa27-session-12",
+        "sessionDate": "5:26 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.6762343,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:23.006Z",
+        "createdAt": "2026-12-11T16:59:13.658Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "e4310bc1c25926f41a856d",
+      "chunk": "5. **Run a Instagram Challenge**: Create a challenge or a theme to encourage user-generated content and increase engagement.\n\nBy implementing these tips, you'll be well on your way to increasing engagement and growing your audience on Instagram. Remember to stay consistent, patient, and adapt to changes in the algorithm to optimize your content strategy.\nuser: I've been doing some of these already, like posting regularly and using a consistent aesthetic. It's great to know I'm on the right track. Speaking of which, I'm curious to know if there's a way to see which posts are performing well and which ones aren't. Do you know if Instagram Insights can help me with that? And by the way, I've got 1250 followers on Instagram now, so it'd be great to get some insights on how to optimize my content for them.\nassistant: Congratulations on reaching 1250 followers! That's a great milestone!",
+      "metadata": {
+        "sessionId": "a2f3aa27-session-12",
+        "sessionDate": "5:26 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.6621870999999999,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:23.006Z",
+        "createdAt": "2026-12-11T16:59:13.658Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "60631214f1d2d9fdfd3d84",
+      "chunk": "Session date: 9:28 am on 25 May, 2023\n\nuser: I'm looking to create a new Instagram post about a recent industry event I attended. Can you help me come up with a catchy caption that will encourage engagement, considering my audience is mostly from the US, UK, and Australia? By the way, I've been meaning to check my current follower count - I think I'm close to 1300 now.\nassistant: I'd be happy to help you craft a catchy caption for your Instagram post.\n\nFirst, congratulations on nearing 1300 followers! That's a great milestone.\n\nTo create a engaging caption, let's consider a few things:\n\n1. **Keep it concise**: Instagram captions should be short and sweet, around 125-150 characters.\n2. **Use relevant hashtags**: Include 3-5 industry-specific hashtags to reach a broader audience.\n3. **Ask a question or encourage interaction**: End your caption with a question or a call-to-action to encourage engagement.\n4. **Use a conversational tone**: Write in a friendly, approachable tone that resonates with your audience.",
+      "metadata": {
+        "sessionId": "a2f3aa27-session-39",
+        "sessionDate": "9:28 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.6573532200000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:05:27.842Z",
+        "createdAt": "2026-12-11T16:59:40.153Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "72245cd9cc3fdfdbb9e5d5",
+      "chunk": "5. **Use Instagram Stories**: Share behind-the-scenes content, sneak peeks, and exclusive deals to keep your audience engaged.\n\n**Audience Growth:**\n\n1. **Use hashtags strategically**: Research and use relevant hashtags to increase your content's visibility.\n2. **Collaborate with influencers**: Partner with influencers in your niche to reach new audiences.\n3. **Run Instagram Ads**: Use paid advertising to reach a larger audience and drive traffic to your website or landing page.\n4. **Promote your Instagram account**: Share your Instagram content on other social media platforms and include a link to your Instagram account.\n5. **Optimize your profile**: Ensure your profile is complete, including a profile picture, bio, and contact information.\n\n**Additional Tips:**",
+      "metadata": {
+        "sessionId": "a2f3aa27-session-12",
+        "sessionDate": "5:26 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.6494413,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:23.006Z",
+        "createdAt": "2026-12-11T16:59:13.658Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "19981f24686c9f4b957c10",
+      "chunk": "5. **Mix up your content types**: Post a mix of photos, videos, IGTV, Reels, and Stories to keep your content fresh and engaging.\n\n**Engagement:**\n\n1. **Ask questions**: Encourage engagement by asking questions in your captions or using Instagram's polling feature.\n2. **Use calls-to-action (CTAs)**: Ask your audience to like, comment, or share your content.\n3. **Host a giveaway or contest**: Collaborate with other accounts or brands to host a giveaway or contest to increase engagement.\n4. **Respond to comments**: Engage with your audience by responding to comments and direct messages.\n5. **Use Instagram Stories**: Share behind-the-scenes content, sneak peeks, and exclusive deals to keep your audience engaged.\n\n**Audience Growth:**",
+      "metadata": {
+        "sessionId": "a2f3aa27-session-12",
+        "sessionDate": "5:26 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.6485662,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:23.006Z",
+        "createdAt": "2026-12-11T16:59:13.658Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "PdJmMZXXsrNGeRJ6acXR4R",
+      "memory": "The user is growing their content-creation/digital-marketing Instagram account for a US, UK and Australia audience, with regular posts and a consistent aesthetic.",
+      "metadata": {
+        "sessionId": "a2f3aa27-session-39",
+        "sessionDate": "9:28 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": [
+            "2023-05-25"
+          ]
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.6434407200000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:05:27.842Z",
+        "createdAt": "2026-12-11T17:05:27.842Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "zYYNmM9avRe2gRu2Ww259d",
+      "memory": "The user plans to try Instagram Live more often, including Q&A sessions.",
+      "metadata": {
+        "sessionId": "a2f3aa27-session-12",
+        "sessionDate": "5:26 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": [
+            "2023-05-25"
+          ]
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.63085163,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:23.006Z",
+        "createdAt": "2026-12-11T17:01:23.006Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "GfqyzWkVop32EcRBeszqMs",
+      "memory": "The user plans to explore micro-influencer collaborations on Instagram, starting with Ashley Gaida for a guest post about engaging Instagram content.",
+      "metadata": {
+        "sessionId": "a2f3aa27-session-39",
+        "sessionDate": "9:28 am on 25 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-25",
+          "eventDate": [
+            "2023-05-25"
+          ]
+        },
+        "temporalEventStartMs": 1684972800000,
+        "temporalEventEndMs": 1685059200000
+      },
+      "similarity": 0.6119405,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:05:27.842Z",
+        "createdAt": "2026-12-11T17:05:27.842Z",
+        "filepath": null
+      }
+    }
+  ]
+}

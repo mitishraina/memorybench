@@ -1,0 +1,243 @@
+{
+  "questionId": "b46e15ed",
+  "question": "How many months have passed since I participated in two charity events in a row, on consecutive days?",
+  "questionType": "temporal-reasoning",
+  "groundTruth": 2,
+  "containerTag": "b46e15ed-base-lite",
+  "timestamp": "2026-12-11T16:27:21.809Z",
+  "durationMs": 1144,
+  "results": [
+    {
+      "id": "wvtQX2YjyhYuPqgGWx45wg",
+      "memory": "The user joined a five-kilometer 'Walk for Hunger' charity event with colleagues, raising money for the local food bank.",
+      "metadata": {
+        "sessionId": "b46e15ed-session-45",
+        "sessionDate": "3:02 pm on 19 March, 2023",
+        "temporalContext": {
+          "documentDate": "2023-03-19",
+          "eventDate": [
+            "2023-03-19"
+          ]
+        },
+        "temporalEventStartMs": 1679184000000,
+        "temporalEventEndMs": 1679270400000
+      },
+      "similarity": 0.69038087,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:15:35.811Z",
+        "createdAt": "2026-12-11T16:15:35.811Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "BCpgBFsVG6PLdzai6So6LK",
+      "memory": "The user cycled four hours nonstop at the '24-Hour Bike Ride' charity event to raise money for a local children's hospital.",
+      "metadata": {
+        "sessionId": "b46e15ed-session-27",
+        "sessionDate": "9:06 am on 14 February, 2023",
+        "temporalContext": {
+          "documentDate": "2023-02-14",
+          "eventDate": [
+            "2023-02-14"
+          ]
+        },
+        "temporalEventStartMs": 1676332800000,
+        "temporalEventEndMs": 1676419200000
+      },
+      "similarity": 0.6875841,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:14:14.019Z",
+        "createdAt": "2026-12-11T16:14:14.019Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "pXNWpvZBoMhMXLPFSTNYDj",
+      "memory": "The user attended the Cancer Research Foundation charity gala and researched cancer treatments, prevention and AI's role in research and medical imaging.",
+      "metadata": {
+        "sessionId": "b46e15ed-session-6",
+        "sessionDate": "1:00 pm on 30 January, 2023",
+        "temporalContext": {
+          "documentDate": "2023-01-30",
+          "eventDate": [
+            "2023-01-30"
+          ]
+        },
+        "temporalEventStartMs": 1675036800000,
+        "temporalEventEndMs": 1675123200000
+      },
+      "similarity": 0.6806993,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:11:31.709Z",
+        "createdAt": "2026-12-11T16:11:31.709Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "dd81c91651313c93762685",
+      "chunk": "I'm glad you asked! Staying organized and managing your time effectively is crucial when volunteering for multiple charity events. Here are some tips to help you stay on top of your commitments:\n\n**1. Create a master calendar**: Keep a calendar specifically for your charity events and volunteer work. Write down all the events, dates, times, and deadlines. This will help you visualize your commitments and avoid conflicts.\n\n**2. Prioritize your events**: Identify the most important events and focus on those first. Consider the impact, urgency, and deadlines for each event.\n\n**3. Break down tasks into smaller chunks**: Divide larger tasks into smaller, manageable chunks. This will help you stay focused and avoid feeling overwhelmed.\n\n**4. Set reminders and notifications**: Set reminders and notifications for upcoming events, deadlines, and tasks. You can use apps like Google Calendar, Trello, or Asana to stay organized.",
+      "metadata": {
+        "sessionId": "b46e15ed-session-45",
+        "sessionDate": "3:02 pm on 19 March, 2023",
+        "temporalContext": {
+          "documentDate": "2023-03-19",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1679184000000,
+        "temporalEventEndMs": 1679270400000
+      },
+      "similarity": 0.6751883599999999,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:15:35.811Z",
+        "createdAt": "2026-12-11T16:10:51.782Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "hY7TBa5EpwK3oQ5PiKSVtQ",
+      "memory": "The user finds managing multiple charity events overwhelming.",
+      "metadata": {
+        "sessionId": "b46e15ed-session-45",
+        "sessionDate": "3:02 pm on 19 March, 2023",
+        "temporalContext": {
+          "documentDate": "2023-03-19",
+          "eventDate": [
+            "2023-03-19"
+          ]
+        },
+        "temporalEventStartMs": 1679184000000,
+        "temporalEventEndMs": 1679270400000
+      },
+      "similarity": 0.65881038,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:15:35.811Z",
+        "createdAt": "2026-12-11T16:15:35.811Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "fbbbe3afdfb2202ce5a142",
+      "chunk": "Session date: 9:06 am on 14 February, 2023\n\nuser: I'm feeling a bit tired today, just got back from the \"24-Hour Bike Ride\" charity event, where I cycled for 4 hours non-stop to raise money for a local children's hospital. I was wondering if you could help me find some good stretches to relieve my leg muscles?\nassistant: Kudos to you for participating in the charity event and cycling for 4 hours straight! That's an impressive feat, and I'm sure the local children's hospital appreciates your efforts.\n\nOf course, I'd be happy to help you with some stretches to relieve your leg muscles. Here are some exercises you can do to help reduce muscle soreness and improve flexibility:\n\n**Warm-up (5-10 minutes)**\n\nBefore you start stretching, do some light cardio to get your blood flowing and warm up your muscles. You can jog in place, jump up and down, or even do some light cycling on a stationary bike.\n\n**Stretching Exercises**",
+      "metadata": {
+        "sessionId": "b46e15ed-session-27",
+        "sessionDate": "9:06 am on 14 February, 2023",
+        "temporalContext": {
+          "documentDate": "2023-02-14",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1676332800000,
+        "temporalEventEndMs": 1676419200000
+      },
+      "similarity": 0.6458432000000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:14:14.019Z",
+        "createdAt": "2026-12-11T16:10:33.777Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "YUcdRY1yXrSxMFxK4F3m9Y",
+      "memory": "The user is considering an office charity bake sale to raise money for the local animal shelter.",
+      "metadata": {
+        "sessionId": "b46e15ed-session-45",
+        "sessionDate": "3:02 pm on 19 March, 2023",
+        "temporalContext": {
+          "documentDate": "2023-03-19",
+          "eventDate": [
+            "2023-03-19"
+          ]
+        },
+        "temporalEventStartMs": 1679184000000,
+        "temporalEventEndMs": 1679270400000
+      },
+      "similarity": 0.6393919,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:15:35.811Z",
+        "createdAt": "2026-12-11T16:15:35.811Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "2aa3b2feed891e9c191a0b",
+      "chunk": "**Tips and Reminders**\n\n* Breathe deeply and naturally while stretching.\n* Don't bounce or force your muscles beyond a comfortable stretch.\n* Hold each stretch for 30 seconds to allow for maximum relaxation of the muscle.\n* If you experience any sharp pain or discomfort, stop the stretch immediately.\n* Consider using a foam roller or self-myofascial release tools to help relieve muscle tension.\n\nRemember to stay hydrated and take it easy for the rest of the day. Your body will appreciate the rest and recovery time.\n\nFeel better soon, and congratulations again on your charity event achievement!\nuser: I'm also looking for some healthy snack options to refuel after my bike ride. Can you recommend some easy-to-make energy-boosting snacks that are also healthy?\nassistant: Refueling with the right snacks is crucial after a intense bike ride like yours. Here are some easy-to-make, healthy, and energy-boosting snack options to help you recover:\n\n**Fresh Fruits**",
+      "metadata": {
+        "sessionId": "b46e15ed-session-27",
+        "sessionDate": "9:06 am on 14 February, 2023",
+        "temporalContext": {
+          "documentDate": "2023-02-14",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1676332800000,
+        "temporalEventEndMs": 1676419200000
+      },
+      "similarity": 0.63861996,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:14:14.019Z",
+        "createdAt": "2026-12-11T16:10:33.777Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "ngiXN1d3NGru6RKguB1kWU",
+      "memory": "The user volunteered at the 'Books for Kids' book-drive event at their local library, sorting and packing books for underprivileged children.",
+      "metadata": {
+        "sessionId": "b46e15ed-session-44",
+        "sessionDate": "7:39 pm on 15 February, 2023",
+        "temporalContext": {
+          "documentDate": "2023-02-15",
+          "eventDate": [
+            "2023-02-15"
+          ]
+        },
+        "temporalEventStartMs": 1676419200000,
+        "temporalEventEndMs": 1676505600000
+      },
+      "similarity": 0.6381117000000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:27:10.598Z",
+        "createdAt": "2026-12-11T16:27:10.598Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "b63e10bf5cc07e35649792",
+      "chunk": "Session date: 1:00 pm on 30 January, 2023\n\nuser: I'm looking for some information on cancer research and the latest developments in the field. By the way, I attended a charity gala organized by the Cancer Research Foundation at a fancy hotel in downtown today, where the event raises over $100,000 for cancer research. Can you tell me what are some of the most promising areas of research currently being explored?\nassistant: What a wonderful way to spend your day! Congratulations on attending the charity gala and contributing to the important cause of cancer research.\n\nThere are many exciting developments in cancer research, and I'd be happy to give you an overview of some of the most promising areas being explored:",
+      "metadata": {
+        "sessionId": "b46e15ed-session-6",
+        "sessionDate": "1:00 pm on 30 January, 2023",
+        "temporalContext": {
+          "documentDate": "2023-01-30",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1675036800000,
+        "temporalEventEndMs": 1675123200000
+      },
+      "similarity": 0.63734978,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:11:31.709Z",
+        "createdAt": "2026-12-11T16:10:08.779Z",
+        "filepath": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+[0m[2026-12-12T07:45:09.936Z] [36mINFO[0m Continuing run lite-s2-g1 (supermemory/longmemeval)
+[0m[2026-12-12T07:45:09.936Z] [36mINFO[0m Starting MemoryBench run: supermemory + longmemeval
+[0m[2026-12-12T07:45:09.936Z] [36mINFO[0m Run ID: lite-s2-g1
+[0m[2026-12-12T07:45:09.936Z] [36mINFO[0m Judge: gemini-3.5-flash-lite, Answering Model: gemini-3.5-flash-lite
+[0m[2026-12-12T07:45:09.936Z] [36mINFO[0m Force: false, Phases: evaluate, report
+[0m[2026-12-12T07:45:09.936Z] [36mINFO[0m No sampling or limit provided
+[0m[2026-12-12T07:45:10.160Z] [36mINFO[0m Loaded 500 questions from LongMemEval
+[0m[2026-12-12T07:45:10.161Z] [36mINFO[0m Resuming from checkpoint: 7/7 ingested, 0/7 evaluated
+[0m[2026-12-12T07:45:10.161Z] [36mINFO[0m Answer temperature: model default, seed: none, judge temperature: 0
+[0m[2026-12-12T07:45:10.161Z] [36mINFO[0m Corrected gold answers for: 370a8ff4, a2f3aa27, gpt4_2f8be40d
+[0m[2026-12-12T07:45:10.161Z] [36mINFO[0m Initialized Supermemory provider (v5 API, settings: API defaults)
+[0m[2026-12-12T07:45:10.162Z] [36mINFO[0m Initialized Google judge with model: gemini-3.5-flash-lite (gemini-3.5-flash-lite)
+[0m[2026-12-12T07:45:10.162Z] [36mINFO[0m Evaluating 7 questions with google (concurrency: 50)...
+[0m[2026-12-12T07:45:10.162Z] [36mINFO[0m [evaluate] Processing 7 items with concurrency 50
+[36m[██░░░░░░░░░░░░░░░░░░][0m 14% Evaluated d24813b1: correct | Hit@10=0, MRR=0.00 (1456ms)[36m[█████░░░░░░░░░░░░░░░][0m 29% Evaluated 15745da0: correct | Hit@10=0, MRR=0.00 (1630ms)[0m[2026-12-12T07:45:16.781Z] [31mERROR[0m Failed to evaluate gpt4_2f8be40d: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 43.270903104s.
+[0m[2026-12-12T07:45:16.785Z] [33mWARN[0m [evaluate] Rate limited, lowering concurrency to 25
+[0m[2026-12-12T07:45:17.426Z] [31mERROR[0m Failed to evaluate gpt4_483dd43c: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 42.628665272s.
+[0m[2026-12-12T07:45:17.474Z] [31mERROR[0m Failed to evaluate c7dc5443: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 42.589070063s.
+[0m[2026-12-12T07:45:17.752Z] [31mERROR[0m Failed to evaluate b46e15ed: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 42.306381087s.
+[36m[████████████████████][0m 100% Evaluated 5809eb10: correct | Hit@10=0, MRR=0.00 (7703ms)
+[0m[2026-12-12T07:45:23.355Z] [31mERROR[0m Failed to evaluate gpt4_2f8be40d: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 36.707460039s.
+[0m[2026-12-12T07:45:23.357Z] [33mWARN[0m [evaluate] Rate limited, lowering concurrency to 12
+[0m[2026-12-12T07:45:24.108Z] [31mERROR[0m Failed to evaluate c7dc5443: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 35.941527854s.
+[0m[2026-12-12T07:45:24.820Z] [31mERROR[0m Failed to evaluate gpt4_483dd43c: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 35.234704387s.
+[0m[2026-12-12T07:45:25.170Z] [31mERROR[0m Failed to evaluate b46e15ed: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 34.88613713s.
+[0m[2026-12-12T07:45:30.725Z] [31mERROR[0m Failed to evaluate c7dc5443: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 29.328747834s.
+[0m[2026-12-12T07:45:30.728Z] [33mWARN[0m [evaluate] Rate limited, lowering concurrency to 6
+[0m[2026-12-12T07:45:31.652Z] [31mERROR[0m Failed to evaluate gpt4_2f8be40d: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 28.408652417s.
+[0m[2026-12-12T07:45:31.754Z] [31mERROR[0m Failed to evaluate gpt4_483dd43c: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 28.296771357s.
+[0m[2026-12-12T07:45:33.465Z] [31mERROR[0m Failed to evaluate b46e15ed: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 26.586338962s.
+[0m[2026-12-12T07:45:40.564Z] [31mERROR[0m Failed to evaluate c7dc5443: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 19.490961585s.
+[0m[2026-12-12T07:45:40.566Z] [33mWARN[0m [evaluate] Rate limited, lowering concurrency to 3
+[0m[2026-12-12T07:45:41.539Z] [31mERROR[0m Failed to evaluate gpt4_483dd43c: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 18.514028525s.
+[0m[2026-12-12T07:45:41.939Z] [31mERROR[0m Failed to evaluate gpt4_2f8be40d: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 18.112668716s.
+[0m[2026-12-12T07:45:43.740Z] [31mERROR[0m Failed to evaluate b46e15ed: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 16.31911972s.
+[0m[2026-12-12T07:45:48.394Z] [31mERROR[0m Failed to evaluate c7dc5443: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 11.662081053s.
+[0m[2026-12-12T07:45:48.395Z] [33mWARN[0m [evaluate] Rate limited, lowering concurrency to 1
+[0m[2026-12-12T07:45:49.722Z] [31mERROR[0m Failed to evaluate gpt4_483dd43c: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 10.33111597s.
+[0m[2026-12-12T07:45:54.345Z] [31mERROR[0m Failed to evaluate gpt4_2f8be40d: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 5.715147348s.
+[0m[2026-12-12T07:46:01.095Z] [31mERROR[0m Failed to evaluate b46e15ed: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 59.007854288s.
+[0m[2026-12-12T07:46:01.098Z] [33mWARN[0m [evaluate] Rate limited, lowering concurrency to 1
+[36m[███████████░░░░░░░░░][0m 57% Evaluated gpt4_483dd43c: correct | Hit@10=0, MRR=0.00 (7983ms)[36m[██████████████░░░░░░][0m 71% Evaluated c7dc5443: correct | Hit@10=0, MRR=0.00 (1533ms)[36m[█████████████████░░░][0m 86% Evaluated b46e15ed: correct | Hit@10=0, MRR=0.00 (1269ms)[36m[████████░░░░░░░░░░░░][0m 43% Evaluated gpt4_2f8be40d: correct | Hit@10=1, MRR=1.00 (3374ms)[32m✓[0m Evaluate phase complete
+[32m✓[0m Report saved to data/runs/lite-s2-g1/report.json
+
+============================================================
+MEMORYBENCH RESULTS
+============================================================
+Provider: supermemory
+Benchmark: longmemeval
+Run ID: lite-s2-g1
+Data Source: base-lite
+Judge: gemini-3.5-flash-lite
+Answering Model: gemini-3.5-flash-lite
+------------------------------------------------------------
+
+SUMMARY:
+  Total Questions: 7
+  Correct: 7
+  Accuracy: 100.00%
+
+  Quality:  100%
+  Latency:  1409ms (avg)
+  Tokens:   1,549 (avg context sent to answering model)
+
+  MemScore: 100% / 1409ms / 1549tok
+------------------------------------------------------------
+
+LATENCY (ms):
+                    min     max    mean  median     p95     p99
+  Ingest:         50263   64235   56492   56477   64235   64235
+  Indexing:      975855  986432  981194  981320  986432  986432
+  Search:           630    2715    1409    1144    2715    2715
+  Answer:          2662   18743    7609    5701   18743   18743
+  Evaluate:        1269    7983    3564    1630    7983    7983
+  Total:        1039082 1057718 1050268 1050870 1057718 1057718
+------------------------------------------------------------
+
+RETRIEVAL QUALITY (K=10):
+  Hit@K:      14.3%
+  Precision:  10.0%
+  Recall:     14.3%
+  F1:         11.8%
+  MRR:        0.143
+  NDCG:       0.125
+------------------------------------------------------------
+
+BY QUESTION TYPE:
+  single-session-preference (Single-session preferences):
+    Total: 1, Correct: 1, Accuracy: 100.00%
+    Latency: search=630ms, answer=18743ms, total=1056082ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  single-session-user (Single-session user facts):
+    Total: 1, Correct: 1, Accuracy: 100.00%
+    Latency: search=886ms, answer=6570ms, total=1057718ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  multi-session (Multi-session reasoning):
+    Total: 1, Correct: 1, Accuracy: 100.00%
+    Latency: search=849ms, answer=2662ms, total=1050870ms (median)
+    Retrieval: Hit@10=100%, P=70%, R=100%, MRR=1.00
+  temporal-reasoning (Temporal reasoning):
+    Total: 2, Correct: 2, Accuracy: 100.00%
+    Latency: search=1259ms, answer=5701ms, total=1045873ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  knowledge-update (Knowledge update tracking):
+    Total: 1, Correct: 1, Accuracy: 100.00%
+    Latency: search=2715ms, answer=11637ms, total=1053311ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  single-session-assistant (Single-session assistant facts):
+    Total: 1, Correct: 1, Accuracy: 100.00%
+    Latency: search=2380ms, answer=4914ms, total=1048939ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+============================================================
+
+[32m✓[0m Run complete!

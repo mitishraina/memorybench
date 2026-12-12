@@ -41,6 +41,10 @@ export interface OrchestratorOptions {
   temperature?: number
   seed?: number
   judgeTemperature?: number
+  /** Judge each answer this many times and keep the majority (default 1) */
+  judgeVotes?: number
+  /** Corrected gold answers by question ID; the judge uses them in place of the benchmark's */
+  goldOverrides?: Record<string, string>
   phases?: ("ingest" | "indexing" | "search" | "answer" | "evaluate" | "report")[]
   providerConfig?: Record<string, unknown>
   /**
@@ -365,17 +369,25 @@ export class Orchestrator {
 
     // Sampling settings given on the command line are kept with the run, so a continued run uses them too
     let samplingChanged = false
-    for (const key of ["temperature", "seed", "judgeTemperature"] as const) {
+    for (const key of ["temperature", "seed", "judgeTemperature", "judgeVotes"] as const) {
       if (options[key] !== undefined && checkpoint[key] !== options[key]) {
         checkpoint[key] = options[key]
         samplingChanged = true
       }
+    }
+    if (options.goldOverrides && JSON.stringify(checkpoint.goldOverrides) !== JSON.stringify(options.goldOverrides)) {
+      checkpoint.goldOverrides = options.goldOverrides
+      samplingChanged = true
     }
     if (samplingChanged) this.checkpointManager.save(checkpoint)
     if (checkpoint.temperature !== undefined || checkpoint.seed !== undefined || checkpoint.judgeTemperature !== undefined) {
       logger.info(
         `Answer temperature: ${checkpoint.temperature ?? "model default"}, seed: ${checkpoint.seed ?? "none"}, judge temperature: ${checkpoint.judgeTemperature ?? "model default"}`
       )
+    }
+    if (checkpoint.judgeVotes && checkpoint.judgeVotes > 1) logger.info(`Judge votes per answer: ${checkpoint.judgeVotes}`)
+    if (checkpoint.goldOverrides) {
+      logger.info(`Corrected gold answers for: ${Object.keys(checkpoint.goldOverrides).join(", ")}`)
     }
 
     if (checkpoint.providerConfig) {

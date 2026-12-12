@@ -1,0 +1,18 @@
+{
+  "_note": "G1: corrected gold answers for questions whose benchmark answer is wrong or ambiguous (Phase 2, DATASET_ERROR). The dataset files are not edited; pass this with --gold-file.",
+  "370a8ff4": {
+    "answer": "About 11 to 12 weeks (81 days: recovered Jan 19, 10th outdoor jog Apr 10)",
+    "original": "15",
+    "why": "Jan 19 to Apr 10 is 81 days, about 11.6 weeks, not 15"
+  },
+  "a2f3aa27": {
+    "answer": "About 1300 (the user last said they were close to 1300; the last exact count was 1250). An answer saying 1300, close to 1300, or nearing 1300 is correct.",
+    "original": "1300",
+    "why": "the user never confirmed 1300, only 'close to 1300'"
+  },
+  "gpt4_2f8be40d": {
+    "answer": "Three weddings: Rachel and Mike (cousin, vineyard), Emily and Sarah (college roommate, rooftop), Jen and Tom (friend, barn). Four is also correct if the answer adds the user's sister's wedding, which the user also mentions.",
+    "original": "I attended three weddings. The couples were Rachel and Mike, Emily and Sarah, and Jen and Tom.",
+    "why": "session 24 mentions the sister's wedding, which the gold answer leaves out"
+  }
+}

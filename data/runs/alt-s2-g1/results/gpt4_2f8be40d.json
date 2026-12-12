@@ -1,0 +1,237 @@
+{
+  "questionId": "gpt4_2f8be40d",
+  "question": "How many weddings have I attended in this year?",
+  "questionType": "multi-session",
+  "groundTruth": "I attended three weddings. The couples were Rachel and Mike, Emily and Sarah, and Jen and Tom.",
+  "containerTag": "gpt4_2f8be40d-smoke",
+  "timestamp": "2026-12-11T16:27:21.514Z",
+  "durationMs": 849,
+  "results": [
+    {
+      "id": "0a152bca6262638ddb1c79",
+      "chunk": "Session date: 5:48 am on 15 October, 2023\n\nuser: I'm getting married soon and I'm looking for some wedding venue ideas. I've been to a few weddings recently and one of them was my cousin's wedding at a vineyard in August, which was just stunning. Do you have any recommendations for outdoor wedding venues that could accommodate a similar atmosphere?\nassistant: Congratulations on your upcoming wedding!\n\nI'm thrilled to hear that your cousin's vineyard wedding inspired you. Vineyards are indeed a popular choice for outdoor weddings, and for good reason - the scenic beauty, rustic charm, and romantic ambiance they offer are hard to beat. Here are some outdoor wedding venue ideas that could provide a similar atmosphere to a vineyard wedding:",
+      "metadata": {
+        "sessionId": "gpt4_2f8be40d-session-9",
+        "sessionDate": "5:48 am on 15 October, 2023",
+        "temporalContext": {
+          "documentDate": "2023-10-15",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.6577562,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:03:13.488Z",
+        "createdAt": "2026-12-11T15:01:50.317Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "a2ae8f75094e428d057bb6",
+      "chunk": "menu, and other details together. Those memories will surely last a lifetime. Did you have a particular role or responsibility during the wedding, like being a maid of honor or giving a speech?\n\nAlso, I'm curious, how did you meet Alex, your sister's husband's best friend, at the bachelor party? Was it a fun and wild night, or more of a relaxed gathering?\nuser: Yeah, I was the maid of honor, and it was a lot of responsibility, but I'm glad I could be there for my sister. And, yeah, the bachelor party was a blast! It was actually where I met Alex, my sister's husband's best friend. We really hit it off, and we've been keeping in touch since then. We've even gone on a few casual dates, and I'm excited to see where things go. But anyway, back to Ryan, I think I'll suggest that brunch spot to him and see what he thinks.\nassistant: That's great that you were able to be there for your sister as the maid of honor! I'm sure she appreciated having you by her side on her special day.",
+      "metadata": {
+        "sessionId": "gpt4_2f8be40d-session-24",
+        "sessionDate": "10:57 am on 15 October, 2023",
+        "temporalContext": {
+          "documentDate": "2023-10-15",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.65744698,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:05:15.526Z",
+        "createdAt": "2026-12-11T15:02:09.784Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "4cc20cea242519d474e1b8",
+      "chunk": "Session date: 4:44 am on 15 October, 2023\n\nuser: I'm planning my own wedding and I need some help with finding a venue. I've always dreamed of having a small, outdoor ceremony, maybe at a beach or in a park. Do you have any recommendations or resources for finding the perfect spot? By the way, I just got back from my college roommate's wedding in the city, and it was beautiful - they had a rooftop garden ceremony overlooking the skyline, and it was so romantic. My friend Emily finally got to tie the knot with her partner Sarah, and it was amazing to see them so happy after waiting for marriage equality.\nassistant: Congratulations on your upcoming wedding! I'd be happy to help you find the perfect outdoor venue for your special day.\n\nIt sounds like you have a clear vision for a small, intimate ceremony in a beautiful natural setting. Here are some tips and resources to help you find the perfect spot:",
+      "metadata": {
+        "sessionId": "gpt4_2f8be40d-session-6",
+        "sessionDate": "4:44 am on 15 October, 2023",
+        "temporalContext": {
+          "documentDate": "2023-10-15",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.6533936300000001,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:36.988Z",
+        "createdAt": "2026-12-11T15:01:47.353Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "6b4b87bf5b0a907a17bf7f",
+      "chunk": "Session date: 7:23 pm on 15 October, 2023\n\nuser: I'm planning my own wedding and I was wondering if you could give me some tips on how to choose the perfect venue. By the way, I just got back from a friend's wedding last weekend, and it was amazing - the bride, Jen, looked stunning in her bohemian-inspired dress, and her husband, Tom, was clearly smitten with her. It was at a rustic barn in the countryside, and it was so cozy and relaxed.\nassistant: Congratulations on your upcoming wedding! I'm thrilled to help you with choosing the perfect venue. It sounds like you've just experienced a wonderful wedding yourself, and I'm sure it's given you some inspiration for your own big day.\n\nChoosing a venue is one of the most important decisions you'll make in the wedding planning process, as it sets the tone for the entire event. Here are some tips to consider when selecting the perfect venue:",
+      "metadata": {
+        "sessionId": "gpt4_2f8be40d-session-41",
+        "sessionDate": "7:23 pm on 15 October, 2023",
+        "temporalContext": {
+          "documentDate": "2023-10-15",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.64673364,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:07:28.129Z",
+        "createdAt": "2026-12-11T15:02:31.844Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "5757a0727b30a0ec4800fe",
+      "chunk": "assistant: That's great that you were able to be there for your sister as the maid of honor! I'm sure she appreciated having you by her side on her special day.\n\nIt's interesting that you met Alex at the bachelor party and have been keeping in touch since then. It sounds like there might be some potential there! But, of course, you're also considering Ryan, and it's good that you're taking things slow and getting to know both of them.\n\nBrunch sounds like a great idea for a date with Ryan. It's a casual, low-key setting that allows for good conversation and getting to know each other better. Just remember to be yourself, relax, and have fun! If it's meant to be, things will fall into place naturally.",
+      "metadata": {
+        "sessionId": "gpt4_2f8be40d-session-24",
+        "sessionDate": "10:57 am on 15 October, 2023",
+        "temporalContext": {
+          "documentDate": "2023-10-15",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.63579035,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:05:15.526Z",
+        "createdAt": "2026-12-11T15:02:09.784Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "4fcc3a5770c4587fa7c0d4",
+      "chunk": "the knot in a beautiful rooftop garden ceremony. Marriage equality is a wonderful thing, and it's amazing to see couples from all walks of life celebrating their love and commitment to each other.\n\nGood luck with your venue search, and I hope you find the perfect spot for your special day!\nuser: That's really helpful, thanks! I'll definitely check out those resources and start scouting locations. I'm also thinking about the guest list and trying to keep it intimate, like my college roommate's wedding, which only had about 50 guests. Do you have any tips on how to narrow down the guest list without hurting anyone's feelings?\nassistant: The guest list conundrum! It can be a challenging task, but I'm happy to offer some tips to help you navigate it:",
+      "metadata": {
+        "sessionId": "gpt4_2f8be40d-session-6",
+        "sessionDate": "4:44 am on 15 October, 2023",
+        "temporalContext": {
+          "documentDate": "2023-10-15",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.634736,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:36.988Z",
+        "createdAt": "2026-12-11T15:01:47.353Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "84886a17f60f26009672eb",
+      "chunk": "How do you think you'll approach your guest list? Do you have any specific concerns or challenges you're facing?\nuser: I think I'll start by categorizing my relationships like you suggested, and then prioritize the people I really want to be there. It might be tough, but I think it'll help me make some tough decisions. I'm also considering having a smaller, more casual celebration with friends who aren't invited to the wedding, like a post-wedding brunch or something. That way, I can still celebrate with them and catch up without feeling guilty about not inviting them to the wedding. What do you think about that idea?\nassistant: I think that's a fantastic idea! Having a smaller, casual celebration with friends who aren't invited to the wedding is a wonderful way to still share your special day with them and show your appreciation for their friendship. It's a thoughtful and considerate approach that acknowledges the importance of those relationships in your life.\n\nA post-wedding brunch or gathering can be a great way to:",
+      "metadata": {
+        "sessionId": "gpt4_2f8be40d-session-6",
+        "sessionDate": "4:44 am on 15 October, 2023",
+        "temporalContext": {
+          "documentDate": "2023-10-15",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.63121384,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:02:36.988Z",
+        "createdAt": "2026-12-11T15:01:47.353Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "z8DN9ZLcEfUw7wPqHQMhN2",
+      "memory": "Eve Lee is planning a small outdoor wedding for about 50: an orchard or dinner-party reception, possibly with a wine and cheese pairing station. She likes Rachel's vineyard and Emily's rooftop-restaurant atmosphere, seeking a venue still, and considering a casual meal for other friends. The plan includes acoustic and instrumental music; she is also seeking a musician.",
+      "metadata": {
+        "sessionId": "gpt4_2f8be40d-session-9",
+        "sessionDate": "5:48 am on 15 October, 2023",
+        "temporalContext": {
+          "documentDate": "2023-10-15",
+          "eventDate": [
+            "2023-10-15"
+          ]
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.6165933,
+      "isLatest": true,
+      "isInference": true,
+      "system": {
+        "updatedAt": "2026-12-11T15:03:13.488Z",
+        "createdAt": "2026-12-11T15:03:13.488Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "fzCfYiiaSgpJXTq44vfUZ2",
+      "memory": "Eve Lee favors an intimate outdoor wedding with natural elements and soft lighting, inspired by the cozy countryside-barn wedding of her book-club friend Jen.",
+      "metadata": {
+        "sessionId": "gpt4_2f8be40d-session-41",
+        "sessionDate": "7:23 pm on 15 October, 2023",
+        "temporalContext": {
+          "documentDate": "2023-10-15",
+          "eventDate": [
+            "2023-10-15"
+          ]
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.5919515,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T15:07:28.129Z",
+        "createdAt": "2026-12-11T15:07:28.129Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "mLAk7zzDYqoqqDtoZocohD",
+      "memory": "Eve Lee's wedding cousins are Rachel, with whom she worked as a bridesmaid, and Emily; Eve's friends are Emily and Sarah.",
+      "metadata": {
+        "sessionId": "gpt4_2f8be40d-session-9",
+        "sessionDate": "5:48 am on 15 October, 2023",
+        "temporalContext": {
+          "documentDate": "2023-10-15",
+          "eventDate": [
+            "2023-10-15"
+          ]
+        },
+        "temporalEventStartMs": 1697328000000,
+        "temporalEventEndMs": 1697414400000
+      },
+      "similarity": 0.5913399500000001,
+      "isLatest": true,
+      "isInference": true,
+      "system": {
+        "updatedAt": "2026-12-11T15:03:13.488Z",
+        "createdAt": "2026-12-11T15:03:13.488Z",
+        "filepath": null
+      }
+    }
+  ]
+}

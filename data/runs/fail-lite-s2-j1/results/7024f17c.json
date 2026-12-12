@@ -1,0 +1,240 @@
+{
+  "questionId": "7024f17c",
+  "question": "How many hours of jogging and yoga did I do last week?",
+  "questionType": "multi-session",
+  "groundTruth": "0.5 hours",
+  "containerTag": "7024f17c-fail-lite",
+  "timestamp": "2026-12-11T17:16:14.033Z",
+  "durationMs": 984,
+  "results": [
+    {
+      "id": "fK5SpiMEsb7cTFo98ZHgS7",
+      "memory": "The user plans to restart yoga at 1–2 sessions/week for now, fitting workouts into lunch breaks and using Down Dog's Foundations of Yoga, Todoist and phone/calendar reminders for motivation and tracking; yoga previously: three days/week, 70-minute sessions.",
+      "metadata": {
+        "sessionId": "7024f17c-session-26",
+        "sessionDate": "6:03 pm on 23 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-23",
+          "eventDate": [
+            "2023-05-22",
+            "2023-05-23"
+          ]
+        },
+        "temporalEventStartMs": 1684713600000,
+        "temporalEventEndMs": 1684886400000
+      },
+      "similarity": 0.6692942399999999,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:02:32.006Z",
+        "createdAt": "2026-12-11T17:02:32.006Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "84aaaa366d07fab82b571e",
+      "chunk": "Session date: 11:10 pm on 22 May, 2023\n\nuser: I've been trying to get more organized with my time, so I was wondering if you could suggest some apps or tools to help me plan out my daily tasks and stay on top of my schedule? By the way, I used to practice yoga three times a week, each time for 2 hours, but I've been slacking off for this month and I'm trying to get back into it.\nassistant: Getting organized and back on track with your yoga practice - excellent goals! I'd be happy to help you with some app and tool recommendations to boost your productivity and help you stay committed to your daily tasks and yoga routine.\n\n**Task Management Apps:**",
+      "metadata": {
+        "sessionId": "7024f17c-session-22",
+        "sessionDate": "11:10 pm on 22 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-22",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684713600000,
+        "temporalEventEndMs": 1684800000000
+      },
+      "similarity": 0.66231704,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:45.950Z",
+        "createdAt": "2026-12-11T16:59:30.092Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "0ceab148d49feb8349e8b3",
+      "chunk": "Session date: 6:15 pm on 20 May, 2023\n\nuser: I'm trying to get more organized with my fitness routine. Can you help me track my workouts? I went for a 30-minute jog around the neighborhood on Saturday, and I'd like to keep a record of that.\nassistant: I'd be happy to help you track your workouts. Congratulations on getting started with your fitness routine!\n\nLet's create a simple workout log to help you keep track of your exercises. Here's a template to get you started:\n\n**Workout Log**\n\n| Date | Exercise | Duration | Notes |\n| --- | --- | --- | --- |\n| Saturday | 30-minute jog | 30 minutes | Neighborhood jog |\n\nFeel free to add any additional columns or details you'd like to track, such as:\n\n* Distance covered\n* Calories burned (if you have a fitness tracker or estimate)\n* Intensity level (e.g., easy, moderate, challenging)\n* How you felt during/after the workout (e.g., energized, tired, sore)\n\nYou can also use this log to plan your future workouts. For example, you could add a column for \"Goal\" or \"Next Workout\" to help you stay motivated and focused.",
+      "metadata": {
+        "sessionId": "7024f17c-session-4",
+        "sessionDate": "6:15 pm on 20 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-20",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684540800000,
+        "temporalEventEndMs": 1684627200000
+      },
+      "similarity": 0.6590514199999999,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:00:28.041Z",
+        "createdAt": "2026-12-11T16:59:06.866Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "f2f8cb9be5146259ef264f",
+      "chunk": "To get started, let's break down your current routine and identify the best times for strength training. Please answer the following questions:\n\n1. **What's your current workout schedule?** Do you have any existing exercise routine, such as jogging, yoga, or other activities?\n2. **What are your available days and times?** Which days and times of the week are you available to strength train? Consider your work schedule, family commitments, and other activities.\n3. **How many days per week can you commit to strength training?** Aim for 2-3 days per week to start, but we can adjust based on your schedule.\n4. **What's your morning routine like?** Are you a morning person, or do you prefer to exercise later in the day?\n5. **Do you have any time constraints?** Are there any specific time slots when you're unavailable or have limited time (e.g., lunch breaks, evening commitments)?\n\nOnce I have this information, I can help you create a personalized schedule that incorporates strength training into your existing routine.",
+      "metadata": {
+        "sessionId": "7024f17c-session-4",
+        "sessionDate": "6:15 pm on 20 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-20",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684540800000,
+        "temporalEventEndMs": 1684627200000
+      },
+      "similarity": 0.6515075,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:00:28.041Z",
+        "createdAt": "2026-12-11T16:59:06.866Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "98475a1f6489c472b3fcc8",
+      "chunk": "Session date: 9:37 am on 21 May, 2023",
+      "metadata": {
+        "sessionId": "7024f17c-session-9",
+        "sessionDate": "9:37 am on 21 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-21",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684627200000,
+        "temporalEventEndMs": 1684713600000
+      },
+      "similarity": 0.64744014,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:00:28.041Z",
+        "createdAt": "2026-12-11T16:59:12.814Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "dd1ff737f62b15f8ec11f7",
+      "chunk": "**April**\n\n* Lecture on sustainable development (April 10th)\n\n**May**\n\n* 2-day workshop on machine learning (last weekend, exact dates not specified but assumed to be May 14-15 or May 21-22)\n\nNow that we have a basic timeline, I can help you add more details and organize your notes. Here are a few suggestions:\n\n1. Review your notes from each event and add any notable topics, speakers, or takeaways to the timeline.\n2. Consider adding a brief summary or keyword for each event to help you quickly recall the main focus.\n3. If you have any specific action items or tasks that arose from each event, you can add those to the timeline as well.\n\nLet me know if you'd like to add any of these details to the timeline, or if you have any other ideas for how you'd like to organize your notes.",
+      "metadata": {
+        "sessionId": "7024f17c-session-3",
+        "sessionDate": "2:35 pm on 20 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-20",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684540800000,
+        "temporalEventEndMs": 1684627200000
+      },
+      "similarity": 0.62867445,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:59:31.819Z",
+        "createdAt": "2026-12-11T16:59:05.893Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "016c8bd5bf34aab2bb7aa8",
+      "chunk": "3. **Microsoft To Do** (formerly Wunderlist): A task management app that integrates with your Outlook calendar.\n\n**Yoga and Habit Tracking Apps:**\n\n1. **Down Dog**: A yoga app that offers various yoga classes, meditation sessions, and a habit tracker to help you stay consistent.\n2. **Yoga Studio**: A comprehensive yoga app with classes, custom sequences, and a schedule feature to help you plan your practice.\n3. **Habitica**: A habit-tracking app that gamifies your daily tasks and activities, including exercise and yoga practice.\n4. **Strides**: A goal-setting app that helps you track progress toward your objectives, including fitness and wellness goals like yoga practice.\n\n**Additional Tips:**",
+      "metadata": {
+        "sessionId": "7024f17c-session-22",
+        "sessionDate": "11:10 pm on 22 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-22",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684713600000,
+        "temporalEventEndMs": 1684800000000
+      },
+      "similarity": 0.62702298,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:45.950Z",
+        "createdAt": "2026-12-11T16:59:30.092Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "f91ec23549965b5adefefb",
+      "chunk": "assistant: Todoist and Down Dog are both excellent tools to help you get organized and back into your yoga practice.\n\n**Prioritizing Tasks with Todoist:**\n\n1. **Use the Eisenhower Matrix**: Label your tasks as Urgent-Important, Important-Not Urgent, Urgent-Not Important, or Not Urgent-Not Important. Focus on the first quadrant (Urgent-Important) first.\n2. **Set task priority levels**: Use Todoist's priority levels (P1, P2, P3, or P4) to categorize tasks based on their importance and deadlines.\n3. **Break down large tasks**: Divide complex tasks into smaller, manageable chunks, and prioritize each step accordingly.\n4. **Focus on one task at a time**: Use the Pomodoro Technique: work on a single task for 25 minutes, take a 5-minute break, and repeat.\n5. **Review and adjust daily**: Regularly review your task list, adjust priorities as needed, and plan your day accordingly.\n\n**Yoga Recommendations for Beginners:**",
+      "metadata": {
+        "sessionId": "7024f17c-session-22",
+        "sessionDate": "11:10 pm on 22 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-22",
+          "eventDate": null
+        },
+        "temporalEventStartMs": 1684713600000,
+        "temporalEventEndMs": 1684800000000
+      },
+      "similarity": 0.6268317,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T17:01:45.950Z",
+        "createdAt": "2026-12-11T16:59:30.092Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "Q769Lfv9Hv3k7ea1XKt5ra",
+      "memory": "The user is interested in hiking, outdoor trail running and cycling.",
+      "metadata": {
+        "sessionId": "7024f17c-session-42",
+        "sessionDate": "4:52 am on 29 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-29",
+          "eventDate": [
+            "2023-05-29"
+          ]
+        },
+        "temporalEventStartMs": 1685318400000,
+        "temporalEventEndMs": 1685404800000
+      },
+      "similarity": 0.6109333,
+      "isLatest": true,
+      "isInference": true,
+      "system": {
+        "updatedAt": "2026-12-11T17:05:28.144Z",
+        "createdAt": "2026-12-11T17:05:28.144Z",
+        "filepath": null
+      }
+    },
+    {
+      "id": "LHqa9HFWX2mwT5rot56KA7",
+      "memory": "The user is organizing tech and science event notes chronologically in a spreadsheet; the workshop attended was April 17–18, not May.",
+      "metadata": {
+        "sessionId": "7024f17c-session-3",
+        "sessionDate": "2:35 pm on 20 May, 2023",
+        "temporalContext": {
+          "documentDate": "2023-05-20",
+          "eventDate": [
+            "2023-04-17",
+            "2023-04-18",
+            "2023-05-20"
+          ]
+        },
+        "temporalEventStartMs": 1681689600000,
+        "temporalEventEndMs": 1684627200000
+      },
+      "similarity": 0.6093682,
+      "isLatest": true,
+      "isInference": false,
+      "system": {
+        "updatedAt": "2026-12-11T16:59:31.819Z",
+        "createdAt": "2026-12-11T16:59:31.819Z",
+        "filepath": null
+      }
+    }
+  ]
+}

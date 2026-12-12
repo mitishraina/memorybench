@@ -1,0 +1,92 @@
+[0m[2026-12-12T07:47:11.987Z] [36mINFO[0m Continuing run alt-s1-g1 (supermemory/longmemeval)
+[0m[2026-12-12T07:47:11.988Z] [36mINFO[0m Starting MemoryBench run: supermemory + longmemeval
+[0m[2026-12-12T07:47:11.988Z] [36mINFO[0m Run ID: alt-s1-g1
+[0m[2026-12-12T07:47:11.988Z] [36mINFO[0m Judge: gemini-3.5-flash-lite, Answering Model: gemini-3.5-flash
+[0m[2026-12-12T07:47:11.988Z] [36mINFO[0m Force: false, Phases: evaluate, report
+[0m[2026-12-12T07:47:11.988Z] [36mINFO[0m No sampling or limit provided
+[0m[2026-12-12T07:47:12.454Z] [36mINFO[0m Loaded 500 questions from LongMemEval
+[0m[2026-12-12T07:47:12.456Z] [36mINFO[0m Resuming from checkpoint: 7/7 ingested, 0/7 evaluated
+[0m[2026-12-12T07:47:12.456Z] [36mINFO[0m Answer temperature: model default, seed: none, judge temperature: 0
+[0m[2026-12-12T07:47:12.456Z] [36mINFO[0m Corrected gold answers for: 370a8ff4, a2f3aa27, gpt4_2f8be40d
+[0m[2026-12-12T07:47:12.456Z] [36mINFO[0m Initialized Supermemory provider (v5 API, settings: API defaults)
+[0m[2026-12-12T07:47:12.457Z] [36mINFO[0m Initialized Google judge with model: gemini-3.5-flash-lite (gemini-3.5-flash-lite)
+[0m[2026-12-12T07:47:12.458Z] [36mINFO[0m Evaluating 7 questions with google (concurrency: 50)...
+[0m[2026-12-12T07:47:12.458Z] [36mINFO[0m [evaluate] Processing 7 items with concurrency 50
+[36m[█████░░░░░░░░░░░░░░░][0m 29% Evaluated 15745da0: correct | Hit@10=0, MRR=0.00 (1919ms)[36m[█████████████████░░░][0m 86% Evaluated b46e15ed: correct | Hit@10=0, MRR=0.00 (1954ms)[36m[███████████░░░░░░░░░][0m 57% Evaluated gpt4_483dd43c: correct | Hit@10=0, MRR=0.00 (2008ms)[36m[██████████████░░░░░░][0m 71% Evaluated c7dc5443: correct | Hit@10=0, MRR=0.00 (2041ms)[36m[████████████████████][0m 100% Evaluated 5809eb10: correct | Hit@10=0, MRR=0.00 (2070ms)
+[36m[██░░░░░░░░░░░░░░░░░░][0m 14% Evaluated d24813b1: correct | Hit@10=0, MRR=0.00 (2162ms)[0m[2026-12-12T07:47:19.860Z] [31mERROR[0m Failed to evaluate gpt4_2f8be40d: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 40.198175603s.
+[0m[2026-12-12T07:47:19.862Z] [33mWARN[0m [evaluate] Rate limited, lowering concurrency to 25
+[36m[████████░░░░░░░░░░░░][0m 43% Evaluated gpt4_2f8be40d: correct | Hit@10=0, MRR=0.00 (6849ms)[32m✓[0m Evaluate phase complete
+[32m✓[0m Report saved to data/runs/alt-s1-g1/report.json
+
+============================================================
+MEMORYBENCH RESULTS
+============================================================
+Provider: supermemory
+Benchmark: longmemeval
+Run ID: alt-s1-g1
+Data Source: base-lite
+Judge: gemini-3.5-flash-lite
+Answering Model: gemini-3.5-flash
+------------------------------------------------------------
+
+SUMMARY:
+  Total Questions: 7
+  Correct: 7
+  Accuracy: 100.00%
+
+  Quality:  100%
+  Latency:  1409ms (avg)
+  Tokens:   1,549 (avg context sent to answering model)
+
+  MemScore: 100% / 1409ms / 1549tok
+------------------------------------------------------------
+
+LATENCY (ms):
+                    min     max    mean  median     p95     p99
+  Ingest:         50263   64235   56492   56477   64235   64235
+  Indexing:      975855  986432  981194  981320  986432  986432
+  Search:           630    2715    1409    1144    2715    2715
+  Answer:         23372  105154   43610   37107  105154  105154
+  Evaluate:        1919    6849    2715    2041    6849    6849
+  Total:        1057438 1143546 1085420 1081259 1143546 1143546
+------------------------------------------------------------
+
+RETRIEVAL QUALITY (K=10):
+  Hit@K:      0.0%
+  Precision:  0.0%
+  Recall:     0.0%
+  F1:         0.0%
+  MRR:        0.000
+  NDCG:       0.000
+------------------------------------------------------------
+
+BY QUESTION TYPE:
+  single-session-preference (Single-session preferences):
+    Total: 1, Correct: 1, Accuracy: 100.00%
+    Latency: search=630ms, answer=24830ms, total=1062875ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  single-session-user (Single-session user facts):
+    Total: 1, Correct: 1, Accuracy: 100.00%
+    Latency: search=886ms, answer=37107ms, total=1088544ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  multi-session (Multi-session reasoning):
+    Total: 1, Correct: 1, Accuracy: 100.00%
+    Latency: search=849ms, answer=50211ms, total=1101894ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  temporal-reasoning (Temporal reasoning):
+    Total: 2, Correct: 2, Accuracy: 100.00%
+    Latency: search=1259ms, answer=25518ms, total=1062382ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  knowledge-update (Knowledge update tracking):
+    Total: 1, Correct: 1, Accuracy: 100.00%
+    Latency: search=2715ms, answer=39077ms, total=1081259ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+  single-session-assistant (Single-session assistant facts):
+    Total: 1, Correct: 1, Accuracy: 100.00%
+    Latency: search=2380ms, answer=105154ms, total=1143546ms (median)
+    Retrieval: Hit@10=0%, P=0%, R=0%, MRR=0.00
+============================================================
+
+[32m✓[0m Run complete!

@@ -76,15 +76,32 @@ export async function runEvaluatePhase(
 
         const searchResults = checkpoint.questions[question.questionId].phases.search.results || []
 
-        const [result, retrievalMetrics] = await Promise.all([
+        // A corrected gold answer (--gold-file) replaces the benchmark's
+        const groundTruth = checkpoint.goldOverrides?.[question.questionId] ?? question.groundTruth
+        const judgeQuestion =
+          groundTruth === question.groundTruth ? question : { ...question, groundTruth }
+        const judgeOnce = () =>
           judge.evaluate({
             question: question.question,
             questionType: question.questionType,
-            groundTruth: question.groundTruth,
+            groundTruth,
             hypothesis,
             providerPrompts: provider?.prompts,
-            promptOverride: benchmark.buildJudgePrompt?.({ question, hypothesis }),
-          }),
+            promptOverride: benchmark.buildJudgePrompt?.({ question: judgeQuestion, hypothesis }),
+          })
+        // --judge-votes: judge several times (one after another) and keep the majority
+        const judgeMajority = async () => {
+          const votes = checkpoint.judgeVotes ?? 1
+          if (votes <= 1) return judgeOnce()
+          const results = []
+          for (let v = 0; v < votes; v++) results.push(await judgeOnce())
+          const yes = results.filter((r) => r.score === 1).length
+          const winner = results.find((r) => (r.score === 1) === yes * 2 > votes)!
+          return { ...winner, explanation: `[votes ${yes}/${votes} correct] ${winner.explanation}` }
+        }
+
+        const [result, retrievalMetrics] = await Promise.all([
+          judgeMajority(),
           calculateRetrievalMetrics(
             judge.getModel(),
             question.question,

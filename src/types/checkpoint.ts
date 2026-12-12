@@ -123,6 +123,10 @@ export interface RunCheckpoint {
   seed?: number
   /** --judge-temperature: the judge's temperature, kept for resumed runs */
   judgeTemperature?: number
+  /** --judge-votes: judge each answer this many times and keep the majority, kept for resumed runs */
+  judgeVotes?: number
+  /** --gold-file: corrected gold answers by question ID, used by the judge in place of the benchmark's */
+  goldOverrides?: Record<string, string>
   dataSourceRunId: string
   status: RunStatus
   provider: string
