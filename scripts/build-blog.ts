@@ -2,6 +2,7 @@
 //   bun run scripts/build-blog.ts
 // The text is copied as is; only links into the repo are rewritten to absolute GitHub URLs,
 // because the blog is served from /docs where relative links would break.
+// The left-side section menu is in docs/_layouts/default.html: update its links if a heading changes.
 import { readFileSync, writeFileSync } from "fs"
 
 const REPO = "https://github.com/mitishraina/memorybench"

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+    <style>
+      html { scroll-behavior: smooth; }
+      h1[id], h2[id], h3[id] { scroll-margin-top: 16px; }
+      .page { display: flex; gap: 40px; max-width: 1160px; margin: 0 auto; padding: 32px 24px; }
+      .toc { flex: 0 0 210px; position: sticky; top: 24px; align-self: flex-start; max-height: calc(100vh - 48px); overflow-y: auto; font-size: 14px; }
+      .toc .label { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: #57606a; margin: 0 0 8px; }
+      .toc ul { list-style: none; padding: 0; margin: 0; }
+      .toc li { margin: 0; }
+      .toc a { display: block; padding: 4px 10px; border-left: 2px solid #d0d7de; color: #24292f; text-decoration: none; }
+      .toc a:hover { color: #0969da; border-left-color: #0969da; }
+      .toc a.active { color: #0969da; border-left-color: #0969da; font-weight: 600; }
+      .toc ul ul a { padding-left: 22px; font-size: 13px; color: #57606a; }
+      .toc .repo { margin-top: 16px; font-size: 13px; }
+      .toc .repo a { border-left: none; padding-left: 0; color: #0969da; }
+      .content { flex: 1; min-width: 0; }
+      @media (max-width: 900px) { .toc { display: none; } .page { padding: 16px; } }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <nav class="toc" aria-label="Sections">
+        <p class="label">On this page</p>
+        <ul>
+          <li><a href="#top">Overview</a></li>
+          <li><a href="#1-the-question-i-started-with">The problem</a></li>
+          <li><a href="#2-setting-it-up-on-a-small-budget">Setup</a></li>
+          <li><a href="#3-first-results">First results</a></li>
+          <li><a href="#4-reading-every-failure">How failures were checked</a></li>
+          <li><a href="#5-what-i-found">Failures found</a>
+            <ul>
+              <li><a href="#f1-crowding-one-topic-takes-every-search-slot">F1 · Crowding</a></li>
+              <li><a href="#f2-the-old-fact-gets-lost">F2 · Old fact lost</a></li>
+              <li><a href="#f3-the-benchmark-is-wrong">F3 · Benchmark is wrong</a></li>
+              <li><a href="#f4-the-judge-grades-wording-not-meaning">F4 · Picky judge</a></li>
+              <li><a href="#so-the-hypotheses">Hypotheses verdict</a></li>
+            </ul>
+          </li>
+          <li><a href="#6-fixing-what-i-could">Fixes</a>
+            <ul>
+              <li><a href="#g1-correct-the-ground-truth">G1 · Ground-truth fix</a></li>
+              <li><a href="#j1-judge-three-times">J1 · Judge votes</a></li>
+              <li><a href="#r1-spread-search-results-next-step">R1 · Next step</a></li>
+            </ul>
+          </li>
+          <li><a href="#7-what-this-suggests">Takeaways</a></li>
+          <li><a href="#8-limitations">Limitations</a></li>
+          <li><a href="#reproduce-it">Reproduce</a></li>
+          <li><a href="#whats-in-this-fork">Repo contents</a></li>
+        </ul>
+        <p class="repo"><a href="https://github.com/mitishraina/memorybench">View the code on GitHub →</a></p>
+      </nav>
+      <main class="content markdown-body" id="top">
+        {{ content }}
+      </main>
+    </div>
+    <script>
+      // Highlight the section currently in view
+      const links = [...document.querySelectorAll('.toc a[href^="#"]')]
+      const targets = links.map(a => document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean)
+      const mark = () => {
+        let current = targets[0]
+        for (const t of targets) if (t.getBoundingClientRect().top < 120) current = t
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current.id))
+      }
+      addEventListener('scroll', mark, { passive: true }); mark()
+    </script>
+  </body>
+</html>
