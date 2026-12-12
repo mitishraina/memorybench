@@ -129,11 +129,11 @@ Env vars: `SUPERMEMORY_API_KEY` (provider), plus at least one judge key: `OPENAI
 
 ## 5. Success criteria
 
-- [ ] Baseline reproduced on the subset, with per-category accuracy, and documented.
-- [ ] Every failed question labeled (retrieval miss / answer miss + sub-reason).
-- [ ] At least one intervention evaluated against baseline on the same questions, same models, same judge.
-- [ ] Honest results: improvement, no change or regression, all reported with numbers.
-- [ ] Public repo + blog post (1,000–1,800 words) published.
+- [x] Baseline reproduced on the subset, with per-category accuracy, and documented.
+- [x] Every failed question labeled (retrieval miss / answer miss + sub-reason).
+- [x] At least one intervention evaluated against baseline on the same questions, same models, same judge. *(G1 and J1.)*
+- [x] Honest results: improvement, no change or regression, all reported with numbers.
+- [x] Public repo + blog post (1,000–1,800 words) published. *(https://github.com/mitishraina/memorybench and https://mitishraina.github.io/memorybench/; longer than planned because the README doubles as the blog.)*
 - [ ] Link included in the application and cold email.
 
 A negative result with a clean analysis still counts as success.
@@ -277,10 +277,10 @@ Write analysis scripts in TypeScript with Bun (matches the repo and Supermemory'
 **Done when:** H1–H4 can each be answered with numbers.
 
 ### Phase 3: Interventions (days 5–7)
-- [ ] Pick the 1–2 interventions that target the biggest failure type from Phase 2. Don't build all three by default.
-- [ ] Implement behind a flag. Unit-check the formatter on 2–3 real search results before spending on runs.
-- [ ] Run each variant on the same subset with the same answer model and judge.
-- [ ] `compare_runs.ts`: fixed / broken / unchanged per question, plus per-category deltas and token deltas.
+- [x] Pick the 1–2 interventions that target the biggest failure type from Phase 2. Don't build all three by default. *(G1, J1; R1 planned.)*
+- [x] Implement behind a flag. Unit-check the formatter on 2–3 real search results before spending on runs. *(`--gold-file`, `--judge-votes`; no formatter needed.)*
+- [x] Run each variant on the same subset with the same answer model and judge.
+- [x] `compare_runs.ts`: fixed / broken / unchanged per question, plus per-category deltas and token deltas. *(Done as a one-off comparison, results in the notes below; no script, and no token deltas since answers were reused.)*
 
 *Change of plan (2026-12-12):* Phase 2 found 0 answer misses, so V1–V3 (prompt formatting) target nothing. Phase 3 instead tests fixes for what Phase 2 found: **G1** corrected gold answers, **J1** judge majority vote (3 votes, temp 1), and later **R1** retrieval (needs Supermemory credit). Run with `bash scripts/rejudge.sh g1|j1`: it re-judges the saved answers of all 12 runs, with no new search or answer calls.
 
@@ -307,13 +307,15 @@ No answer went ✓→✗. Only 370a8ff4 is an objective error; the other two cor
 - [x] Charts: per-category accuracy (baseline vs variants), failure-type breakdown. *Done as tables in the README (baseline, failure breakdown, G1/J1 results); no image charts.*
 - [x] Repo README: what, why, how to reproduce, results, limitations. *The README is the full study, written as one story; the original MemoryBench README moved to `docs/MEMORYBENCH.md`.*
 - [x] Blog post (§10). *Same text as the README, published with GitHub Pages from `docs/` (https://mitishraina.github.io/memorybench/). `docs/index.md` is generated from the README by `bun run scripts/build-blog.ts`.*
-- [ ] Get one person to read the blog before publishing.
+- [x] Get one person to read the blog before publishing. *(Feedback applied 2026-12-12: k=10 vs 30 caveat, claims scaled to the sample, model-mismatch note, hook reframed.)*
 
 ### Phase 5: Ship (day 10)
-- [ ] Publish the repo and blog.
+- [x] Publish the repo and blog. *(2026-12-12. Also raised the two new dataset problems on LongMemEval: [#66](https://github.com/xiaowu0162/LongMemEval/issues/66), [#67](https://github.com/xiaowu0162/LongMemEval/issues/67).)*
 - [ ] Add the resume line and the application's culture answer link.
 - [ ] Submit the application.
 - [ ] Send the cold email (§11).
+
+*Open follow-up:* R1, rerun search with 30 results for the 3 retrieval misses (07741c44, 7405e8b1, a3838d2b). Needs credit on Supermemory account 2, which holds these questions.
 
 ---
 
