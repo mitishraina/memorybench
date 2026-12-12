@@ -150,9 +150,9 @@ The label and reason for each failure are in [analysis/classify_failures.ts](htt
 |---|---|---|
 | `370a8ff4` (flu, 15 weeks) | Ground truth's date math is wrong | **Reported, not fixed.** First raised in [#19](https://github.com/xiaowu0162/LongMemEval/issues/19) (Nov 2025, by an engineer evaluating Supermemory); the maintainer replied it would be fixed in a future version. Reported again in [#40](https://github.com/xiaowu0162/LongMemEval/issues/40) and [#41](https://github.com/xiaowu0162/LongMemEval/issues/41). The released answer is still 15. |
 | `7024f17c` (jogging and yoga, F4 below) | "Last week" is ambiguous: from Tuesday May 30, it arguably excludes the Saturday May 20 jog | **Reported**, [#63](https://github.com/xiaowu0162/LongMemEval/issues/63) (Dec 2026), no reply yet. |
-| `a2f3aa27` (Instagram followers) | Ground truth says 1300; the user only said "close to 1300" | **Not reported. Found in this study.** |
-| `gpt4_2f8be40d` (weddings) | A filler chat mentions a 4th wedding the ground truth leaves out | **Not reported. Found in this study.** It fits a cause the maintainers have described ([#13](https://github.com/xiaowu0162/LongMemEval/issues/13)): filler sessions can change the right answer by mistake. |
-| Judge grades wording (F4) | The same meaning passes or fails depending on phrasing | **Not reported. Found in this study.** ([#64](https://github.com/xiaowu0162/LongMemEval/issues/64) is related but different: it says the judge is too lenient on date answers.) |
+| `a2f3aa27` (Instagram followers) | Ground truth says 1300; the user only said "close to 1300" | **Found in this study.** Reported as [#66](https://github.com/xiaowu0162/LongMemEval/issues/66). |
+| `gpt4_2f8be40d` (weddings) | A filler chat mentions a 4th wedding the ground truth leaves out | **Found in this study.** Reported as [#67](https://github.com/xiaowu0162/LongMemEval/issues/67). It fits a cause the maintainers have described ([#13](https://github.com/xiaowu0162/LongMemEval/issues/13)): filler sessions can change the right answer by mistake. |
+| Judge grades wording (F4) | The same meaning passes or fails depending on phrasing | **Not a dataset issue, so not reported.** I used LongMemEval's own judge prompt, but with a small Gemini judge instead of its gpt-4o, so this may be the judge model rather than the prompt. |
 
 ### F4. The judge grades wording, not meaning
 
@@ -232,12 +232,12 @@ I started this study because Supermemory reports high recall on LongMemEval-S, y
 In this sample, that was wrong. None of the 7 failures came from the model:
 
 - **3 were retrieval misses:** part of the answer was never returned by search.
-- **3 were benchmark problems:** one ground truth has wrong date math (reported to LongMemEval in 2025, still unfixed), and two are ambiguous (not reported before this study).
+- **3 were benchmark problems:** one ground truth has wrong date math (reported to LongMemEval in 2025, still unfixed), and two are ambiguous (not reported before this study; now [#66](https://github.com/xiaowu0162/LongMemEval/issues/66) and [#67](https://github.com/xiaowu0162/LongMemEval/issues/67)).
 - **1 was a judge problem:** the same answer passed or failed depending on its wording.
 
 Correcting the one wrong ground truth turned every answer to that question from wrong to right, raising each model's score by 3 answers out of 39.
 
-This is a small sample (13 questions, two Gemini Flash models), so it points the way rather than settles it. Next: rerun search with 30 results for the 3 retrieval misses, report the two ambiguous answers to LongMemEval, and test stronger answer models on more questions.
+This is a small sample (13 questions, two Gemini Flash models), so it points the way rather than settles it. Next: rerun search with 30 results for the 3 retrieval misses, and test stronger answer models on more questions.
 
 ---
 
