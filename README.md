@@ -6,13 +6,13 @@
 
 > This repo is a fork of [supermemoryai/memorybench](https://github.com/supermemoryai/memorybench), and the study lives on its `main` branch. The work was built phase by phase on the [`study/longmemeval-failure-analysis`](https://github.com/mitishraina/memorybench/tree/study/longmemeval-failure-analysis) branch, so its commits show each step. The original MemoryBench README is in [docs/MEMORYBENCH.md](docs/MEMORYBENCH.md). This page is the full study, written as the story of how it went.
 
-**In short:** I expected Supermemory's failures to come from the answer model misreading good memories. After reading every failure by hand, I found **none** of that. 3 failures were search not finding part of the answer, and 4 were problems with the benchmark itself. Correcting 1 ground-truth answer with plainly wrong math turned every answer to that question from wrong to right.
+**In short:** I expected the answer model to be the problem: good memories retrieved, then misread. It wasn't. In this sample (13 questions, 6 of them picked *because* Supermemory fails them, answered by two Gemini Flash models), **every failure came from retrieval, the benchmark or the judge**: 3 were search missing part of the answer, 4 were problems with the benchmark itself. Correcting one ground-truth answer with plainly wrong math turned every answer to that question from wrong to right.
 
 ---
 
 ## 1. The question I started with
 
-Supermemory reports about **97% recall** on LongMemEval-S, a benchmark where an assistant has to answer questions about a user from ~50 past chat sessions (~115K tokens). So retrieval looks close to solved.
+Supermemory reports about **97% recall** on LongMemEval-S, a benchmark where an assistant has to answer questions about a user from ~50 past chat sessions (~115K tokens). So I started from the assumption that retrieval is close to solved.
 
 But the same report shows answer accuracy falling to about **85%** when the answering model changes from gpt-4o to gpt-5 or gemini-3-pro. The drops are biggest on three question types:
 
@@ -136,6 +136,16 @@ The label and reason for each failure are in [analysis/classify_failures.ts](ana
 | "How many Instagram followers do I have now?" (`a2f3aa27`) | 1300 | "I've got 1250 followers", then later "I think I'm **close to** 1300 now" | "1250, nearing 1300" → marked wrong |
 | "How many weddings have I attended this year?" (`gpt4_2f8be40d`) | 3 | A chat not marked as evidence: "my **sister's wedding** was just amazing, I'm still on a high from it" | flash said 4 → marked wrong |
 
+**Checking whether this was known.** After testing, I realized these failures weren't Supermemory's: they came from the dataset. So I searched LongMemEval's GitHub issues to see whether anyone had reported them. Some had been reported, and the clearest one still isn't fixed:
+
+| Question | Problem | Status on LongMemEval |
+|---|---|---|
+| `370a8ff4` (flu, 15 weeks) | Ground truth's date math is wrong | **Reported, not fixed.** First raised in [#19](https://github.com/xiaowu0162/LongMemEval/issues/19) (Nov 2025, by an engineer evaluating Supermemory); the maintainer replied it would be fixed in a future version. Reported again in [#40](https://github.com/xiaowu0162/LongMemEval/issues/40) and [#41](https://github.com/xiaowu0162/LongMemEval/issues/41). The released answer is still 15. |
+| `7024f17c` (jogging and yoga, F4 below) | "Last week" is ambiguous: from Tuesday May 30, it arguably excludes the Saturday May 20 jog | **Reported**, [#63](https://github.com/xiaowu0162/LongMemEval/issues/63) (Dec 2026), no reply yet. |
+| `a2f3aa27` (Instagram followers) | Ground truth says 1300; the user only said "close to 1300" | **Not reported. Found in this study.** |
+| `gpt4_2f8be40d` (weddings) | A filler chat mentions a 4th wedding the ground truth leaves out | **Not reported. Found in this study.** It fits a cause the maintainers have described ([#13](https://github.com/xiaowu0162/LongMemEval/issues/13)): filler sessions can change the right answer by mistake. |
+| Judge grades wording (F4) | The same meaning passes or fails depending on phrasing | **Not reported. Found in this study.** ([#64](https://github.com/xiaowu0162/LongMemEval/issues/64) is related but different: it says the judge is too lenient on date answers.) |
+
 ### F4. The judge grades wording, not meaning
 
 **Example** (`7024f17c`, multi-session)
@@ -148,7 +158,7 @@ The label and reason for each failure are in [analysis/classify_failures.ts](ana
 
 | Hypothesis | Verdict | Why |
 |---|---|---|
-| H1: most failures are answer misses | **Rejected** | 0 of 7 are answer misses |
+| H1: most failures are answer misses | **Rejected (in this sample)** | 0 of 7 are answer misses |
 | H2: KU fails on stale facts | **Not supported** | No stale-fact picks; one case was the reverse (F2) |
 | H3: TR fails on date math | **Not supported** | The models' date math was always right; one ground truth was wrong (F3) |
 | H4: MS fails on missed items | **Partly** | Items were missed, but by search (F1), not by the model |
@@ -163,7 +173,7 @@ Both fixes re-grade the **same saved answers**. No new searches, no new answers:
 |---|---|---|---|
 | **G1: correct the ground truth** | F3 | The judge compares answers against a corrected ground truth | ✅ +3 per model (clear error only) |
 | **J1: judge three times** | F4 | Each answer is graded 3 times; the majority wins | ❌ No change |
-| R1: spread search results | F1, F2 | Fetch 30 results, keep a few per chat | Not run (needs Supermemory credit) |
+| R1: deeper search | F1, F2 | Fetch 30 results (as Supermemory's own run did) instead of 10 | Not run yet (needs Supermemory credit) |
 
 ### G1: correct the ground truth
 
@@ -189,14 +199,14 @@ Every answer to the flu question flipped to correct, and no correct answer turne
 
 The judge isn't noisy. **It consistently prefers certain wording**, so more votes can't help. That's still useful: it means a fix for the judge has to change its prompt or model, not the number of votes.
 
-### R1: spread search results (next step)
+### R1: deeper search (next step)
 
-The natural fix for crowding is to ask search for more results (say 30) and keep at most a few per chat, so one topic can't take every slot. It needs new Supermemory searches, and I had used up my credit. It's the first thing I'd run next.
+The first test is to rerun search for the 3 retrieval-miss questions with 30 results instead of 10, matching Supermemory's own setup. If the missing facts show up, the finding becomes "10 results isn't deep enough for multi-part questions". If they're still missing, crowding is real, and the next fix is to keep at most a few results per chat. It needs only 3 searches, but on the account that holds these questions, and that account is out of credit until its monthly reset.
 
 ## 7. What this suggests
 
-1. **On this sample, the remaining errors aren't reading errors.** Every failure was in search or in the benchmark.
-2. **Search needs variety, not just relevance.** A question that names two things needs both of them in the results. Spreading results across chats would likely fix both crowding cases.
+1. **In this sample, the errors weren't reading errors.** Every failure was in search, the benchmark or the judge. That's zero answer misses *in 13 questions, 6 picked because they fail*, not a claim about all of LongMemEval. It also doesn't contradict the gap that motivated this study: that gap appeared with stronger answer models (gpt-5, gemini-3-pro), and I tested two Gemini Flash models, so I didn't test it.
+2. **Search needs variety, not just relevance.** A question that names two things needs both of them in the results. Deeper search (30 results) or spreading results across chats would likely fix both crowding cases; R1 is the test.
 3. **Fact updates should keep history reachable.** "Where did I *initially*…" is a normal question. Version tracking should answer "what was it before?" as well as "what is it now?".
 4. **Benchmark noise is real.** One wrong ground-truth answer cost each model 3 points on this sample. LongMemEval's ground-truth answers and judge deserve an audit before small differences between systems are taken seriously.
 
@@ -206,6 +216,20 @@ The natural fix for crowding is to ask search for more results (say 30) and keep
 - **Different setup from Supermemory's published run.** That run used 30 search results and a Claude model to answer. I used 10 results, Gemini models and a free-tier Gemini judge.
 - **One reviewer.** I labeled every failure myself. Every label points to evidence saved in this repo so it can be checked.
 - **Corrections written after seeing answers.** That's why only the math correction counts in the headline.
+
+## 9. Conclusion
+
+I started this study because Supermemory reports high recall on LongMemEval-S, yet its accuracy drops when the answering model changes. My explanation was that the model misreads memories that search found correctly.
+
+In this sample, that was wrong. None of the 7 failures came from the model:
+
+- **3 were retrieval misses:** part of the answer was never returned by search.
+- **3 were benchmark problems:** one ground truth has wrong date math (reported to LongMemEval in 2025, still unfixed), and two are ambiguous (not reported before this study).
+- **1 was a judge problem:** the same answer passed or failed depending on its wording.
+
+Correcting the one wrong ground truth turned every answer to that question from wrong to right, raising each model's score by 3 answers out of 39.
+
+This is a small sample (13 questions, two Gemini Flash models), so it points the way rather than settles it. Next: rerun search with 30 results for the 3 retrieval misses, report the two ambiguous answers to LongMemEval, and test stronger answer models on more questions.
 
 ---
 
